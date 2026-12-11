@@ -1,0 +1,189 @@
+# Crawl delle fonti ufficiali e PR con i contenuti aggiornati.
+#
+# Quando gira:
+# - ogni lunedì (aggiornamenti del portale);
+# - a mano da Actions > Crawl > Run workflow (opzionale: una sola sezione).
+# Non gira sui push su main: un merge (anche di una PR del crawl stesso) non deve
+# far ripartire il crawl. Dopo una modifica a _fonti.yml o al crawler, lancialo a mano.
+#
+# Il crawler legge solo gli URL in content/_fonti.yml (allowlist) e non scrive mai
+# su main: apre o aggiorna una PR con il diff, l'indice ricostruito e crawl-report.md.
+# Serve l'impostazione del repository "Allow GitHub Actions to create and approve
+# pull requests" (Settings > Actions > General > Workflow permissions).
+#
+# Se qualcosa non va (portale irraggiungibile, crawl fallito, documenti da rivedere
+# a mano) apre una issue con l'etichetta "crawl", o commenta quella già aperta.
+
+name: Crawl
+
+on:
+  schedule:
+    - cron: "17 5 * * 1"
+  workflow_dispatch:
+    inputs:
+      sezione:
+        description: "Slug di una sola sezione (vuoto = tutte)"
+        required: false
+        default: ""
+
+concurrency:
+  group: crawl
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: true
+          python-version: "3.15"
+      - run: uv sync --locked
+
+      # La cache HTTP (ETag / Last-Modified) evita di riscaricare i PDF invariati.
+      - uses: actions/cache@v4
+        with:
+          path: .cache
+          key: crawl-http-${{ github.run_id }}
+          restore-keys: crawl-http-
+
+      - name: Sonda il portale
+        id: sonda
+        run: |
+          ua=$(uv run python -c "from ade_mcp.crawler.identita import user_agent; print(user_agent())")
+          code=$(curl -sS -A "$ua" -o /dev/null -w "%{http_code}" --max-time 30 \
+            "https://www.agenziaentrate.gov.it/portale/schede/pagamenti/f24" || true)
+          if [ -z "$code" ]; then code="000"; fi
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+          echo "Sonda HTTP $code"
+
+      - name: Portale non raggiungibile dai runner
+        if: steps.sonda.outputs.code != '200'
+        run: |
+          {
+            echo "## Crawl non eseguito"
+            echo "La sonda al portale ha risposto HTTP ${{ steps.sonda.outputs.code }}."
+            echo "Il sito potrebbe bloccare gli IP dei runner GitHub: esegui il crawl in locale"
+            echo "(\`uv run ade-mcp crawl\`) e apri la PR a mano. Vedi docs/crawler.md."
+          } >> "$GITHUB_STEP_SUMMARY"
+          exit 1
+
+      - name: Crawl, validazione e indice
+        env:
+          SEZIONE: ${{ github.event.inputs.sezione }}
+        run: |
+          if [ -n "$SEZIONE" ]; then
+            uv run ade-mcp crawl --sezione "$SEZIONE"
+          else
+            uv run ade-mcp crawl
+          fi
+          uv run ade-mcp content validate
+          uv run ade-mcp index build
+
+      - name: Esito e corpo della PR
+        id: esito
+        run: |
+          giorno=$(date -u +%F)
+          echo "giorno=$giorno" >> "$GITHUB_OUTPUT"
+          if grep -q "^Esito: da rivedere" crawl-report.md; then
+            echo "titolo=crawl $giorno: contenuti aggiornati (da rivedere)" >> "$GITHUB_OUTPUT"
+            echo "revisione=si" >> "$GITHUB_OUTPUT"
+          else
+            echo "titolo=crawl $giorno: contenuti aggiornati" >> "$GITHUB_OUTPUT"
+            echo "revisione=no" >> "$GITHUB_OUTPUT"
+          fi
+          # Il corpo di una PR ha un limite di 65.536 caratteri.
+          head -c 60000 crawl-report.md > pr-body.md
+          if [ "$(wc -c < crawl-report.md)" -gt 60000 ]; then
+            printf '\n\n_Report troncato: quello completo è negli artifact del workflow._\n' >> pr-body.md
+          fi
+          cat pr-body.md >> "$GITHUB_STEP_SUMMARY"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: crawl-report
+          path: crawl-report.md
+
+      - uses: peter-evans/create-pull-request@v7
+        id: pr
+        with:
+          commit-message: "crawl: aggiorna i contenuti dalle fonti ufficiali"
+          title: ${{ steps.esito.outputs.titolo }}
+          body-path: pr-body.md
+          branch: crawl/automatico
+          delete-branch: true
+          add-paths: |
+            content/
+            index.sqlite
+
+      # Contiene failure(): gira anche se un passo precedente è fallito.
+      - name: Segnala il problema in una issue
+        if: failure() || steps.esito.outputs.revisione == 'si'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CODICE_SONDA: ${{ steps.sonda.outputs.code }}
+          ESITO_JOB: ${{ job.status }}
+          ESITO_PR: ${{ steps.pr.outcome }}
+          URL_PR: ${{ steps.pr.outputs.pull-request-url }}
+          URL_RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          corpo=$(mktemp)
+          if [ -n "$CODICE_SONDA" ] && [ "$CODICE_SONDA" != "200" ]; then
+            export TITOLO="Crawl: portale non raggiungibile dai runner GitHub"
+            {
+              echo "La sonda al portale dell'Agenzia delle Entrate ha risposto HTTP $CODICE_SONDA."
+              echo
+              echo "Il sito potrebbe bloccare gli IP dei runner GitHub. Esegui il crawl in locale"
+              echo "(\`uv run ade-mcp crawl\`) e apri la PR a mano, oppure usa un runner self-hosted."
+              echo "Vedi docs/crawler.md."
+            } > "$corpo"
+          elif [ "$ESITO_PR" = "failure" ]; then
+            export TITOLO="Crawl: contenuti aggiornati ma PR non creata"
+            {
+              echo "Crawl, validazione e indice sono andati a buon fine e il branch \`crawl/automatico\`"
+              echo "è stato pubblicato, ma la PR non è stata creata."
+              echo
+              echo "Causa più probabile: manca l'impostazione del repository"
+              echo "\"Allow GitHub Actions to create and approve pull requests\""
+              echo "(Settings > Actions > General > Workflow permissions)."
+              echo "Attivala e rilancia il workflow, oppure apri la PR a mano da \`crawl/automatico\`."
+            } > "$corpo"
+          elif [ "$ESITO_JOB" = "failure" ]; then
+            export TITOLO="Crawl: esecuzione fallita"
+            {
+              echo "Il workflow di crawl è fallito: crawl, validazione dei contenuti o build dell'indice."
+              echo "Il log indica il passo e l'errore."
+            } > "$corpo"
+          else
+            export TITOLO="Crawl: documenti da rivedere a mano"
+            {
+              echo "Il crawl ha trovato voci che richiedono una revisione umana."
+              if [ -n "$URL_PR" ]; then echo; echo "PR con i contenuti aggiornati: $URL_PR"; fi
+              echo
+              echo "Cosa fare per ogni blocco: vedi la sezione \"Rivedere il report\" in docs/crawler.md."
+              echo
+              # Solo i blocchi che richiedono un intervento, e solo se non vuoti.
+              awk '
+                /^## / { if (blocco != "" && tieni && !vuoto) printf "%s", blocco
+                         blocco = ""; vuoto = 0
+                         tieni = ($0 ~ /^## (Da rivedere|Nuovi trovati|Calcoli da rivedere|Errori|Sospetti superato)$/) }
+                /^_Nessuno\._$/ { vuoto = 1 }
+                { if (tieni) blocco = blocco $0 "\n" }
+                END { if (blocco != "" && tieni && !vuoto) printf "%s", blocco }
+              ' crawl-report.md
+            } > "$corpo"
+          fi
+          {
+            echo
+            echo "Esecuzione: $URL_RUN"
+            echo
+            echo "_Issue aperta in automatico dal workflow Crawl._"
+          } >> "$corpo"
+          CORPO="$corpo" bash .github/scripts/segnala-issue.sh

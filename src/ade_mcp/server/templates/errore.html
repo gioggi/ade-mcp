@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block titolo %}Non trovato{% endblock %}
+{% block main_attrs %}class="stretto"{% endblock %}
+{% block corpo %}
+<h1>Non trovato</h1>
+<p class="errore">{{ messaggio }}</p>
+{% if suggerimenti %}
+<p>Sezioni simili:</p>
+<ul class="elenco">
+  {% for slug in suggerimenti %}
+  <li><a href="{{ url('sezione', slug=slug) }}">{{ slug }}</a></li>
+  {% endfor %}
+</ul>
+{% endif %}
+<p><a class="pulsante pulsante-secondario" href="{{ url('home') }}">Torna alle sezioni</a></p>
+{% endblock %}

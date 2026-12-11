@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Vulnerabilità di sicurezza
+    url: https://github.com/gioggi/ade-mcp/security/advisories/new
+    about: Segnalala in privato, non con una issue pubblica.
+  - name: Sito ufficiale dell'Agenzia delle Entrate
+    url: https://www.agenziaentrate.gov.it/
+    about: Per domande sulla tua situazione fiscale rivolgiti all'Agenzia o a un professionista.

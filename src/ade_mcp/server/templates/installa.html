@@ -1,0 +1,207 @@
+{% extends "base.html" %}
+{% block titolo %}Installa e collega l'MCP{% endblock %}
+{% block main_attrs %}class="stretto"{% endblock %}
+{% block corpo %}
+<h1>Installa e collega l'MCP</h1>
+<p class="sezione-aiuto">
+  ade-mcp è un server <abbr title="Model Context Protocol">MCP</abbr>: dà alla tua AI
+  gli strumenti per cercare e leggere la documentazione dell'Agenzia delle Entrate,
+  con la fonte ufficiale in ogni risposta. Il server gira sul tuo computer: per ora non c'è
+  un'istanza online.
+</p>
+
+<nav class="indice-pagina" aria-label="In questa pagina">
+  <p class="meta">In questa pagina</p>
+  <ul>
+    <li><a href="#avvio">1. Avvia il server</a></li>
+    <li><a href="#client">2. Collega il tuo client</a>:
+      <a href="#claude-code">Claude Code</a>,
+      <a href="#claude-desktop">Claude Desktop</a>,
+      <a href="#cursor">Cursor</a>,
+      <a href="#vscode">VS Code</a>,
+      <a href="#windsurf">Windsurf</a>,
+      <a href="#codex">Codex CLI</a>,
+      <a href="#gemini">Gemini CLI</a>,
+      <a href="#langgraph">LangGraph</a>,
+      <a href="#altri">altri client</a>
+    </li>
+    <li><a href="#prova">3. Prova</a></li>
+    <li><a href="#problemi">Problemi comuni</a></li>
+    <li><a href="#supporto">Supporto</a></li>
+  </ul>
+</nav>
+
+<article class="testo">
+<h2 id="avvio">1. Avvia il server</h2>
+<p>
+  Servono <a href="https://git-scm.com/">git</a> e
+  <a href="https://docs.astral.sh/uv/">uv</a> (Python 3.15 lo scarica uv se manca).
+</p>
+<pre><code>git clone {{ repo }}.git
+cd ade-mcp
+uv sync
+uv run ade-mcp serve</code></pre>
+<p>
+  Il server risponde su <code>{{ url_mcp }}</code> (trasporto Streamable HTTP, senza
+  autenticazione) e apre anche questo sito su <code>http://127.0.0.1:8000</code>, con la
+  ricerca nel testo completo. Lascia aperto il terminale: l'AI raggiunge l'MCP solo finché
+  <code>serve</code> è in esecuzione.
+</p>
+<p>Per controllare che risponda:</p>
+<pre><code>curl http://127.0.0.1:8000/health
+# {"stato":"ok"}</code></pre>
+<p>
+  L'indice dei documenti (<code>index.sqlite</code>) è già nel repository. Per aggiornare
+  i contenuti: <code>git pull</code>, poi riavvia <code>serve</code>.
+</p>
+
+<h2 id="client">2. Collega il tuo client</h2>
+<p>Scegli il tuo client. In tutti i casi l'indirizzo è <code>{{ url_mcp }}</code> e il nome del server è <code>ade</code>.</p>
+
+<h3 id="claude-code">Claude Code</h3>
+<pre><code>claude mcp add --transport http --scope user ade {{ url_mcp }}
+claude mcp list        # deve mostrare: ade: ... - Connected</code></pre>
+<p>
+  Con <code>--scope user</code> il server è disponibile in tutte le cartelle. Dentro Claude Code,
+  <code>/mcp</code> mostra lo stato e i tool. Per scollegarlo:
+  <code>claude mcp remove ade --scope user</code>.
+</p>
+
+<h3 id="claude-desktop">Claude Desktop</h3>
+<p>
+  I connettori personalizzati di Claude Desktop vogliono un server raggiungibile da internet,
+  quindi per un server locale si usa il ponte <code>mcp-remote</code> (serve
+  <a href="https://nodejs.org/">Node.js</a>). Da <em>Impostazioni › Sviluppatore › Modifica
+  configurazione</em> apri <code>claude_desktop_config.json</code> e aggiungi:
+</p>
+<pre><code>{
+  "mcpServers": {
+    "ade": {
+      "command": "npx",
+      "args": ["-y", "mcp-remote", "{{ url_mcp }}"]
+    }
+  }
+}</code></pre>
+<p>Chiudi e riapri Claude Desktop: i tool di <code>ade</code> compaiono nel menu degli strumenti.</p>
+
+<h3 id="cursor">Cursor</h3>
+<p>In <code>~/.cursor/mcp.json</code> (per tutti i progetti) o <code>.cursor/mcp.json</code> (solo un progetto):</p>
+<pre><code>{
+  "mcpServers": {
+    "ade": { "url": "{{ url_mcp }}" }
+  }
+}</code></pre>
+<p>Poi controlla in <em>Impostazioni › MCP</em> che il server sia attivo.</p>
+
+<h3 id="vscode">VS Code (GitHub Copilot)</h3>
+<p>
+  Dalla palette comandi esegui <em>MCP: Add Server</em> e scegli HTTP, oppure crea
+  <code>.vscode/mcp.json</code> nel progetto:
+</p>
+<pre><code>{
+  "servers": {
+    "ade": { "type": "http", "url": "{{ url_mcp }}" }
+  }
+}</code></pre>
+<p>Attenzione: VS Code usa la chiave <code>servers</code>, non <code>mcpServers</code>. I tool si usano dalla chat in modalità agente.</p>
+
+<h3 id="windsurf">Windsurf</h3>
+<p>In <code>~/.codeium/windsurf/mcp_config.json</code>:</p>
+<pre><code>{
+  "mcpServers": {
+    "ade": { "serverUrl": "{{ url_mcp }}" }
+  }
+}</code></pre>
+<p>Windsurf usa <code>serverUrl</code>, non <code>url</code>. Poi premi <em>Refresh</em> nel pannello MCP.</p>
+
+<h3 id="codex">Codex CLI (OpenAI)</h3>
+<pre><code>codex mcp add ade --url {{ url_mcp }}</code></pre>
+<p>Oppure, in <code>~/.codex/config.toml</code>:</p>
+<pre><code>[mcp_servers.ade]
+url = "{{ url_mcp }}"</code></pre>
+
+<h3 id="gemini">Gemini CLI</h3>
+<p>In <code>~/.gemini/settings.json</code>:</p>
+<pre><code>{
+  "mcpServers": {
+    "ade": { "httpUrl": "{{ url_mcp }}" }
+  }
+}</code></pre>
+<p>Dentro Gemini CLI, <code>/mcp</code> mostra lo stato del server.</p>
+
+<h3 id="langgraph">LangGraph / LangChain</h3>
+<p>Con il pacchetto <code>langchain-mcp-adapters</code>:</p>
+<pre><code>from langchain_mcp_adapters.client import MultiServerMCPClient
+
+client = MultiServerMCPClient(
+    {"ade": {"url": "{{ url_mcp }}", "transport": "streamable_http"}}
+)
+tools = await client.get_tools()</code></pre>
+<p>
+  Alcuni framework non passano al modello le istruzioni del server: ripetile nel prompt di
+  sistema, come fa l'<a href="{{ repo }}/blob/main/examples/langgraph_agent.py">esempio completo</a>.
+</p>
+
+<h3 id="altri">Altri client</h3>
+<p>
+  Qualsiasi client MCP che supporti il trasporto <strong>Streamable HTTP</strong> funziona:
+  indirizzo <code>{{ url_mcp }}</code>, nessuna autenticazione, server stateless. Se il client
+  supporta solo server locali a riga di comando (stdio), usa il ponte
+  <code>npx -y mcp-remote {{ url_mcp }}</code> come per Claude Desktop.
+</p>
+<p>Per provare i tool a mano c'è MCP Inspector:</p>
+<pre><code>npx -y @modelcontextprotocol/inspector</code></pre>
+
+<h2 id="prova">3. Prova</h2>
+<p>
+  Chiedi alla tua AI, per esempio, «Come si compila un F24 per il ravvedimento operoso?»
+  o «Ho pagato 1.000 € di IVA con 21 giorni di ritardo: quanto devo?». Il modello usa i tool
+  dell'MCP invece di rispondere a memoria e cita la fonte ufficiale. Alla prima chiamata
+  molti client chiedono il permesso di usare i tool.
+</p>
+<p>I tool principali:</p>
+<ul>
+  <li><code>cerca</code>: cerca nel testo dei documenti, anche dentro una sezione;</li>
+  <li><code>elenca_sezioni</code>, <code>leggi_sezione</code>: l'albero degli argomenti e la scheda di ognuno;</li>
+  <li><code>leggi_documento</code>: il testo integrale, a parti per i documenti lunghi;</li>
+  <li><code>documenti_sezione</code>, <code>ultimi_aggiornamenti</code>: elenchi filtrati;</li>
+  <li><code>calcola_ravvedimento</code>: il calcolo del ravvedimento operoso su omesso o tardivo versamento.</li>
+</ul>
+<p>
+  Elenco completo e formati delle risposte:
+  <a href="{{ repo }}/blob/main/docs/interfaccia-mcp.md">interfaccia MCP</a>; esempi passo
+  per passo: <a href="{{ repo }}/blob/main/docs/esempi.md">esempi d'uso</a>.
+</p>
+
+<h2 id="problemi">Problemi comuni</h2>
+<ul>
+  <li>
+    <strong>Il client non si connette</strong>: controlla che <code>uv run ade-mcp serve</code>
+    sia ancora aperto e che <code>curl http://127.0.0.1:8000/health</code> risponda.
+  </li>
+  <li>
+    <strong>Porta 8000 occupata</strong>: avvia con <code>uv run ade-mcp serve --port 8010</code>
+    e usa <code>http://127.0.0.1:8010/mcp</code> nel client.
+  </li>
+  <li>
+    <strong>Errore 421 o «Invalid Host»</strong>: usa <code>127.0.0.1</code> o
+    <code>localhost</code>; il server accetta solo connessioni locali.
+  </li>
+  <li>
+    <strong>Il modello non usa i tool</strong>: chiedi esplicitamente di usare l'MCP
+    <code>ade</code>, o verifica nelle impostazioni del client che i tool siano attivi.
+  </li>
+</ul>
+
+<h2 id="supporto">Supporto</h2>
+<p>
+  Per domande o problemi scrivi a <a href="mailto:{{ supporto }}">{{ supporto }}</a>.
+  Errori nei contenuti o proposte: apri una
+  <a href="{{ repo }}/issues">issue su GitHub</a>.
+</p>
+<p class="meta">
+  ade-mcp è un progetto open source, non ufficiale e non collegato all'Agenzia delle Entrate.
+  Non è consulenza fiscale: verifica sempre sul sito ufficiale.
+</p>
+</article>
+{% endblock %}

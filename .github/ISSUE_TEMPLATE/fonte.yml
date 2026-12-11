@@ -1,0 +1,26 @@
+name: Nuova fonte o sezione
+description: Proponi una pagina o un PDF ufficiale da aggiungere, o un nuovo argomento.
+title: "Fonte: "
+labels: ["contenuti", "nuova fonte"]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: URL ufficiale
+      placeholder: https://www.agenziaentrate.gov.it/...
+    validations:
+      required: true
+  - type: input
+    id: sezione
+    attributes:
+      label: Sezione
+      description: Sezione esistente (per esempio partita-iva) o nome della nuova sezione proposta.
+    validations:
+      required: true
+  - type: textarea
+    id: motivo
+    attributes:
+      label: Perché serve
+      description: A quali domande risponde, per chi è utile.
+    validations:
+      required: true

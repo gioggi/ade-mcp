@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block titolo %}{{ scheda.titolo }}{% endblock %}
+{% block main_attrs %}class="stretto"{% endblock %}
+{% block corpo %}
+<h1>{{ scheda.titolo }}</h1>
+<p class="fonte meta">
+  Fonte ufficiale:
+  <a href="{{ scheda.fonte.url_ufficiale }}">{{ scheda.fonte.url_ufficiale }}</a>
+</p>
+<article class="testo">{{ scheda.scheda_markdown | md }}</article>
+{% if scheda.figli %}
+<h2>Sottosezioni</h2>
+<ul class="elenco">
+  {% for figlio in scheda.figli %}
+  <li>
+    <a href="{{ url('sezione', slug=figlio.slug) }}">{{ figlio.titolo }}</a>
+    <p>{{ figlio.descrizione }}</p>
+  </li>
+  {% endfor %}
+</ul>
+{% endif %}
+{% if scheda.documenti %}
+<h2>Documenti</h2>
+<ul class="elenco">
+  {% for doc in scheda.documenti %}
+  <li>
+    <a href="{{ url('documento', id_documento=doc.id) }}">{{ doc.titolo }}</a>
+    <p class="meta">{{ doc.tipo.value }}{% if doc.anno %} · {{ doc.anno }}{% endif %} · {{ doc.stato.value }}</p>
+  </li>
+  {% endfor %}
+</ul>
+{% endif %}
+{% endblock %}

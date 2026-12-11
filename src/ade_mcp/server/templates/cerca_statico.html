@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block titolo %}Tutti i documenti{% endblock %}
+{% block main_attrs %}class="stretto"{% endblock %}
+{% block corpo %}
+<h1>Tutti i documenti</h1>
+<p class="sezione-aiuto">
+  Questa è la versione statica del sito: qui puoi filtrare i documenti per titolo.
+  La ricerca nel testo completo la fa il server MCP (tool <code>cerca</code>) o il sito locale:
+  vedi <a href="{{ url('installa') }}">come installarlo</a>.
+</p>
+<form class="ricerca" role="search" onsubmit="return false">
+  <label for="filtro">Filtra per titolo o sezione</label>
+  <input id="filtro" type="search" autocomplete="off" data-filtro="documenti">
+</form>
+<p class="meta" id="conteggio" aria-live="polite">{{ documenti | length }} documenti</p>
+<ul class="elenco" id="documenti">
+  {% for voce in documenti %}
+  <li data-testo="{{ (voce.titolo ~ ' ' ~ voce.titolo_sezione ~ ' ' ~ voce.sezione ~ ' ' ~ voce.id) | lower }}">
+    <a href="{{ url('documento', id_documento=voce.id) }}">{{ voce.titolo }}</a>
+    <p class="meta">
+      {{ voce.titolo_sezione }} · {{ voce.tipo }}
+    </p>
+  </li>
+  {% endfor %}
+</ul>
+<script src="{{ url('static', path='filtro.js') }}" defer></script>
+{% endblock %}

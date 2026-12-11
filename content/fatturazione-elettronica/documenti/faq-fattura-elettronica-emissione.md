@@ -1,0 +1,96 @@
+---
+id: faq-fattura-elettronica-emissione
+sezione: fatturazione-elettronica
+tipo: faq
+titolo: Emissione delle fatture elettroniche
+fonte_url: https://www.agenziaentrate.gov.it/portale/schede/comunicazioni/fatture-e-corrispettivi/faq-fe/risposte-alle-domande-piu-frequenti-categoria/emissione-delle-fatture-elettroniche
+fonte_hash: sha256:e544b8bc2710754f415dd5acfe2a441c6bf35a8ffc4a0696ad4775ee49bd60c2
+scaricato_il: '2026-12-03'
+stato: sconosciuto
+generato: true
+---
+
+# Emissione delle fatture elettroniche
+
+### Sono obbligato ad inviare le fatture fuori campo Iva?
+
+Per le operazioni fuori campo di applicazione dell’IVA (ad esempio, le operazioni cosiddette "monofase" di cui all’art. 74 del d.P.R. n. 633/72), le disposizioni di legge stabiliscono che l’operatore non è tenuto ad emettere una fattura. Tali disposizioni non sono state modificate con l’introduzione della fatturazione elettronica, pertanto l’operatore non sarà obbligato ad emettere fattura elettronica. Per completezza, tuttavia, si evidenzia che le regole tecniche stabilite dal provvedimento del Direttore dell’Agenzia delle entrate del 24 novembre 2022 consentono di gestire l'emissione e la ricezione via SdI anche di fatture elettroniche "fuori campo IVA" con il formato XML: pertanto, qualora l'operatore decida di emettere una fattura per certificare le predette operazioni, dovrà emetterla elettronicamente via SdI utilizzando il formato XML. In tale ultimo caso, il "codice natura" da utilizzare per rappresentare tali operazioni è “N2.2”.
+
+### In presenza di soggetti che emettono la fattura per conto di altri soggetti come nel caso delle cooperative che la emettono per conto dei propri soci (articolo 34, comma 7, D.P.R. n. 633/72), i soggetti emittenti sono anche destinatari della fattura. Si chiede se il cedente possa ricevere la fattura emessa per suo conto nella sua area riservata e l’acquirente-emittente possa comunicarglielo con modalità estranee allo SdI.
+
+Il SdI consegna la fattura all’indirizzo telematico (PEC o codice destinatario) riportato nella fattura stessa: pertanto, nel caso di fattura emessa dal cessionario/committente per conto del cedente/prestatore, qualora nella fattura elettronica sia riportato l’indirizzo telematico del cedente/prestatore, il SdI consegnerà a tale indirizzo la fattura, salvo il caso in cui il cessionario/committente abbia utilizzato il servizio di registrazione presente nel portale Fatture e Corrispettivi.
+
+### Come dobbiamo trattare le fatture di acquisto datate 2018 ma ricevute nel 2019, non in formato elettronico, ma cartacee oppure via e-mail?
+
+L’obbligo di fatturazione elettronica scatta, in base all’art. 1, comma 916, della legge di Bilancio 2018 (legge 27 dicembre 2017 n. 205), per le fatture emesse a partire dal 1° gennaio 2019. Pertanto, il momento da cui decorre l’obbligo è legato all’effettiva emissione della fattura. Nel caso rappresentato, se la fattura è stata emessa e trasmessa nel 2018 (la data è sicuramente un elemento qualificante) in modalità cartacea ed è stata ricevuta dal cessionario/committente nel 2019, la stessa non sarà soggetta all’obbligo della fatturazione elettronica. Ovviamente, se il contribuente dovesse emettere una nota di variazione nel 2019 di una fattura ricevuta nel 2018, la nota di variazione dovrà essere emessa in via elettronica. In definitiva, se la fattura o la nota di variazione riporta una data dell’anno 2018, la fattura potrà non essere elettronica; se la fattura o la nota di variazione riporta una data dell’anno 2019, la fattura dovrà essere elettronica.
+
+### Nell’ambito della fattura elettronica è possibile l’uso della fattura differita?
+
+L’introduzione dell’obbligo di fatturazione elettronica non ha modificato le disposizioni di cui all’articolo 21, comma 4, del d.P.R. n. 633/72 e quindi è possibile l’emissione di una fattura elettronica "differita". Secondo la norma si può emettere una fattura entro il giorno 15 del mese successivo a quello di effettuazione dell’operazione di cessione di beni o prestazioni di servizi. A titolo d’esempio, quindi, per operazioni di cessione di beni effettuate il 20 gennaio 2019, l’operatore IVA residente o stabilito potrà emettere una fattura elettronica "differita" il 10 febbraio 2019 avendo cura di:
+
+- emettere al momento della cessione (20 gennaio), un DDT o altro documento equipollente (con le caratteristiche stabilite dal d.P.R. n. 472/96) che accompagni la merce;
+- **demettere una fattura utilizzando il tipo documento TD24 e datare la fattura elettronica con la data del 20 gennaio 2019, corrispondente alla data dell’ultima operazione effettuata nel mese di riferimento;**
+- far concorrere l’IVA alla liquidazione del mese di gennaio.
+
+**Si precisa che, secondo le indicazioni contenute nella circolare n. 14/E del 2019, è *"possibile indicare una sola data, ossia, per le fatture elettroniche via SdI, quella dell'ultima operazione"*, tale modalità di compilazione rappresenta solo una *"possibilità"* e non un obbligo e, dunque, è comunque possibile indicare convenzionalmente nel documento anche la data di fine mese.**
+
+### Ai sensi dell’art. 21, comma 4, lett. a), del D.P.R. 633/72, è possibile ricorrere alla c.d. fattura differita anche per “le prestazioni di servizi individuabili attraverso idonea documentazione”. Si chiede se i documenti quali la c.d. “fattura proforma” (o “avviso di parcella”), riportanti la descrizione delle prestazioni fornite, sono idonei a supportare il differimento dell’emissione della fattura al giorno 15 del mese successivo a quello dell’incasso del corrispettivo.
+
+Come previsto dall’articolo 21, comma 4, lett. a), del D.P.R. 633/72, è possibile emettere fatture differite per le prestazioni di servizi: un documento come la c.d. “fattura proforma”, contenente la descrizione dell’operazione, la data di effettuazione e gli identificativi delle parti contraenti, può certamente essere idoneo a supportare il differimento dell’emissione della fattura elettronica.
+
+### Risulta tuttora vigente il DPR 100/1998 che permette di portare in detrazione l’IVA emergente dalle fatture registrate riferibili al periodo precedente (mese o trimestre) entro il termine della liquidazione riferibile al detto periodo. Stante i tempi fisiologici del Sistema di interscambio, quindi, una fattura di acquisto del mese gennaio, pervenuta nei primi giorni di febbraio, può partecipare alla liquidazione del mese di gennaio?
+
+L’articolo 14 del decreto legge n. 119 del 23 ottobre scorso –– ha introdotto una modifica all’articolo 1, comma 1, del d.P.R. n. 100 del 1998, stabilendo che entro il giorno 16 di ciascun mese può essere esercitato il diritto alla detrazione dell'imposta relativa ai documenti di acquisto ricevuti e annotati entro il 15 del mese successivo a quello di effettuazione dell'operazione, fatta eccezione per i documenti di acquisto relativi ad operazioni effettuate nell'anno precedente. Pertanto, ad esempio, per una fattura elettronica di acquisto che riporta la data del 30 gennaio 2019 ed è ricevuta attraverso il SdI il giorno 1 febbraio 2019, potrà essere esercitato il diritto alla detrazione dell'imposta con riferimento al mese di gennaio.
+
+### Sono un soggetto che svolge commercio al dettaglio e dal 1° gennaio 2019 dovrò emettere fatture elettroniche nei confronti dei clienti che mi richiederanno fattura in luogo della ricevuta o dello scontrino fiscale. Poiché è previsto che per i primi sei mesi del 2019 posso trasmettere la fattura elettronica al Sistema di Interscambio entro il termine della liquidazione del periodo di effettuazione dell’operazione, chiedo se devo rilasciare un documento al cliente al momento di effettuazione dell’operazione oppure no e, se si, che tipo di documento? Una fattura “proforma” potrebbe andar bene?
+
+L’attività degli esercenti commercio al dettaglio, rientra tra quelle disciplinate dall’articolo 22 del d.P.R. n. 633/1972. Tale disposizione stabilisce che «
+
+L’emissione della fattura non è obbligatoria, se non è richiesta dal cliente non oltre il momento di effettuazione dell’operazione:
+
+[…]».
+
+In assenza di fattura, i corrispettivi devono essere certificati «*mediante il rilascio della ricevuta fiscale di cui all'articolo 8 della legge 10 maggio 1976, n. 249, ovvero dello scontrino fiscale di cui alla legge 26 gennaio 1983, n. 18, con l'osservanza delle relative discipline*» (come stabilito dalla legge n. 413/1991).
+
+Tanto premesso, qualora il cliente, al momento di effettuazione dell’operazione, chieda l’emissione della fattura, l’esercente potrà alternativamente:
+
+1. in caso di fattura differita **da trasmettere al sistema SDI utilizzando il tipo documento TD24 “fattura differita di cui all'art. 21, comma 4, lett. a)**”, emettere una ricevuta fiscale o uno scontrino fiscale - ai sensi dell’art. 3, comma 3, del d.P.R. n. 696/1996 - da utilizzare come documenti idonei (documento equipollente al DDT) per l’emissione di una “fattura differita” ai sensi dell'articolo 21, comma 4, terzo periodo, lettera a), del d.P.R. n. 633/1972. In tal caso, come già previsto con la circolare n. 249/E del 11 ottobre 1996, l’ammontare dei corrispettivi certificati da ricevuta/scontrino fiscale e oggetto di fatturazione differita va scorporato dal totale giornaliero dei corrispettivi.
+2. in caso di fattura immediata, trasmettere al SdI entro i termini della liquidazione periodica, la fattura recante l’indicazione della data di effettuazione dell’operazione e rilasciare al cliente, al momento di effettuazione dell’operazione, apposita quietanza (ex art. 1199 del codice civile) che assume rilevanza solo commerciale e non fiscale. In luogo della quietanza può essere rilasciata alla parte una stampa della fattura ovvero dalla ricevuta del POS, in caso di pagamento elettronico. Resta ferma la possibilità di rilascio dallo scontrino/ricevuta fiscale (ovvero dal c.d. “documento commerciale” nel caso l’esercente effettui la memorizzazione e trasmissione telematica dei corrispettivi mediante registratore telematico ai sensi dell’art. 2 del d.Lgs. n. 127/15). In tale ultimo caso, come già detto, l’ammontare dei corrispettivi oggetto di fatturazione andrà scorporato dal totale dei corrispettivi giornalieri. L’emissione di una quietanza sarà valida anche nelle operazioni tra un fornitore che, non effettuando operazioni rientranti tra quelle dell’art. 22 del d.P.R. n. 633/72, è obbligato ad emettere solo fatture e un altro operatore IVA. Si ricorda che, qualora il cliente sia un consumatore finale (operazione B2C), l’esercente dovrà comunque mettere a disposizione della controparte, al momento dell’emissione della fattura elettronica, una copia analogica o elettronica della fattura, salvo che il cliente non vi rinunci. Si precisa che ai fini del controllo documentale di cui all’articolo 36 ter del D.P.R. n. 600 andrà fatto riferimento ai contenuti della copia analogica della fattura elettronica rilasciata al consumatore finale. In caso di discordanza nei contenuti fra fattura elettronica e copia cartacea della stessa, salvo prova contraria, sono validi quelli della fattura digitale. Quando le fatture elettroniche sono precedute dall’emissione di scontrino o ricevuta fiscale (o, nel caso di trasmissione telematica dei corrispettivi, da un “documento commerciale”), nella fattura vanno riportati gli estremi identificativi dello scontrino/ricevuta; in particolare, il blocco informativo “AltriDatiGestionali” va compilato riportando:
+
+- nel campo “TipoDato” le parole “**N.DOC.COMM” (oppure “N.RICEVUTA” oppure “N.SCONTRIN**”);
+- nel campo “RiferimentoTesto” l’identificativo alfanumerico dello scontrino ((o della ricevuta o del **RT/server RT**);
+- nel campo “RiferimentoNumero” il numero progressivo dello scontrino (o della ricevuta o del documento commerciale);
+
+Di seguito un esempio di compilazione del blocco informativo “AltriDatiGestionali” con la procedura web dell’Agenzia delle entrate:
+
+### L’emissione della fattura differita prevede l’indicazione del dettaglio delle operazioni (come previsto dall’articolo 21, comma 4, terzo periodo lett. a), d.P.R. n. 633/72). Nel caso di cessioni di beni, tale adempimento è soddisfatto indicando i riferimenti dei DDT, senza allegare e gli stessi. Al riguardo, la circolare n. 18/E del 24 giugno 2014, nel dettare istruzioni in materia di fatturazione elettronica, ha precisato che nel caso di cessioni di beni, la fattura differita può contenere anche solo l’indicazione della data e del numero del DDT o del documento idoneo avente le caratteristiche di cui al DPR 472/97. Si chiede di conoscere come devono essere conservati i DDT emessi in caso di fattura differita.
+
+I DDT possono essere conservati in maniera cartacea. Qualora i DDT siano allegati alla fattura elettronica e l’operatore utilizzi il servizio di conservazione gratuita offerto dall’Agenzia delle entrate, tali documenti saranno automaticamente portati in conservazione con la fattura. A tal proposito si ricorda che il singolo file fattura non deve superare la dimensione di 5MB. Le medesime considerazioni valgono nel caso di fattura differita emessa in relazione a prestazioni di servizi. Al riguardo, la circolare n. 18/E/2014 ha precisato che può essere utilizzata la documentazione commerciale prodotta e conservata per poter individuare con certezza la prestazione eseguita, la data di effettuazione e le parti contraenti, come ad esempio, un documento attestante l’avvenuto incasso, il contratto, la nota di consegna dei lavori, la lettera d’incarico oppure la relazione professionale.
+
+### Il comma 01 dell'art. 10 del D.L. 119/2018, introdotto in sede di conversione in legge del D.L., ha modificato l’articolo 1, comma 3, del D.Lgs. n. 127/2015 al fine di includere tra coloro che sono esonerati dalle disposizioni sull’obbligo di fatturazione elettroniche i soggetti che applicano il regime forfettario opzionale di cui agli articoli 1 e 2 della L. 16 dicembre 1991, n. 398 che nel periodo d'imposta precedente hanno conseguito dall'esercizio di attività commerciali proventi per un importo non superiore a euro 65.000. Considerato che l'art. 9-bis del D.L. 417/1991 ha esteso il regime forfettario di cui alla L. 398/1991 agli altri enti associativi senza scopo di lucro (associazioni culturali, teatrali, cori, ecc.), si chiede se questi ultimi siano esonerati dall’obbligo di fatturazione elettronica nel caso in cui optino per il suddetto regime forfettario.
+
+La disposizione normativa stabilisce che l’esonero in parola riguarda tutti i soggetti che operano in regime di legge n. 398/1991.
+
+### L’articolo 10, comma 1, del decreto-legge 23 ottobre 2018, n. 119 come modificato dalla legge di conversione 17 dicembre 2018, n. 136, esonera dagli obblighi di fatturazione attiva e passiva, i soggetti passivi che hanno esercitato l'opzione di cui agli articoli 1 e 2 della legge 16 dicembre 1991, n. 398, e che nel periodo d'imposta precedente hanno conseguito dall'esercizio di attività commerciali proventi per un importo non superiore a euro 65.000. Ma se uno di questi soggetti volesse comunque valersi del sistema di fatturazione elettronica, sia per il ciclo attivo che per quello passivo, può farlo?
+
+Si
+
+### In caso di dispensa per l'emissione di fatture e di ricevimento estratti conto per le provvigioni, come procedere con la fatturazione elettronica? I dati devono comunque affluire nella dichiarazione iva?
+
+Se c’è dispensa per la fatturazione, allora non c’è obbligo di fatturazione elettronica e gli adempimenti contabili e dichiarativi non cambiano rispetto al passato.
+
+### Nell’ambito delle procedure Esecutive Immobiliari, l’Agenzia delle entrate ha confermato che l'assolvimento degli obblighi IVA di emissione della fattura in nome e per conto del contribuente e di versamento dell’imposta, in ipotesi di mancata collaborazione dell’esecutato, soggetto passivo, (il quale non possa/non voglia emettere la fattura relativa al trasferimento dell'immobile a seguito dell'aggiudicazione) spetta al professionista delegato alle operazioni di vendita (v. ris. 16.05.2006, n. 62/E; ris. 21.04.2009, n. 102/E). Si chiede di conoscere il canale telematico con il quale inviare il documento al SDI, atteso che il Professionista Delegato, non potendo utilizzare l’indirizzo telematico dell’Impresa Esecutata, ha a disposizione il solo canale telematico afferente il proprio Studio professionale, nel quale confluiranno, in ipotesi, sia le fatture emesse dal medesimo che quelle emesse per conto della Procedura Esecutiva, derivandone una discrasia fra liquidazioni periodiche dello Studio e dati acquisiti dell’Amministrazione Finanziaria.
+
+Il professionista delegato alle operazioni di vendita emetterà la fattura elettronica in nome e per conto del contribuente, in ipotesi di mancata collaborazione dell’esecutato, soggetto passivo, (il quale non possa/non voglia emettere la fattura relativa al trasferimento dell'immobile a seguito dell'aggiudicazione). Il canale telematico di invio della fattura elettronica a SdI non determina alcun effetto sulle liquidazioni IVA, è solo un canale attraverso cui inviare le fatture elettroniche a SdI.
+
+### Sino a tutto il 2018 per la deduzione/detrazione delle spese per carburanti è stato possibile utilizzare le "ricevute" dei distributori se il pagamento è stato eseguito con strumenti tracciabili (carta di credito o di debito, ecc.). Con l’avvio dell’obbligo di fatturazione elettronica dal 1° gennaio 2019 sarà ancora possibile usare tali modalità o sarà necessaria anche la fattura elettronica? In caso di risposta affermativa, sarà possibile richiedere una "fattura riepilogativa" al distributore/esercente del distributore di tutti i rifornimenti effettuati nel mese?
+
+La legge di Bilancio 2018 ha previsto la condizione che venga anche acquisita la fattura elettronica. È possibile per il gestore del distributore emettere fattura differita riepilogativa, sulla base delle regole dell’art. 21 comma 4.
+
+### Per le fatture ricevute qual è la data a partire dalla quale l’IVA diventa detraibile?
+
+L’ IVA diventa detraibile a partire dalla data di ricezione della fattura. Se il Sistema di Interscambio riesce a consegnare la fattura al destinatario, la data di ricezione è quella attesta dai sistemi di ricezione utilizzati dal destinatario, e non la data a partire dalla quale la fattura viene messa a disposizione del cessionario/committente sul portale Fatture e Corrispettivi. Qualora il Sistema di Interscambio, per cause tecniche non imputabili ad esso, non sia riuscito a recapitare la fattura al ricevente, questa viene messa a disposizione sul portale Fatture e Corrispettivi e la data di presa visione o di scarico del file fattura è quella a partire dalla quale l’IVA diventa detraibile.
+
+### E’ possibile emettere fatture elettroniche o note di variazione con una partita IVA cessata?
+
+Attualmente se la fattura elettronica viene compilata con una partita IVA del cedente/prestatore esistente in AT ma cessata, alla data riportata in fattura, la fattura elettronica viene scartata. Conseguentemente, se un’impresa o un professionista con una partita IVA attiva e una cessata, compila e invia una fattura elettronica o una nota di variazione riportando la partita IVA cessata la stessa viene scartata.

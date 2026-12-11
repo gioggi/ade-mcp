@@ -1,0 +1,19 @@
+name: Proposta
+description: Un miglioramento del server, del crawler, del sito o della documentazione.
+title: "Proposta: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problema
+    attributes:
+      label: Problema
+      description: Cosa manca o cosa è scomodo oggi.
+    validations:
+      required: true
+  - type: textarea
+    id: soluzione
+    attributes:
+      label: Soluzione proposta
+      description: Per i tool MCP, resta dentro lo schema di docs/interfaccia-mcp.md (niente tool generalisti).
+    validations:
+      required: true

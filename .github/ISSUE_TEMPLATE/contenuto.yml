@@ -1,0 +1,32 @@
+name: Contenuto errato o superato
+description: Un documento non corrisponde al sito ufficiale, è superato o incompleto.
+title: "Contenuto: "
+labels: ["contenuti"]
+body:
+  - type: input
+    id: sezione
+    attributes:
+      label: Sezione
+      description: Slug della sezione (per esempio versamenti-iva).
+    validations:
+      required: true
+  - type: input
+    id: documento
+    attributes:
+      label: Documento
+      description: id del documento (nome del file in content/<sezione>/documenti/ senza .md), se riguarda un documento.
+  - type: textarea
+    id: problema
+    attributes:
+      label: Cosa non va
+      description: Cosa è sbagliato, superato o mancante.
+    validations:
+      required: true
+  - type: input
+    id: fonte
+    attributes:
+      label: Link ufficiale
+      description: Pagina o PDF dell'Agenzia delle Entrate che lo dimostra.
+      placeholder: https://www.agenziaentrate.gov.it/...
+    validations:
+      required: true

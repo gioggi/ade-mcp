@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block titolo %}Documentazione Agenzia delle Entrate{% endblock %} — ade-mcp</title>
+  <meta name="description" content="Documentazione dell'Agenzia delle Entrate organizzata per sezioni, consultabile dalle AI con un server MCP. Progetto open source non ufficiale.">
+  {% if font_locali %}<link rel="stylesheet" href="{{ url('static', path='fonts/fonts.css') }}">{% endif %}
+  <link rel="stylesheet" href="{{ url('static', path='sito.css') }}">
+</head>
+<body>
+  <a class="salto" href="#contenuto">Vai al contenuto</a>
+  <header class="barra">
+    <a class="marca" href="{{ url('home') }}">ade-mcp</a>
+    <nav aria-label="Principale">
+      <a href="{{ url('home') }}">Sezioni</a>
+      <a href="{{ url('cerca') }}">Cerca</a>
+      <a href="{{ url('installa') }}">Installa</a>
+    </nav>
+  </header>
+  <p class="avvertenza">{{ avvertenza }} Progetto non ufficiale, non è consulenza fiscale.</p>
+  <main id="contenuto" {% block main_attrs %}{% endblock %}>
+    {% block corpo %}{% endblock %}
+  </main>
+  <footer class="pie">
+    <p>
+      Open source · fonti ufficiali AdE ·
+      <a href="{{ repo }}">codice su GitHub</a> ·
+      <a href="{{ url('installa') }}">installa l'MCP</a>
+    </p>
+    <p>
+      Supporto: <a href="mailto:{{ supporto }}">{{ supporto }}</a>
+    </p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block titolo %}{{ pagina.titolo }}{% endblock %}
+{% block main_attrs %}class="stretto"{% endblock %}
+{% block corpo %}
+<h1>{{ pagina.titolo }}</h1>
+<p class="meta">
+  {{ pagina.tipo.value }} · {{ pagina.fonte.stato.value if pagina.fonte.stato else "sconosciuto" }}
+  {% if pagina.fonte.data_pubblicazione %} · {{ pagina.fonte.data_pubblicazione.isoformat() }}{% endif %}
+</p>
+<p class="fonte meta">
+  Fonte ufficiale:
+  <a href="{{ pagina.fonte.url_ufficiale }}">{{ pagina.fonte.url_ufficiale }}</a>
+</p>
+{% if pagina.sostituito_da %}
+<p class="meta">Sostituito da
+  <a href="{{ url('documento', id_documento=pagina.sostituito_da) }}">{{ pagina.sostituito_da }}</a>.
+</p>
+{% endif %}
+<article class="testo">{{ pagina.testo_markdown | md }}</article>
+{% if pagina.parti_totali > 1 %}
+<nav class="pagine" aria-label="Parti del documento">
+  <p>Parte {{ pagina.parte }} di {{ pagina.parti_totali }}.</p>
+  {% if pagina.parte > 1 %}
+  <a href="{{ url('documento', id_documento=pagina.id, parte=pagina.parte - 1) }}">Parte precedente</a>
+  {% endif %}
+  {% if pagina.parte < pagina.parti_totali %}
+  <a href="{{ url('documento', id_documento=pagina.id, parte=pagina.parte + 1) }}">Parte successiva</a>
+  {% endif %}
+</nav>
+{% endif %}
+{% endblock %}

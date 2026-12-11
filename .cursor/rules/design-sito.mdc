@@ -1,0 +1,16 @@
+---
+description: Regole UI del sito FastAPI/Jinja (ade-mcp)
+globs: src/ade_mcp/server/templates/**,src/ade_mcp/server/static/**
+alwaysApply: false
+---
+
+# Design sito
+
+Segui `docs/design.md`. In sintesi:
+
+- Direzione **Archivio fresco**: slate fresca, accento verde `#1a6b52`, marca `ade-mcp` in evidenza.
+- Font: **Syne** (UI/titoli), **Literata** (solo `.testo`). Niente Inter/Roboto; niente crema+Palatino+terracotta.
+- Home: hero con marca + una frase + CTA, poi elenco. Niente card, badge, dashboard.
+- Liste con bordo inferiore; fonte ufficiale in `.fonte`; CTA con `.pulsante` (non pill).
+- Rispetta `prefers-reduced-motion`; focus visibile; non imitare il portale AdE.
+- Se cambi token/layout/tipografia, aggiorna `docs/design.md`.

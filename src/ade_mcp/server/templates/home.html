@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% block titolo %}Home{% endblock %}
+{% block corpo %}
+<section class="eroe" aria-labelledby="marca-eroe">
+  <p class="occhiello">Documentazione AdE, organizzata</p>
+  <p id="marca-eroe" class="marca-eroe">ade-mcp</p>
+  <p class="sommario">
+    Schede e documenti ufficiali dell'Agenzia delle Entrate, in un albero curato
+    per persone e per agenti AI. Sempre con fonte e link ufficiale.
+  </p>
+  <div class="azioni">
+    <a class="pulsante" href="{{ url('installa') }}">Collega la tua AI</a>
+    <a class="pulsante pulsante-secondario" href="{{ url('cerca') }}">{% if statico %}Tutti i documenti{% else %}Cerca nei documenti{% endif %}</a>
+    <a class="pulsante pulsante-secondario" href="#sezioni">Sfoglia le sezioni</a>
+  </div>
+</section>
+
+<section id="sezioni" aria-labelledby="titolo-sezioni">
+  <h2 id="titolo-sezioni" class="sezione-titolo">Sezioni</h2>
+  <p class="sezione-aiuto">Argomenti curati, come sul sito ufficiale.</p>
+  {% if sezioni %}
+  <ul class="elenco">
+    {% for voce in sezioni %}
+    <li>
+      <a href="{{ url('sezione', slug=voce.slug) }}">{{ voce.titolo }}</a>
+      <p>{{ voce.descrizione }}</p>
+      <p class="meta">{{ voce.n_documenti }} documenti · aggiornata al {{ voce.aggiornato_al.isoformat() }}</p>
+    </li>
+    {% endfor %}
+  </ul>
+  {% else %}
+  <p>Nessuna sezione nell'indice.</p>
+  {% endif %}
+</section>
+{% endblock %}

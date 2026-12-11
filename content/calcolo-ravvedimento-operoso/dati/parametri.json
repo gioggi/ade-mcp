@@ -1,0 +1,65 @@
+{
+  "fonte_url": "https://www.agenziaentrate.gov.it/portale/schede/accertamenti/ravvedimento-operoso/come-regolarizzare-versimpo",
+  "documento_id": "scheda-come-regolarizzare-versimpo",
+  "formula_interessi": "imposta * tasso_percentuale * giorni / 36500",
+  "nota": "Percentuali sanzione e tassi legali dalla scheda ufficiale Come regolarizzare. La tabella ufficiale riporta le percentuali arrotondate a due decimali: dove il valore esatto ha più decimali, il campo esatta riporta la frazione (in punti percentuali) usata nel calcolo, così si arrotonda solo l'importo finale al centesimo. Solo omesso/tardivo versamento. Un tasso con al null resta in vigore finché la scheda non ne pubblica uno nuovo: a quel punto cambia fonte_hash e il calcolo va in da_rivedere.",
+  "tassi_legali": [
+    {"dal": "2019-01-01", "al": "2019-12-31", "percentuale": 0.8},
+    {"dal": "2020-01-01", "al": "2020-12-31", "percentuale": 0.05},
+    {"dal": "2021-01-01", "al": "2021-12-31", "percentuale": 0.01},
+    {"dal": "2022-01-01", "al": "2022-12-31", "percentuale": 1.25},
+    {"dal": "2023-01-01", "al": "2023-12-31", "percentuale": 5.0},
+    {"dal": "2024-01-01", "al": "2024-12-31", "percentuale": 2.5},
+    {"dal": "2025-01-01", "al": "2025-12-31", "percentuale": 2.0},
+    {"dal": "2026-01-01", "al": null, "percentuale": 1.6}
+  ],
+  "regimi": {
+    "prima_2024_09_01": {
+      "descrizione": "Violazioni commesse prima del 1° settembre 2024",
+      "fasce_sanzione_percentuale": [
+        {"giorni_max": 1, "percentuale": 0.1},
+        {"giorni_max": 2, "percentuale": 0.2},
+        {"giorni_max": 3, "percentuale": 0.3},
+        {"giorni_max": 4, "percentuale": 0.4},
+        {"giorni_max": 5, "percentuale": 0.5},
+        {"giorni_max": 6, "percentuale": 0.6},
+        {"giorni_max": 7, "percentuale": 0.7},
+        {"giorni_max": 8, "percentuale": 0.8},
+        {"giorni_max": 9, "percentuale": 0.9},
+        {"giorni_max": 10, "percentuale": 1.0},
+        {"giorni_max": 11, "percentuale": 1.1},
+        {"giorni_max": 12, "percentuale": 1.2},
+        {"giorni_max": 13, "percentuale": 1.3},
+        {"giorni_max": 14, "percentuale": 1.4},
+        {"giorni_max": 30, "percentuale": 1.5},
+        {"giorni_max": 90, "percentuale": 1.67, "esatta": "5/3"},
+        {"giorni_max": 365, "percentuale": 3.75},
+        {"giorni_max": 730, "percentuale": 4.29, "esatta": "30/7"},
+        {"giorni_max": null, "percentuale": 5.0}
+      ]
+    },
+    "dal_2024_09_01": {
+      "descrizione": "Violazioni commesse a partire dal 1° settembre 2024",
+      "fasce_sanzione_percentuale": [
+        {"giorni_max": 1, "percentuale": 0.08, "esatta": "1/12"},
+        {"giorni_max": 2, "percentuale": 0.17, "esatta": "1/6"},
+        {"giorni_max": 3, "percentuale": 0.25},
+        {"giorni_max": 4, "percentuale": 0.33, "esatta": "1/3"},
+        {"giorni_max": 5, "percentuale": 0.41, "esatta": "5/12"},
+        {"giorni_max": 6, "percentuale": 0.5},
+        {"giorni_max": 7, "percentuale": 0.58, "esatta": "7/12"},
+        {"giorni_max": 8, "percentuale": 0.66, "esatta": "2/3"},
+        {"giorni_max": 9, "percentuale": 0.75},
+        {"giorni_max": 10, "percentuale": 0.83, "esatta": "5/6"},
+        {"giorni_max": 11, "percentuale": 0.91, "esatta": "11/12"},
+        {"giorni_max": 12, "percentuale": 1.0},
+        {"giorni_max": 13, "percentuale": 1.08, "esatta": "13/12"},
+        {"giorni_max": 14, "percentuale": 1.16, "esatta": "7/6"},
+        {"giorni_max": 30, "percentuale": 1.25},
+        {"giorni_max": 90, "percentuale": 1.39, "esatta": "25/18"},
+        {"giorni_max": 365, "percentuale": 3.12, "esatta": "25/8"},
+        {"giorni_max": null, "percentuale": 3.57, "esatta": "25/7"}
+      ]
+    }
+  }
+}

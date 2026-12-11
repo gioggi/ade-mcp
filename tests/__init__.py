@@ -1,0 +1,1 @@
+"""Test di ade-mcp."""

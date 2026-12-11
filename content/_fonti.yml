@@ -1,0 +1,511 @@
+# Allowlist fonti + hub di sorveglianza.
+# Schema: docs/crawler.md.
+
+sezioni:
+  f24:
+    titolo: Versamenti modello F24
+    pagina_sezione: https://www.agenziaentrate.gov.it/portale/schede/pagamenti/f24
+    selettore_contenuto: "div.journal-content-article"
+    selettore_titolo: "h1.underline-blue, h1.underline"
+    fonti:
+      - url: 'https://www.agenziaentrate.gov.it/portale/risposta-alle-domande-pi%C3%B9-frequenti-modello-f24/770'
+        tipo_default: faq
+      - url: 'https://www.agenziaentrate.gov.it/portale/risposte-alle-domande-pi%C3%B9-frequenti-f24'
+        tipo_default: faq
+      - url: 'https://www.agenziaentrate.gov.it/portale/documents/20143/250689/Avvertenze+per+la+compilazione+del+modello_Avvertenze+modello+F24.pdf/fa5458b1-c37b-23db-a395-a730fe393fc5'
+        tipo_default: modello
+      - url: 'https://www.agenziaentrate.gov.it/portale/documents/20143/250689/Modello+di+versamento+unificato+-+F24+Ordinario_i+Modello+F24+%282%29.pdf/b773b043-a490-82de-550a-eda75246efa0'
+        tipo_default: modello
+      - url: 'https://www.agenziaentrate.gov.it/portale/schede/pagamenti/f24/modello-e-istruzioni-f24'
+        tipo_default: modello
+      - url: 'https://www.agenziaentrate.gov.it/portale/documents/20143/251856/Informativa+F24_03_12_2019.pdf/984aa6cf-dc69-8fe3-4040-7cb2c0fe52e4'
+        tipo_default: modello
+      - url: 'https://www.agenziaentrate.gov.it/portale/documents/20143/347425/15112010+provv+Modifiche+specifiche+tecniche+F24_Provv+modifica+specifiche+tecniche+F24.pdf/f7899225-a0a2-e9da-aee8-50a34c708a11'
+        tipo_default: provvedimento
+      - url: 'https://www.agenziaentrate.gov.it/portale/documents/20143/345555/24022012+estensione+modalita+versamento+unitario_provvedimento+-ADE-ADT+del+24.02.2012.pdf/ebcffd93-12a9-4c97-0ac5-3dfc05c2caf8'
+        tipo_default: provvedimento
+      - url: 'https://www.agenziaentrate.gov.it/portale/documents/20143/345495/12042012+IMU_PROVVEDIMENTO+del+12+aprile+2012-+modalit%C3%A0+di+versamento+IMU.pdf/1fc66daf-86a5-cf95-2e64-eb62eebcc330'
+        tipo_default: provvedimento
+      - url: 'https://www.agenziaentrate.gov.it/portale/documents/20143/345465/11052012+modifiche+al+modello+di+quietanza+mod.+F24_provvedimento+totalone.pdf/8e54fa6f-87a8-0358-0013-a935c7dfdcbf'
+        tipo_default: provvedimento
+      - url: 'https://www.agenziaentrate.gov.it/portale/documents/20143/345048/provvedimento+19062013+ADE_provvedimento+ADE+n.+75075+del+19.6.2013.pdf/92b1a841-85bd-3ea8-cad2-b3b65394b8ef'
+        tipo_default: provvedimento
+      - url: 'https://www.agenziaentrate.gov.it/portale/documents/20143/344510/Provvedimento+20112014+estensione+F24edEp_Provvedimento+del+20_11_2014+-+Agenzia+delle+Entrate.pdf/391e19c2-d91f-0a59-c31b-c74f89be21b2'
+        tipo_default: provvedimento
+      - url: 'https://www.agenziaentrate.gov.it/portale/documents/20143/343976/Provvedimento+17+marzo+2016+f24_Provvedimento+F23+F24+SUCCESSIONI.pdf/7a50cfd0-5156-0e1b-ed01-408785e9fd3c'
+        tipo_default: provvedimento
+      - url: 'https://www.agenziaentrate.gov.it/portale/documents/20143/296645/Provvedimento+26062018+estensione+versamenti+con+F24_Provvedimento_del+26+giugno+2018+.pdf/68ee5bc0-08c1-2791-67b3-98b477edd09b'
+        tipo_default: provvedimento
+      - url: 'https://www.agenziaentrate.gov.it/portale/documents/20143/296616/Provvedimento+09072018+F23+F24_Provvedimento+F23+F24+del+09072018.pdf/12a9524f-17ec-feea-f47f-577f1eec885f'
+        tipo_default: provvedimento
+      - url: 'https://www.agenziaentrate.gov.it/portale/documents/20143/2957159/provvedimento_381176_16.12.20.pdf/39e9f164-9b60-d4b8-b501-88a299a93940'
+        tipo_default: provvedimento
+      - url: 'https://www.agenziaentrate.gov.it/portale/documents/20143/6241354/Provvedimento_del_26_07_2024.pdf/4e2ee02c-0c6a-6161-9f19-4b435a43bc4d'
+        tipo_default: provvedimento
+      - url: 'https://www.agenziaentrate.gov.it/portale/-/provvedimento-del-31-gennaio-2025-art16'
+        tipo_default: provvedimento
+      - url: 'https://www.agenziaentrate.gov.it/portale/schede/pagamenti/f24/np-f24'
+        tipo_default: provvedimento
+        link_esterni: riferimento
+      - url: 'https://www.agenziaentrate.gov.it/portale/schede/pagamenti/f24/avvertenze-per-un-corretto-versamento-telematico'
+        tipo_default: scheda
+      - url: 'https://www.agenziaentrate.gov.it/portale/schede/pagamenti/f24/casi-frequenti-f24'
+        tipo_default: scheda
+      - url: 'https://www.agenziaentrate.gov.it/portale/schede/pagamenti/f24/come-effettuare-versamenti-f24'
+        tipo_default: scheda
+      - url: 'https://www.agenziaentrate.gov.it/portale/schede/pagamenti/f24/compilazione-invio-f24-via-web'
+        tipo_default: scheda
+      - url: 'https://www.agenziaentrate.gov.it/portale/schede/pagamenti/f24/cosa-f24'
+        tipo_default: scheda
+      - url: 'https://www.agenziaentrate.gov.it/portale/schede/pagamenti/f24/elenco-banche-convenzionate-f24'
+        tipo_default: scheda
+      - url: 'https://www.agenziaentrate.gov.it/portale/schede/pagamenti/f24/elenco-banche-convenzionate-f24/elenco-banche-f24-xcodice'
+        tipo_default: scheda
+      - url: 'https://www.agenziaentrate.gov.it/portale/schede/pagamenti/f24/elenco-banche-convenzionate-f24/elenco-banche-f24-xdenominazione'
+        tipo_default: scheda
+      - url: 'https://www.agenziaentrate.gov.it/portale/schede/pagamenti/f24'
+        tipo_default: scheda
+      - url: 'https://www.agenziaentrate.gov.it/portale/schede/pagamenti/f24/gli-errori-da-evitare-f24'
+        tipo_default: scheda
+      - url: 'https://www.agenziaentrate.gov.it/portale/schede/pagamenti/f24/specifiche-tecniche-f24-ordinario'
+        tipo_default: scheda
+    hub:
+      - url: https://www.agenziaentrate.gov.it/portale/schede/pagamenti/f24
+        pattern: '^https://www\.agenziaentrate\.gov\.it/portale/schede/pagamenti/f24/'
+      - url: https://www.agenziaentrate.gov.it/portale/schede/pagamenti/f24/np-f24
+        pattern: '^https://www\.agenziaentrate\.gov\.it/portale/(documents/.*\.pdf|-/provvedimento-)'
+      - url: https://www.agenziaentrate.gov.it/portale/schede/pagamenti/f24/modello-e-istruzioni-f24
+        pattern: '^https://www\.agenziaentrate\.gov\.it/portale/documents/.*\.pdf'
+    escludi:
+      - '^https://www\.agenziaentrate\.gov\.it/portale/schede/pagamenti/f24/modello-e-istruzioni-f24/(vordrucke|obrazec)-f24'
+      - '^https://www\.agenziaentrate\.gov\.it/portale/schede/pagamenti/f24/(sw-compilazione|proccontr)-f24'
+
+  ravvedimento-operoso:
+    titolo: Ravvedimento
+    pagina_sezione: https://www.agenziaentrate.gov.it/portale/schede/accertamenti/ravvedimento-operoso
+    selettore_contenuto: "div.journal-content-article"
+    selettore_titolo: "h1.underline-blue, h1.underline"
+    fonti:
+      - url: 'https://www.agenziaentrate.gov.it/portale/documents/20143/298563/Circolare+23E+del+09+giugno+2015_cir23E+del+09062015.pdf/be3da4e1-a330-5f17-518d-e12ede208447'
+        tipo_default: circolare
+      - url: 'https://www.agenziaentrate.gov.it/portale/documents/20143/299108/Circolare+27+02082013+errati+versamenti_circolare+27e.pdf/b544e616-6992-09ba-1c66-49b741359af3'
+        tipo_default: circolare
+      - url: 'https://www.agenziaentrate.gov.it/portale/documents/20143/298073/Circolare+42E12102016_CIRCOLARE+42_E+DEL+12+OTTOBRE+2016.pdf/6361ec88-c6c2-eec4-d61c-660b2c70e6f5'
+        tipo_default: circolare
+      - url: 'https://www.agenziaentrate.gov.it/portale/schede/accertamenti/ravvedimento-operoso/np-ravvedimento-operoso'
+        tipo_default: provvedimento
+        link_esterni: riferimento
+      - url: 'https://www.agenziaentrate.gov.it/portale/documents/20143/0/Risoluzione_38_E.pdf/2a9521e5-6671-1e7b-8353-ab2dba690abc'
+        tipo_default: risoluzione
+      - url: 'https://www.agenziaentrate.gov.it/portale/documents/20143/273250/risoluzione+67_2011_RIS67e%2Bdel%2B23.06.11.pdf/02a84117-e034-38a8-634e-f01289238013'
+        tipo_default: risoluzione
+      - url: 'https://www.agenziaentrate.gov.it/portale/documents/20143/2350628/RISOLUZIONE+F24+ATTI+PRIVATI.pdf/baed4898-952c-96e8-a26b-3e1bc63f4634'
+        tipo_default: risoluzione
+      - url: 'https://www.agenziaentrate.gov.it/portale/schede/accertamenti/ravvedimento-operoso/chi-e-quando'
+        tipo_default: scheda
+      - url: 'https://www.agenziaentrate.gov.it/portale/schede/accertamenti/ravvedimento-operoso/come-fare-versamenti'
+        tipo_default: scheda
+      - url: 'https://www.agenziaentrate.gov.it/portale/schede/accertamenti/ravvedimento-operoso/come-regolarizzare-versimpo'
+        tipo_default: scheda
+      - url: 'https://www.agenziaentrate.gov.it/portale/web/guest/schede/accertamenti/ravvedimento-operoso'
+        tipo_default: scheda
+      - url: 'https://www.agenziaentrate.gov.it/portale/schede/accertamenti/ravvedimento-operoso/schedai_ravvedimentooperoso'
+        tipo_default: scheda
+    hub:
+      - url: https://www.agenziaentrate.gov.it/portale/web/guest/schede/accertamenti/ravvedimento-operoso
+        pattern: '^https://www\.agenziaentrate\.gov\.it/portale/schede/accertamenti/ravvedimento-operoso/'
+      - url: https://www.agenziaentrate.gov.it/portale/schede/accertamenti/ravvedimento-operoso/np-ravvedimento-operoso
+        pattern: '^https://www\.agenziaentrate\.gov\.it/portale/documents/.*\.pdf'
+
+  codici-tributo:
+    titolo: Codici tributo F24
+    pagina_sezione: https://www.agenziaentrate.gov.it/portale/strumenti/codici-attivita-e-tributo/f24-codici-tributo-per-i-versamenti
+    selettore_contenuto: "div.journal-content-article"
+    selettore_titolo: "h1.underline-blue, h1.underline"
+    fonti:
+      - url: 'https://www.agenziaentrate.gov.it/portale/documents/20143/448411/Elenco+dei+codici+tributo+Aams+aggiornati+con+il+nuovo+formalismo+tipo+3_Tabella+codici+tributo+AAMS+con+il+nuovo+formalismo+Monopoli+tipo+3.pdf/bfa46ed9-4b10-1cb3-7858-6dcfee24f168'
+        tipo_default: scheda
+      - url: 'https://www.agenziaentrate.gov.it/portale/elenco-risoluzioni-istitutive-di-codici-tributo'
+        tipo_default: scheda
+      - url: 'https://www.agenziaentrate.gov.it/portale/strumenti/codici-attivita-e-tributo/f24-codici-tributo-per-i-versamenti'
+        tipo_default: scheda
+      - url: 'https://www.agenziaentrate.gov.it/portale/strumenti/codici-attivita-e-tributo/f24-codici-tributo-per-i-versamenti/tabelle-dei-codici-tributo-e-altri-codici-per-il-modello-f24/riepilogo-tabelle'
+        tipo_default: scheda
+      - url: 'https://www.agenziaentrate.gov.it/portale/strumenti/codici-attivita-e-tributo/f24-codici-tributo-per-i-versamenti/tabelle-dei-codici-tributo-e-altri-codici-per-il-modello-f24/tabella-codici-tributo-accise-monopoli-altri-versamenti-non-ammessi-in-compensazione'
+        tipo_default: scheda
+      - url: 'https://www.agenziaentrate.gov.it/portale/strumenti/codici-attivita-e-tributo/f24-codici-tributo-per-i-versamenti/tabelle-dei-codici-tributo-e-altri-codici-per-il-modello-f24/tabella-codici-tributo-erariali-e-regionali'
+        tipo_default: scheda
+      - url: 'https://www.agenziaentrate.gov.it/portale/documents/20143/448330/Tabella+codici+tributo+F24EP+aggiornata+al+1+ottobre+2026.pdf/319e2ff4-b1bf-dacb-0c87-392691c069a5'
+        tipo_default: scheda
+      - url: 'https://www.agenziaentrate.gov.it/portale/documents/20143/448384/Tabella_IMU_ICI+e+altri+tributi+comunali_27_03_2026.pdf/23808f04-662f-d49b-27d8-709f1ea886fb'
+        tipo_default: scheda
+      - url: 'https://www.agenziaentrate.gov.it/portale/strumenti/codici-attivita-e-tributo/f24-codici-tributo-per-i-versamenti/tabelle-dei-codici-tributo-e-altri-codici-per-il-modello-f24/tabella-t0-codici-delle-regioni-e-delle-province-autonome'
+        tipo_default: scheda
+      - url: 'https://www.agenziaentrate.gov.it/portale/strumenti/codici-attivita-e-tributo/f24-codici-tributo-per-i-versamenti/tabelle-dei-codici-tributo-e-altri-codici-per-il-modello-f24/tabella-t1-codici-degli-enti-locali'
+        tipo_default: scheda
+      - url: 'https://www.agenziaentrate.gov.it/portale/strumenti/codici-attivita-e-tributo/f24-codici-tributo-per-i-versamenti/tabelle-dei-codici-tributo-e-altri-codici-per-il-modello-f24/tabelle-banche-poste-pagamenti-dich-riservata'
+        tipo_default: scheda
+      - url: 'https://www.agenziaentrate.gov.it/portale/strumenti/codici-attivita-e-tributo/f24-codici-tributo-per-i-versamenti/tabelle-dei-codici-tributo-e-altri-codici-per-il-modello-f24/tabelle-codici-inps-e-enti-previdenziali-ed-assicurativi'
+        tipo_default: scheda
+      - url: 'https://www.agenziaentrate.gov.it/portale/strumenti/codici-attivita-e-tributo/f24-codici-tributo-per-i-versamenti/tabelle-dei-codici-tributo-e-altri-codici-per-il-modello-f24/tabelle-codici-per-tributi-locali'
+        tipo_default: scheda
+      - url: 'https://www.agenziaentrate.gov.it/portale/strumenti/codici-attivita-e-tributo/f24-codici-tributo-per-i-versamenti/tabelle-dei-codici-tributo-e-altri-codici-per-il-modello-f24'
+        tipo_default: scheda
+    hub:
+      - url: https://www.agenziaentrate.gov.it/portale/strumenti/codici-attivita-e-tributo/f24-codici-tributo-per-i-versamenti
+        pattern: '^https://www\.agenziaentrate\.gov\.it/portale/strumenti/codici-attivita-e-tributo/f24-codici-tributo-per-i-versamenti/'
+
+  # --- Dichiarazione dei redditi (ricognizione 2026-12-03, vedi docs/mappa-sito.md) ---
+  modello-730:
+    titolo: Modello 730/2026
+    pagina_sezione: https://www.agenziaentrate.gov.it/portale/730-2026-cittadini
+    selettore_contenuto: "div.journal-content-article"
+    selettore_titolo: "h1.underline-blue, h1.underline"
+    fonti:
+      - url: 'https://www.agenziaentrate.gov.it/portale/730-2026/che-cos-cittadini'
+        tipo_default: scheda
+        id: scheda-730-2026-che-cos-e
+      - url: 'https://www.agenziaentrate.gov.it/portale/730-2026/chi-puo-presentare-il-730-cittadini'
+        tipo_default: scheda
+        id: scheda-730-2026-chi-puo-presentare
+      - url: 'https://www.agenziaentrate.gov.it/portale/quando-e-come-presentare-il-730-2026-cittadini'
+        tipo_default: scheda
+        id: scheda-730-2026-quando-e-come-presentare
+      - url: 'https://www.agenziaentrate.gov.it/portale/730-2026/modello-e-istruzioni-cittadini'
+        tipo_default: scheda
+        id: scheda-730-2026-modello-e-istruzioni
+      - url: 'https://www.agenziaentrate.gov.it/portale/documents/20143/9764684/730_2026_istruzioni_+agg+28+05+2026.pdf/0965387c-8738-287a-9378-1d038b997833'
+        tipo_default: istruzioni
+        id: istruzioni-730-2026
+        titolo: Modello 730/2026 - Istruzioni per la compilazione (aggiornate al 28 maggio 2026)
+      - url: 'https://www.agenziaentrate.gov.it/portale/risposte-alle-domande-piu-frequenti-730-2026-cittadini'
+        tipo_default: faq
+        id: faq-730-2026
+      - url: 'https://www.agenziaentrate.gov.it/portale/730-2026/normativa-e-prassi-cittadini'
+        tipo_default: scheda
+        id: scheda-730-2026-normativa-e-prassi
+        link_esterni: riferimento
+    hub:
+      - url: https://www.agenziaentrate.gov.it/portale/cittadini/dichiarazioni
+        pattern: '^https://www\.agenziaentrate\.gov\.it/portale/730-20\d\d'
+      - url: https://www.agenziaentrate.gov.it/portale/730-2026/che-cos-cittadini
+        pattern: '^https://www\.agenziaentrate\.gov\.it/portale/[^/]*730-2026'
+      - url: https://www.agenziaentrate.gov.it/portale/730-2026/modello-e-istruzioni-cittadini
+        pattern: '^https://www\.agenziaentrate\.gov\.it/portale/documents/'
+    # Escluse dal report: moduli in bianco, software, specifiche tecniche, pagine-menu già coperte.
+    escludi:
+      - '^https://www\.agenziaentrate\.gov\.it/portale/730-2026-cittadini$'
+      - '/730-2026/procedura-di-controllo-'
+      - '/documents/.*(730_modello_2026|730_EDITABILE|Allegato_[123]|Elenco\+Annuale\+Addizionale|non\+statali)'
+      - '/documents/d/guest/elenco-aggiornamenti-modello-730'
+
+  redditi-persone-fisiche:
+    titolo: Modello Redditi Persone fisiche 2026
+    pagina_sezione: https://www.agenziaentrate.gov.it/portale/modello-redditi-persone-fisiche-2026-cittadini
+    selettore_contenuto: "div.journal-content-article"
+    selettore_titolo: "h1.underline-blue, h1.underline"
+    fonti:
+      - url: 'https://www.agenziaentrate.gov.it/portale/modello-redditi-persone-fisiche-2026/che-cos-cittadini'
+        tipo_default: scheda
+        id: scheda-redditi-pf-2026-che-cos-e
+      - url: 'https://www.agenziaentrate.gov.it/portale/modello-redditi-persone-fisiche-2026/quando-e-come-presentare-il-modello-redditi-persone-fisiche-cittadini'
+        tipo_default: scheda
+        id: scheda-redditi-pf-2026-quando-e-come-presentare
+      - url: 'https://www.agenziaentrate.gov.it/portale/modello-redditi-persone-fisiche-2026/come-pagare-le-imposte-cittadini'
+        tipo_default: scheda
+        id: scheda-redditi-pf-2026-come-pagare-le-imposte
+      - url: 'https://www.agenziaentrate.gov.it/portale/modello-redditi-persone-fisiche-2026/modello-e-istruzioni-cittadini'
+        tipo_default: scheda
+        id: scheda-redditi-pf-2026-modello-e-istruzioni
+      - url: 'https://www.agenziaentrate.gov.it/portale/documents/d/guest/pf1_istruzioni_2026_agg-28-05-2026'
+        tipo_default: istruzioni
+        id: istruzioni-redditi-pf-2026-fascicolo-1
+        titolo: Redditi Persone fisiche 2026 - Istruzioni per la compilazione, fascicolo 1 (aggiornate al 28 maggio 2026)
+      - url: 'https://www.agenziaentrate.gov.it/portale/documents/d/guest/pf2_istruzioni_2026_agg-13-05-2026'
+        tipo_default: istruzioni
+        id: istruzioni-redditi-pf-2026-fascicolo-2
+        titolo: Redditi Persone fisiche 2026 - Istruzioni per la compilazione, fascicolo 2 (aggiornate al 13 maggio 2026)
+      - url: 'https://www.agenziaentrate.gov.it/portale/documents/d/guest/pf3_istruzioni_2026_agg-13-05-2026'
+        tipo_default: istruzioni
+        id: istruzioni-redditi-pf-2026-fascicolo-3
+        titolo: Redditi Persone fisiche 2026 - Istruzioni per la compilazione, fascicolo 3 (aggiornate al 13 maggio 2026)
+      - url: 'https://www.agenziaentrate.gov.it/portale/risposte-ai-quesiti-piu-frequenti-rpf-cittadini'
+        tipo_default: faq
+        id: faq-redditi-pf-2026
+      - url: 'https://www.agenziaentrate.gov.it/portale/modello-redditi-persone-fisiche-2026/normativa-e-prassi-cittadini'
+        tipo_default: scheda
+        id: scheda-redditi-pf-2026-normativa-e-prassi
+        link_esterni: riferimento
+    hub:
+      - url: https://www.agenziaentrate.gov.it/portale/cittadini/dichiarazioni
+        pattern: '^https://www\.agenziaentrate\.gov\.it/portale/modello-redditi-persone-fisiche-20\d\d'
+      - url: https://www.agenziaentrate.gov.it/portale/modello-redditi-persone-fisiche-2026/modello-e-istruzioni-cittadini
+        pattern: '^https://www\.agenziaentrate\.gov\.it/portale/documents/'
+    # Escluse dal report: moduli in bianco, software, specifiche tecniche, pagine-menu già coperte.
+    escludi:
+      - '/documents/d/guest/(pf[123]_modello_|aggiornamento-rpf-|informazioni-per-la-detrazione|elenco-annuale-addizionale)'
+
+  dichiarazione-precompilata:
+    titolo: Dichiarazione precompilata
+    pagina_sezione: https://www.agenziaentrate.gov.it/portale/schede/dichiarazioni/dichiarazione-precompilata
+    selettore_contenuto: "div.journal-content-article"
+    selettore_titolo: "h1.underline-blue, h1.underline"
+    fonti:
+      - url: 'https://www.agenziaentrate.gov.it/portale/schede/dichiarazioni/dichiarazione-precompilata/cose-dich-precompilata'
+        tipo_default: scheda
+        id: scheda-precompilata-che-cos-e
+      - url: 'https://www.agenziaentrate.gov.it/portale/schede/dichiarazioni/dichiarazione-precompilata/precompilata'
+        tipo_default: scheda
+        id: scheda-precompilata-2026
+      - url: 'https://www.agenziaentrate.gov.it/portale/schede/dichiarazioni/dichiarazione-precompilata/accedi-alla-tua-precompilata'
+        tipo_default: scheda
+        id: scheda-precompilata-accedi
+      - url: 'https://www.agenziaentrate.gov.it/portale/schede/dichiarazioni/dichiarazione-precompilata/normativa-e-prassi'
+        tipo_default: scheda
+        id: scheda-precompilata-normativa-e-prassi
+        link_esterni: riferimento
+    hub:
+      - url: https://www.agenziaentrate.gov.it/portale/schede/dichiarazioni/dichiarazione-precompilata
+        pattern: '^https://www\.agenziaentrate\.gov\.it/portale/schede/dichiarazioni/dichiarazione-precompilata/'
+
+  versamento-imposte-redditi:
+    titolo: Versamento delle imposte sui redditi
+    pagina_sezione: https://www.agenziaentrate.gov.it/portale/schede/pagamenti/imposte-sui-redditi
+    selettore_contenuto: "div.journal-content-article"
+    selettore_titolo: "h1.underline-blue, h1.underline"
+    fonti:
+      - url: 'https://www.agenziaentrate.gov.it/portale/schede/pagamenti/imposte-sui-redditi/cosa-imposte-sui-redditi'
+        tipo_default: scheda
+        id: scheda-imposte-sui-redditi-che-cos-e
+    hub:
+      - url: https://www.agenziaentrate.gov.it/portale/schede/pagamenti/imposte-sui-redditi
+        pattern: '^https://www\.agenziaentrate\.gov\.it/portale/schede/pagamenti/imposte-sui-redditi/'
+
+  isa:
+    titolo: Indici sintetici di affidabilità (ISA)
+    pagina_sezione: https://www.agenziaentrate.gov.it/portale/schede/dichiarazioni/isa-2020
+    selettore_contenuto: "div.journal-content-article"
+    selettore_titolo: "h1.underline-blue, h1.underline"
+    fonti:
+      - url: 'https://www.agenziaentrate.gov.it/portale/schede/dichiarazioni/isa-2020/scheda-info-isa-2020'
+        tipo_default: scheda
+        id: scheda-isa-che-cos-e
+      - url: 'https://www.agenziaentrate.gov.it/portale/schede/dichiarazioni/isa-2020/npisa'
+        tipo_default: scheda
+        id: scheda-isa-normativa-e-prassi
+        link_esterni: riferimento
+    hub:
+      - url: https://www.agenziaentrate.gov.it/portale/schede/dichiarazioni/isa-2020
+        pattern: '^https://www\.agenziaentrate\.gov\.it/portale/schede/dichiarazioni/isa-2020/'
+    # Escluse dal report: moduli in bianco, software, specifiche tecniche, pagine-menu già coperte.
+    escludi:
+      - '/isa-2020/(commissione-degli-esperti|incontri-con-le-organizzazioni)'
+
+  # --- IVA ---
+  versamenti-iva:
+    titolo: Versamenti IVA (periodici, acconto, annuale)
+    pagina_sezione: https://www.agenziaentrate.gov.it/portale/schede/pagamenti/f24ivap10
+    selettore_contenuto: "div.journal-content-article"
+    selettore_titolo: "h1.underline-blue, h1.underline"
+    fonti:
+      - url: 'https://www.agenziaentrate.gov.it/portale/schede/pagamenti/f24ivap10/cosa-versivaperiodica'
+        tipo_default: scheda
+        id: scheda-iva-periodica-che-cos-e
+      - url: 'https://www.agenziaentrate.gov.it/portale/schede/pagamenti/f24ivap10/come-e-quando-si-versa'
+        tipo_default: scheda
+        id: scheda-iva-periodica-come-e-quando-si-versa
+      - url: 'https://www.agenziaentrate.gov.it/portale/schede/pagamenti/f24-acconto-iva-f24ivaacc/cosa-f24-iva-acconto'
+        tipo_default: scheda
+        id: scheda-acconto-iva-che-cos-e
+      - url: 'https://www.agenziaentrate.gov.it/portale/schede/pagamenti/f24-acconto-iva-f24ivaacc/chi-deve-versare-f24ivaacc'
+        tipo_default: scheda
+        id: scheda-acconto-iva-chi-deve-versare
+      - url: 'https://www.agenziaentrate.gov.it/portale/schede/pagamenti/f24-acconto-iva-f24ivaacc/come-si-calcola-f24ivaacc'
+        tipo_default: scheda
+        id: scheda-acconto-iva-come-si-calcola
+      - url: 'https://www.agenziaentrate.gov.it/portale/schede/pagamenti/f24-acconto-iva-f24ivaacc/come-si-versa-f24ivaacc'
+        tipo_default: scheda
+        id: scheda-acconto-iva-come-si-versa
+      - url: 'https://www.agenziaentrate.gov.it/portale/schede/pagamenti/f24-acconto-iva-f24ivaacc/casi-particolari-f24ivaacc'
+        tipo_default: scheda
+        id: scheda-acconto-iva-casi-particolari
+      - url: 'https://www.agenziaentrate.gov.it/portale/schede/pagamenti/f24-iva-annuale/cosa-f24-iva-annuale'
+        tipo_default: scheda
+        id: scheda-iva-annuale-che-cos-e
+      - url: 'https://www.agenziaentrate.gov.it/portale/schede/pagamenti/f24-iva-annuale/come-e-quando-si-versa'
+        tipo_default: scheda
+        id: scheda-iva-annuale-come-e-quando-si-versa
+    hub:
+      - url: https://www.agenziaentrate.gov.it/portale/schede/pagamenti/f24ivap10
+        pattern: '^https://www\.agenziaentrate\.gov\.it/portale/schede/pagamenti/f24ivap10/'
+      - url: https://www.agenziaentrate.gov.it/portale/schede/pagamenti/f24-acconto-iva-f24ivaacc
+        pattern: '^https://www\.agenziaentrate\.gov\.it/portale/schede/pagamenti/f24-acconto-iva-f24ivaacc/'
+      - url: https://www.agenziaentrate.gov.it/portale/schede/pagamenti/f24-iva-annuale
+        pattern: '^https://www\.agenziaentrate\.gov\.it/portale/schede/pagamenti/f24-iva-annuale/'
+
+  liquidazioni-periodiche-iva:
+    titolo: Comunicazione delle liquidazioni periodiche IVA (LIPE)
+    pagina_sezione: https://www.agenziaentrate.gov.it/portale/schede/comunicazioni/liquidazioni-periodiche-iva
+    selettore_contenuto: "div.journal-content-article"
+    selettore_titolo: "h1.underline-blue, h1.underline"
+    fonti:
+      - url: 'https://www.agenziaentrate.gov.it/portale/schede/comunicazioni/liquidazioni-periodiche-iva/infogen_comunicaz_liquidaz_per_iva'
+        tipo_default: scheda
+        id: scheda-lipe-che-cos-e
+      - url: 'https://www.agenziaentrate.gov.it/portale/schede/comunicazioni/liquidazioni-periodiche-iva/modalita_trasmissione_liquidaz_per_iva'
+        tipo_default: scheda
+        id: scheda-lipe-modalita-di-trasmissione
+      - url: 'https://www.agenziaentrate.gov.it/portale/schede/comunicazioni/liquidazioni-periodiche-iva/faq-liquidaz-iva'
+        tipo_default: faq
+        id: faq-lipe
+      - url: 'https://www.agenziaentrate.gov.it/portale/documents/20143/5986193/IVA+period_2024.pdf/04990f53-edc9-048a-c953-49592ebea05f'
+        tipo_default: istruzioni
+        id: istruzioni-lipe
+        titolo: Comunicazione liquidazioni periodiche IVA - Modello e istruzioni
+      - url: 'https://www.agenziaentrate.gov.it/portale/schede/comunicazioni/liquidazioni-periodiche-iva/normativa-e-prassi-comunicazione-delle-liquidazioni-periodiche-iva'
+        tipo_default: scheda
+        id: scheda-lipe-normativa-e-prassi
+        link_esterni: riferimento
+    hub:
+      - url: https://www.agenziaentrate.gov.it/portale/schede/comunicazioni/liquidazioni-periodiche-iva
+        pattern: '^https://www\.agenziaentrate\.gov\.it/portale/schede/comunicazioni/liquidazioni-periodiche-iva/'
+      - url: https://www.agenziaentrate.gov.it/portale/schede/comunicazioni/liquidazioni-periodiche-iva/modello-e-istruzioni-_comunicaz-liquidaz-per-iva
+        pattern: '^https://www\.agenziaentrate\.gov\.it/portale/documents/'
+    # Escluse dal report: moduli in bianco, software, specifiche tecniche, pagine-menu già coperte.
+    escludi:
+      - '/liquidazioni-periodiche-iva/(modello-e-istruzioni-|swcompilazione-|swcontrollo-|st-comunicazione)'
+
+  dichiarazione-iva:
+    titolo: Dichiarazione IVA 2026
+    pagina_sezione: https://www.agenziaentrate.gov.it/portale/iva-2026-professionisti
+    selettore_contenuto: "div.journal-content-article"
+    selettore_titolo: "h1.underline-blue, h1.underline"
+    fonti:
+      - url: 'https://www.agenziaentrate.gov.it/portale/iva-2026/che-cos-professionisti'
+        tipo_default: scheda
+        id: scheda-iva-2026-che-cos-e
+      - url: 'https://www.agenziaentrate.gov.it/portale/iva-2026/contribuenti-esonerati-dalla-dichiarazione-iva-professionisti'
+        tipo_default: scheda
+        id: scheda-iva-2026-contribuenti-esonerati
+      - url: 'https://www.agenziaentrate.gov.it/portale/documents/20143/9602686/IVA_ANNUALE_2026_istr.pdf/2a42fb92-1b76-229a-d0f5-06069d79b514'
+        tipo_default: istruzioni
+        id: istruzioni-iva-2026
+        titolo: Dichiarazione IVA 2026 - Istruzioni per la compilazione del modello IVA annuale
+      - url: 'https://www.agenziaentrate.gov.it/portale/iva-2026/normativa-e-prassi-professionisti'
+        tipo_default: scheda
+        id: scheda-iva-2026-normativa-e-prassi
+        link_esterni: riferimento
+    hub:
+      - url: https://www.agenziaentrate.gov.it/portale/professionisti/dichiarazioni/dichiarazioni-iva
+        pattern: '^https://www\.agenziaentrate\.gov\.it/portale/iva-20\d\d'
+      - url: https://www.agenziaentrate.gov.it/portale/iva-2026/modello-e-istruzioni-professionisti
+        pattern: '^https://www\.agenziaentrate\.gov\.it/portale/documents/'
+    # Escluse dal report: moduli in bianco, software, specifiche tecniche, pagine-menu già coperte.
+    escludi:
+      - '/documents/.*IVA_ANNUALE_2026_mod\.pdf'
+
+  fatturazione-elettronica:
+    titolo: Fatture elettroniche e corrispettivi
+    pagina_sezione: https://www.agenziaentrate.gov.it/portale/schede/comunicazioni/fatture-e-corrispettivi
+    selettore_contenuto: "div.journal-content-article"
+    selettore_titolo: "h1.underline-blue, h1.underline"
+    fonti:
+      - url: 'https://www.agenziaentrate.gov.it/portale/schede/comunicazioni/fatture-e-corrispettivi/infogen_fatture_corrispettivi'
+        tipo_default: scheda
+        id: scheda-fatture-e-corrispettivi-che-cos-e
+      - url: 'https://www.agenziaentrate.gov.it/portale/schede/comunicazioni/fatture-e-corrispettivi/faq-fe/risposte-alle-domande-piu-frequenti-categoria/compilazione-della-fattura-elettronica'
+        tipo_default: faq
+        id: faq-fattura-elettronica-compilazione
+      - url: 'https://www.agenziaentrate.gov.it/portale/schede/comunicazioni/fatture-e-corrispettivi/faq-fe/risposte-alle-domande-piu-frequenti-categoria/consultazione-fatture'
+        tipo_default: faq
+        id: faq-fattura-elettronica-consultazione
+      - url: 'https://www.agenziaentrate.gov.it/portale/schede/comunicazioni/fatture-e-corrispettivi/faq-fe/risposte-alle-domande-piu-frequenti-categoria/emissione-delle-fatture-elettroniche'
+        tipo_default: faq
+        id: faq-fattura-elettronica-emissione
+      - url: 'https://www.agenziaentrate.gov.it/portale/schede/comunicazioni/fatture-e-corrispettivi/faq-fe/risposte-alle-domande-piu-frequenti-categoria/esoneri'
+        tipo_default: faq
+        id: faq-fattura-elettronica-esoneri
+      - url: 'https://www.agenziaentrate.gov.it/portale/schede/comunicazioni/fatture-e-corrispettivi/faq-fe/risposte-alle-domande-piu-frequenti-categoria/fatture-verso-e-da-soggetti-stranieri-transfrontaliere'
+        tipo_default: faq
+        id: faq-fattura-elettronica-transfrontaliere
+      - url: 'https://www.agenziaentrate.gov.it/portale/schede/comunicazioni/fatture-e-corrispettivi/faq-fe/risposte-alle-domande-piu-frequenti-categoria/fatture-elettroniche-verso-consumatori-finali-non-piva'
+        tipo_default: faq
+        id: faq-fattura-elettronica-consumatori-finali
+      - url: 'https://www.agenziaentrate.gov.it/portale/schede/comunicazioni/fatture-e-corrispettivi/faq-fe/risposte-alle-domande-piu-frequenti-categoria/modalita-di-trasmissione-delle-fatture-elettroniche'
+        tipo_default: faq
+        id: faq-fattura-elettronica-trasmissione
+      - url: 'https://www.agenziaentrate.gov.it/portale/schede/comunicazioni/fatture-e-corrispettivi/faq-fe/risposte-alle-domande-piu-frequenti-categoria/prestazioni-sanitarie'
+        tipo_default: faq
+        id: faq-fattura-elettronica-prestazioni-sanitarie
+      - url: 'https://www.agenziaentrate.gov.it/portale/schede/comunicazioni/fatture-e-corrispettivi/faq-fe/risposte-alle-domande-piu-frequenti-categoria/registrazione-e-conservazione-delle-fatture'
+        tipo_default: faq
+        id: faq-fattura-elettronica-registrazione-e-conservazione
+      - url: 'https://www.agenziaentrate.gov.it/portale/schede/comunicazioni/fatture-e-corrispettivi/faq-fe/risposte-alle-domande-piu-frequenti-categoria/autofatture'
+        tipo_default: faq
+        id: faq-fattura-elettronica-autofatture
+      - url: 'https://www.agenziaentrate.gov.it/portale/schede/comunicazioni/fatture-e-corrispettivi/faq-fe/risposte-alle-domande-piu-frequenti-categoria/sanzioni'
+        tipo_default: faq
+        id: faq-fattura-elettronica-sanzioni
+      - url: 'https://www.agenziaentrate.gov.it/portale/schede/comunicazioni/fatture-e-corrispettivi/faq-fe/risposte-alle-domande-piu-frequenti-categoria/software'
+        tipo_default: faq
+        id: faq-fattura-elettronica-software
+      - url: 'https://www.agenziaentrate.gov.it/portale/schede/comunicazioni/fatture-e-corrispettivi/normativa-e-prassi-fatture-e-corrispettivi'
+        tipo_default: scheda
+        id: scheda-fatture-e-corrispettivi-normativa-e-prassi
+        link_esterni: riferimento
+      - url: 'https://www.agenziaentrate.gov.it/portale/documents/d/guest/la_fattura_elettronica'
+        tipo_default: guida
+        id: guida-la-fattura-elettronica
+        titolo: La fattura elettronica e i servizi gratuiti dell'Agenzia delle Entrate (guida)
+    hub:
+      - url: https://www.agenziaentrate.gov.it/portale/schede/comunicazioni/fatture-e-corrispettivi
+        pattern: '^https://www\.agenziaentrate\.gov\.it/portale/schede/comunicazioni/fatture-e-corrispettivi/'
+      - url: https://www.agenziaentrate.gov.it/portale/schede/comunicazioni/fatture-e-corrispettivi/faq-fe/risposte-alle-domande-piu-frequenti-categoria
+        pattern: '^https://www\.agenziaentrate\.gov\.it/portale/schede/comunicazioni/fatture-e-corrispettivi/faq-fe/'
+    # Escluse dal report: moduli in bianco, software, specifiche tecniche, pagine-menu già coperte.
+    escludi:
+      - '/fatture-e-corrispettivi/(modello-delega|acc-servizio|software-compilazione|fatture-e-corrispettivi-st)'
+      - '/fatture-e-corrispettivi/faq-fe(/risposte-alle-domande-piu-frequenti-(tutte|categoria))?$'
+
+  # --- Partita IVA ---
+  partita-iva:
+    titolo: Partita IVA persone fisiche (modello AA9/12)
+    pagina_sezione: https://www.agenziaentrate.gov.it/portale/schede/istanze/aa9_11-apertura-variazione-chiusura-pf
+    selettore_contenuto: "div.journal-content-article"
+    selettore_titolo: "h1.underline-blue, h1.underline"
+    fonti:
+      - url: 'https://www.agenziaentrate.gov.it/portale/schede/istanze/aa9_11-apertura-variazione-chiusura-pf/scheda-informativa-aa9_11'
+        tipo_default: scheda
+        id: scheda-partita-iva-che-cos-e
+      - url: 'https://www.agenziaentrate.gov.it/portale/schede/istanze/aa9_11-apertura-variazione-chiusura-pf/quando-utilizzare'
+        tipo_default: scheda
+        id: scheda-partita-iva-come-aprire
+      - url: 'https://www.agenziaentrate.gov.it/portale/schede/istanze/aa9_11-apertura-variazione-chiusura-pf/come-variare-o-chiudere'
+        tipo_default: scheda
+        id: scheda-partita-iva-come-variare-o-chiudere
+      - url: 'https://www.agenziaentrate.gov.it/portale/schede/istanze/aa9_11-apertura-variazione-chiusura-pf/la-chiusura-ufficio-della-partita-iva'
+        tipo_default: scheda
+        id: scheda-partita-iva-chiusura-d-ufficio
+      - url: 'https://www.agenziaentrate.gov.it/portale/schede/istanze/aa9_11-apertura-variazione-chiusura-pf/autorizzazione-per-effettuare-operazioni-intracomunitarie'
+        tipo_default: scheda
+        id: scheda-partita-iva-operazioni-intracomunitarie
+      - url: 'https://www.agenziaentrate.gov.it/portale/apertura-della-partita-iva-di-persone-fisiche-che-esercitano-arti-o-professioni'
+        tipo_default: scheda
+        id: scheda-apertura-partita-iva-arti-e-professioni
+      - url: 'https://www.agenziaentrate.gov.it/portale/documents/20143/6020466/AA9_12+istruzioni_2026.pdf/e853f0dc-fdff-b7d0-b2db-1e49ceccb120'
+        tipo_default: istruzioni
+        id: istruzioni-aa9-12-2026
+        titolo: Modello AA9/12 - Istruzioni per la compilazione (2026)
+      - url: 'https://www.agenziaentrate.gov.it/portale/schede/istanze/aa9_11-apertura-variazione-chiusura-pf/np-pi-pf-aa9_11'
+        tipo_default: scheda
+        id: scheda-partita-iva-normativa-e-prassi
+        link_esterni: riferimento
+    hub:
+      - url: https://www.agenziaentrate.gov.it/portale/schede/istanze/aa9_11-apertura-variazione-chiusura-pf
+        pattern: '^https://www\.agenziaentrate\.gov\.it/portale/schede/istanze/aa9_11-apertura-variazione-chiusura-pf/'
+      - url: https://www.agenziaentrate.gov.it/portale/schede/istanze/aa9_11-apertura-variazione-chiusura-pf/modello-e-istr-pi-pf
+        pattern: '^https://www\.agenziaentrate\.gov\.it/portale/documents/'
+    # Escluse dal report: moduli in bianco, software, specifiche tecniche, pagine-menu già coperte.
+    escludi:
+      - '/aa9_11-apertura-variazione-chiusura-pf/(modello-e-istr-pi-pf|sw-compilazione|procedura-controllo|specifiche-tecniche)'
+      - '/documents/(d/guest/motivo-aggiornamento-aa9|.*Modello\+aa9_AA9_12\+modello\.pdf|.*Caratteristiche\+tecniche\+per\+la\+stampa)'

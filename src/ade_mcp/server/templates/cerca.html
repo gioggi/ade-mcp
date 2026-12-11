@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+{% block titolo %}Cerca{% endblock %}
+{% block main_attrs %}class="stretto"{% endblock %}
+{% block corpo %}
+<h1>Cerca</h1>
+<p class="sezione-aiuto">Cerca nei documenti indicizzati. I risultati rimandano sempre alla fonte ufficiale.</p>
+<form class="ricerca" action="{{ url('cerca') }}" method="get">
+  <label for="q">Testo</label>
+  <input id="q" name="q" type="search" value="{{ q }}" required>
+  <label for="sezione">Sezione</label>
+  <input id="sezione" name="sezione" type="text" value="{{ sezione }}" placeholder="slug, facoltativo">
+  <button type="submit">Cerca</button>
+</form>
+{% if errore %}
+<p class="errore">{{ errore }}</p>
+{% if suggerimenti %}
+<p>Sezioni simili:</p>
+<ul class="elenco">
+  {% for slug in suggerimenti %}
+  <li><a href="{{ url('sezione', slug=slug) }}">{{ slug }}</a></li>
+  {% endfor %}
+</ul>
+{% endif %}
+{% elif cercato and not risultati %}
+<p>Nessun passaggio trovato.</p>
+{% elif risultati %}
+<ul class="elenco">
+  {% for voce in risultati %}
+  <li>
+    <a href="{{ url('documento', id_documento=voce.documento_id) }}">{{ voce.titolo }}</a>
+    <p>{{ voce.snippet }}</p>
+    <p class="meta">{{ voce.sezione }} · {{ voce.tipo.value }} · {{ voce.fonte.url_ufficiale }}</p>
+  </li>
+  {% endfor %}
+</ul>
+{% endif %}
+{% endblock %}

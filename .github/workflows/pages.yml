@@ -1,0 +1,68 @@
+# Sito statico su GitHub Pages.
+#
+# Genera l'HTML con `ade-mcp sito build` da index.sqlite e lo pubblica su Pages.
+# Gira a ogni push su main (anche quando si fa il merge di una PR del crawl, che
+# aggiorna index.sqlite) e a mano da Actions > Pages > Run workflow.
+#
+# Il server MCP non gira su Pages: il sito serve a consultare i documenti e spiega
+# come avviare l'MCP in locale (pagina /installa/).
+#
+# Una tantum: Settings > Pages > Build and deployment > Source = "GitHub Actions".
+
+name: Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: true
+          python-version: "3.15"
+      - run: uv sync --locked
+
+      # Se i font non sono nel repository li scarica qui, così il browser di chi
+      # visita il sito non contatta Google. Se il download fallisce il sito usa i
+      # font di sistema.
+      - name: Font ospitati in locale
+        if: hashFiles('src/ade_mcp/server/static/fonts/fonts.css') == ''
+        continue-on-error: true
+        run: uv run python scripts/scarica_font.py
+
+      - uses: actions/configure-pages@v5
+        id: pages
+
+      - name: Genera il sito
+        env:
+          BASE: ${{ steps.pages.outputs.base_path }}
+        run: uv run ade-mcp sito build --output _site --base "${BASE:-/}"
+
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deployment

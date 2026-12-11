@@ -1,0 +1,31 @@
+name: Bug
+description: Il server, il crawler o il sito non si comportano come dovrebbero.
+title: "Bug: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: cosa
+    attributes:
+      label: Cosa succede
+      description: Comportamento osservato e messaggio di errore.
+    validations:
+      required: true
+  - type: textarea
+    id: atteso
+    attributes:
+      label: Cosa ti aspettavi
+    validations:
+      required: true
+  - type: textarea
+    id: riproduzione
+    attributes:
+      label: Come riprodurlo
+      description: Comando, chiamata MCP (tool e argomenti) o pagina.
+      render: text
+    validations:
+      required: true
+  - type: input
+    id: versione
+    attributes:
+      label: Versione o commit
+      description: Output di `git rev-parse --short HEAD`, oppure URL pubblico usato.
