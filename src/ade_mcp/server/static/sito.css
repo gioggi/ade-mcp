@@ -496,3 +496,15 @@ button[type="submit"]:hover {
   border-radius: 0.2rem;
   overflow-wrap: anywhere;
 }
+
+/* Home: argomenti di primo livello sotto ogni radice. */
+.elenco .argomenti a {
+  font-size: 0.98rem;
+  font-weight: 600;
+  letter-spacing: 0;
+  color: var(--accento);
+}
+
+.elenco .argomenti a:hover {
+  color: var(--accento-scuro);
+}

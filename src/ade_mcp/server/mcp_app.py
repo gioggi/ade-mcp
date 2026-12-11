@@ -489,9 +489,11 @@ def _testo_sezioni(indice: Indice) -> str:
     for voce in elenco:
         if not isinstance(voce, VoceSezione):
             continue
+        riepilogo = indice.riepilogo_albero(voce.slug)
         righe.append(
             f"- [{voce.titolo}](agenzia://{voce.slug}) — {voce.descrizione} "
-            f"({voce.n_documenti} documenti, aggiornata al {voce.aggiornato_al.isoformat()})"
+            f"({riepilogo.n_documenti} documenti con le sottosezioni, "
+            f"aggiornata al {riepilogo.aggiornato_al.isoformat()})"
         )
     return "\n".join(righe) + "\n"
 

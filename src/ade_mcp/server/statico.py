@@ -69,7 +69,7 @@ def costruisci_sito(index: Path, destinazione: Path, base: str = "/") -> EsitoSi
 
     with Indice(index) as indice:
         radici = _voci_sezione(indice.elenca_sezioni(albero=False))
-        scrivi("index.html", "home.html", sezioni=radici)
+        scrivi("index.html", "home.html", sezioni=pagine.voci_home(indice))
         scrivi("installa/index.html", "installa.html")
         scrivi(
             "404.html",

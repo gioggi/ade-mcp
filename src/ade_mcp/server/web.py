@@ -81,7 +81,7 @@ def crea_app(
         return templates.TemplateResponse(
             request,
             "home.html",
-            {"sezioni": _indice_http(request).elenca_sezioni(albero=False)},
+            {"sezioni": pagine.voci_home(_indice_http(request))},
         )
 
     @app.get("/installa", response_class=HTMLResponse)
