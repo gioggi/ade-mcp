@@ -24,7 +24,12 @@
     <li>
       <a href="{{ url('sezione', slug=voce.slug) }}">{{ voce.titolo }}</a>
       <p>{{ voce.descrizione }}</p>
-      <p class="meta">{{ voce.n_documenti }} documenti · aggiornata al {{ voce.aggiornato_al.isoformat() }}</p>
+      {% if voce.figli %}
+      <p class="argomenti">
+        {% for figlio in voce.figli %}<a href="{{ url('sezione', slug=figlio.slug) }}">{{ figlio.titolo }}</a>{% if not loop.last %} · {% endif %}{% endfor %}
+      </p>
+      {% endif %}
+      <p class="meta">{% if voce.n_documenti %}{{ voce.n_documenti }} {{ "documento" if voce.n_documenti == 1 else "documenti" }} · {% endif %}aggiornata al {{ voce.aggiornato_al.isoformat() }}</p>
     </li>
     {% endfor %}
   </ul>

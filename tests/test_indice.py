@@ -390,3 +390,17 @@ def test_ricerca_prima_nella_sezione_nominata(tmp_path: Path) -> None:
         # Con sezione esplicita conta solo quella.
         ids = [v.documento_id for v in indice.cerca("versamento trimestrale iva", sezione="altro")]
         assert ids == ["guida-altro"]
+
+
+def test_riepilogo_albero_conta_le_sottosezioni() -> None:
+    # Indice versionato del repository: le radici hanno documenti solo nei figli.
+    with Indice(Path(__file__).resolve().parents[1] / "index.sqlite") as indice:
+        assert indice.elenca_sezioni()[0].n_documenti == 0  # type: ignore[union-attr]
+        radice = indice.riepilogo_albero("documentazione")
+        assert radice.n_documenti > 0
+        figli = indice.elenca_sezioni(padre="documentazione")
+        assert radice.n_documenti >= sum(
+            indice.riepilogo_albero(voce.slug).n_documenti  # type: ignore[union-attr]
+            for voce in figli
+        )
+        assert radice.aggiornato_al >= max(voce.aggiornato_al for voce in figli)  # type: ignore[union-attr]

@@ -9,6 +9,8 @@ from __future__ import annotations
 import html
 import re
 from collections.abc import Callable
+from dataclasses import dataclass
+from datetime import date
 from pathlib import Path
 from typing import Any
 
@@ -17,6 +19,7 @@ from jinja2 import Environment, pass_context
 from jinja2.runtime import Context
 from markupsafe import Markup
 
+from ade_mcp.core.query import Indice, VoceFiglio, VoceSezione
 from ade_mcp.crawler.identita import CONTATTO
 from ade_mcp.server.risposte import AVVERTENZA
 
@@ -88,3 +91,39 @@ def markdown_sicuro(testo: str, url: Url | None = None) -> Markup:
 
 def contesto(url: Url, **valori: Any) -> dict[str, Any]:
     return {"url": url, **valori}
+
+
+@dataclass(frozen=True)
+class VoceHome:
+    """Sezione radice in home, con i totali dell'intero ramo."""
+
+    slug: str
+    titolo: str
+    descrizione: str
+    n_documenti: int
+    aggiornato_al: date
+    figli: list[VoceFiglio]
+
+
+def voci_home(indice: Indice) -> list[VoceHome]:
+    """Le radici dell'albero con documenti e data contati su tutte le sottosezioni.
+
+    Le radici (``documentazione``, ``calcoli``) non hanno documenti propri: il
+    conteggio diretto direbbe sempre 0.
+    """
+    voci: list[VoceHome] = []
+    for voce in indice.elenca_sezioni(albero=False):
+        if not isinstance(voce, VoceSezione):
+            continue
+        riepilogo = indice.riepilogo_albero(voce.slug)
+        voci.append(
+            VoceHome(
+                slug=voce.slug,
+                titolo=voce.titolo,
+                descrizione=voce.descrizione,
+                n_documenti=riepilogo.n_documenti,
+                aggiornato_al=riepilogo.aggiornato_al,
+                figli=indice.leggi_sezione(voce.slug, includi_elenco_documenti=False).figli,
+            )
+        )
+    return voci

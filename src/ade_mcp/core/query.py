@@ -130,6 +130,15 @@ class VoceSezione(BaseModel):
     tipo_nodo: TipoNodo = TipoNodo.SEZIONE
 
 
+class RiepilogoAlbero(BaseModel):
+    """Totali di una sezione con tutte le sue sottosezioni."""
+
+    model_config = ConfigDict(extra="forbid", frozen=True)
+
+    n_documenti: int
+    aggiornato_al: date
+
+
 class SezioneNonTrovata(Exception):
     """Lo slug non è nell'indice."""
 
@@ -537,6 +546,30 @@ class Indice:
             )
             for riga in righe
         ]
+
+    def riepilogo_albero(self, slug: str) -> RiepilogoAlbero:
+        """Documenti e ultimo aggiornamento della sezione con tutte le sottosezioni.
+
+        ``VoceSezione.n_documenti`` conta solo i documenti diretti: per le radici
+        (``documentazione``, ``calcoli``) è 0, perché i documenti stanno nei figli.
+        """
+        self._esigi_sezione(slug)
+        slugs = sorted(self._discendenti(slug))
+        segnaposto = ", ".join("?" for _ in slugs)
+        riga = self._una(
+            f"""
+            SELECT
+                (SELECT COUNT(*) FROM documenti WHERE sezione IN ({segnaposto})) AS n,
+                (SELECT MAX(aggiornato_al) FROM sezioni WHERE slug IN ({segnaposto})) AS data
+            """,
+            (*slugs, *slugs),
+        )
+        if riga is None:
+            raise SezioneNonTrovata(slug, self._suggerimenti(slug))
+        return RiepilogoAlbero(
+            n_documenti=_intero(riga, "n"),
+            aggiornato_al=_data_obbligatoria(riga, "data"),
+        )
 
     def _discendenti(self, slug: str) -> set[str]:
         """La sezione e tutti i discendenti nell'albero ``padre``."""
