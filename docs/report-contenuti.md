@@ -48,7 +48,7 @@ Percorso tipico per uno sviluppatore con partita IVA: `partita-iva` (apertura, r
 
 ## Cosa devi fare tu
 
-Ogni punto è tracciato in una issue: configurazione ([1](https://github.com/gioggi/ade-mcp/issues/1), [2](https://github.com/gioggi/ade-mcp/issues/2), [3](https://github.com/gioggi/ade-mcp/issues/3), [10](https://github.com/gioggi/ade-mcp/issues/10), [11](https://github.com/gioggi/ade-mcp/issues/11)), revisione manuale ([4](https://github.com/gioggi/ade-mcp/issues/4), [5](https://github.com/gioggi/ade-mcp/issues/5), [6](https://github.com/gioggi/ade-mcp/issues/6)), contenuti mancanti ([7](https://github.com/gioggi/ade-mcp/issues/7), [8](https://github.com/gioggi/ade-mcp/issues/8), [9](https://github.com/gioggi/ade-mcp/issues/9)), decisioni ([12](https://github.com/gioggi/ade-mcp/issues/12), [13](https://github.com/gioggi/ade-mcp/issues/13)). Miglioramenti per chi contribuisce: [14](https://github.com/gioggi/ade-mcp/issues/14), [15](https://github.com/gioggi/ade-mcp/issues/15), [16](https://github.com/gioggi/ade-mcp/issues/16), [17](https://github.com/gioggi/ade-mcp/issues/17). Da qui in avanti il workflow `Crawl` apre da solo una issue con l'etichetta `crawl` quando qualcosa non va.
+Ogni punto è da tracciare nelle [issue](https://github.com/gioggi/ade-mcp/issues). Da qui in avanti il workflow `Crawl` apre da solo una issue con l'etichetta `crawl` quando qualcosa non va.
 
 
 1. **Abilita le PR dalle Actions**: Settings → Actions → General → Workflow permissions → «Allow GitHub Actions to create and approve pull requests». Senza questo il workflow `Crawl` fallisce all'ultimo passo.

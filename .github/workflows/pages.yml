@@ -8,6 +8,9 @@
 # come avviare l'MCP in locale (pagina /installa/).
 #
 # Una tantum: Settings > Pages > Build and deployment > Source = "GitHub Actions".
+# Dominio: ade.giovanniesposito.it, impostato in Settings > Pages > Custom domain
+# (con il deploy da Actions il file CNAME non serve). Con un dominio proprio
+# base_path è vuoto e il sito è servito dalla radice.
 
 name: Pages
 

@@ -2,7 +2,7 @@
 
 > Progetto open source, non ufficiale. Non è collegato all'Agenzia delle Entrate e **non è consulenza fiscale**.
 
-**Sito:** <https://gioggi.github.io/ade-mcp/>, con i documenti consultabili e le [istruzioni per collegare l'MCP](https://gioggi.github.io/ade-mcp/installa/) a Claude, Cursor, VS Code, Windsurf, Codex, Gemini CLI e altri client. Supporto: [info@giovanniesposito.it](mailto:info@giovanniesposito.it).
+**Sito:** <https://ade.giovanniesposito.it/>, con i documenti consultabili e le [istruzioni per collegare l'MCP](https://ade.giovanniesposito.it/installa/) a Claude, Cursor, VS Code, Windsurf, Codex, Gemini CLI e altri client. Supporto: [info@giovanniesposito.it](mailto:info@giovanniesposito.it).
 
 ## Cos'è
 Un server **MCP** (Model Context Protocol) che permette a qualsiasi AI di consultare la documentazione dell'Agenzia delle Entrate **senza passare ogni volta dal sito**, organizzata in un **albero curato**:
@@ -90,7 +90,7 @@ Per scollegarlo: `claude mcp remove ade --scope user`.
 
 ### Altri client
 
-Claude Desktop, Cursor, VS Code, Windsurf, Codex CLI, Gemini CLI: la configurazione per ognuno è nella pagina [Installa](https://gioggi.github.io/ade-mcp/installa/) del sito (e su `/installa` del server locale). Tutti puntano a `http://127.0.0.1:8000/mcp`.
+Claude Desktop, Cursor, VS Code, Windsurf, Codex CLI, Gemini CLI: la configurazione per ognuno è nella pagina [Installa](https://ade.giovanniesposito.it/installa/) del sito (e su `/installa` del server locale). Tutti puntano a `http://127.0.0.1:8000/mcp`.
 
 Da un agente **LangGraph / LangChain** (pacchetto `langchain-mcp-adapters`):
 
