@@ -4,8 +4,8 @@ sezione: codici-tributo
 tipo: scheda
 titolo: Codici da utilizzare per il versamento con il modello F24
 fonte_url: https://www.agenziaentrate.gov.it/portale/strumenti/codici-attivita-e-tributo/f24-codici-tributo-per-i-versamenti/tabelle-dei-codici-tributo-e-altri-codici-per-il-modello-f24
-fonte_hash: sha256:aaf47c0c7c37eefc0812b9ddd11673897162aeb3ffb1f9ba59ef4903f0c2fd36
-scaricato_il: '2026-12-03'
+fonte_hash: sha256:79a5a87ab04d48928112fa1040d3541147131e127400375711eaf9695b5c1142
+scaricato_il: '2026-12-14'
 stato: sconosciuto
 generato: true
 ---
@@ -34,7 +34,7 @@ generato: true
 
 [Ricerca guidata codici tributo erariali e regionali](http://www1.agenziaentrate.gov.it/documentazione/versamenti/codici/ricerca/index.htm)
 
-[Tabella codici per tributi locali](https://www.agenziaentrate.gov.it/portale/strumenti/codici-attivita-e-tributo/f24-codici-tributo-per-i-versamenti/tabelle-dei-codici-tributo-e-altri-codici-per-il-modello-f24/tabelle-codici-per-tributi-locali) IMU, TASI, TARI, IMIS, Tosap, Tarsu, oblazione per condono edilizio, Imposta di scopo, Contributo di soggiorno - (aggiornamento al 3 dicembre 2026)
+[Tabella codici per tributi locali](https://www.agenziaentrate.gov.it/portale/strumenti/codici-attivita-e-tributo/f24-codici-tributo-per-i-versamenti/tabelle-dei-codici-tributo-e-altri-codici-per-il-modello-f24/tabelle-codici-per-tributi-locali) IMU, TASI, TARI, IMIS, Tosap, Tarsu, oblazione per condono edilizio, Imposta di scopo, Contributo di soggiorno - (aggiornamento al 10 dicembre 2026)
 
 [Tabella codici tributo - Accise/Monopoli altri versamenti non ammessi in compensazione](https://www.agenziaentrate.gov.it/portale/strumenti/codici-attivita-e-tributo/f24-codici-tributo-per-i-versamenti/tabelle-dei-codici-tributo-e-altri-codici-per-il-modello-f24/tabella-codici-tributo-accise-monopoli-altri-versamenti-non-ammessi-in-compensazione) (aggiornamento del 27 ottobre 2026)
 
@@ -54,4 +54,4 @@ generato: true
 
 [Tabelle ad uso di Banche e poste per i pagamenti da dichiarazione riservata](https://www.agenziaentrate.gov.it/portale/strumenti/codici-attivita-e-tributo/f24-codici-tributo-per-i-versamenti/tabelle-dei-codici-tributo-e-altri-codici-per-il-modello-f24/tabelle-banche-poste-pagamenti-dich-riservata)
 
-[Riepilogo tabelle](https://www.agenziaentrate.gov.it/portale/strumenti/codici-attivita-e-tributo/f24-codici-tributo-per-i-versamenti/tabelle-dei-codici-tributo-e-altri-codici-per-il-modello-f24/riepilogo-tabelle) (aggiornamento del 3 dicembre 2026)
+[Riepilogo tabelle](https://www.agenziaentrate.gov.it/portale/strumenti/codici-attivita-e-tributo/f24-codici-tributo-per-i-versamenti/tabelle-dei-codici-tributo-e-altri-codici-per-il-modello-f24/riepilogo-tabelle) (aggiornamento del 10 dicembre 2026)

@@ -4,8 +4,8 @@ sezione: dichiarazione-precompilata
 tipo: scheda
 titolo: Normativa e prassi
 fonte_url: https://www.agenziaentrate.gov.it/portale/schede/dichiarazioni/dichiarazione-precompilata/normativa-e-prassi
-fonte_hash: sha256:ced429da4bfaed3346f85a45107567614c99006d03552aabe36f832e0cb0f8bc
-scaricato_il: '2026-12-03'
+fonte_hash: sha256:40d30a3ab91841cd71f51562d509a59659231cdd9fe9e0b8c2d5930d40504f84
+scaricato_il: '2026-12-14'
 stato: sconosciuto
 generato: true
 ---
@@ -27,3 +27,7 @@ generato: true
 [Errata corrige](https://www.agenziaentrate.gov.it/portale/documents/20143/3788702/ERRATA+CORRIGE+provvedimento+30+settembre+2021.pdf/f94887ed-dee2-3a1c-48e6-f89bafef8ddf)
 
 [Provvedimento del 7 maggio 2021](https://www.agenziaentrate.gov.it/portale/provvedimento-del-7-maggio-2021) Accesso alla dichiarazione 730 precompilata da parte del contribuente e degli altri soggetti autorizzati (Pubblicato il 7/05/2021)
+
+**Attenzione:** Dal 1° gennaio 2027 avranno efficacia gli otto Testi Unici che riorganizzano la legislazione fiscale in Italia. Per verificare la corrispondenza delle disposizioni di legge è disponibile il motore di ricerca del Ministero dell’Economia e delle Finanze [TrovaTU](https://trovatu.finanze.gov.it/app). Il testo delle norme attualmente in vigore resta consultabile anche utilizzando il [motore di ricerca della Documentazione economica e finanziaria](https://def.finanze.it/DocTribFrontend/RS2_HomePage.jsp).
+
+**Attenzione:** Dal 1° gennaio 2027 avranno efficacia gli otto Testi Unici che riorganizzano la legislazione fiscale in Italia. Per verificare la corrispondenza delle disposizioni di legge è disponibile il motore di ricerca del Ministero dell’Economia e delle Finanze [TrovaTU](https://trovatu.finanze.gov.it/app). Il testo delle norme attualmente in vigore resta consultabile anche utilizzando il [motore di ricerca della Documentazione economica e finanziaria](https://def.finanze.it/DocTribFrontend/RS2_HomePage.jsp).

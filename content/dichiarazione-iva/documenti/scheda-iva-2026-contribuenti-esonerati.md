@@ -4,8 +4,8 @@ sezione: dichiarazione-iva
 tipo: scheda
 titolo: Contribuenti esonerati dalla dichiarazione Iva
 fonte_url: https://www.agenziaentrate.gov.it/portale/iva-2026/contribuenti-esonerati-dalla-dichiarazione-iva-professionisti
-fonte_hash: sha256:16e299cae3aeb8267fee6a00f0694137245837de52206971b0a3e1e0f7f3248e
-scaricato_il: '2026-12-03'
+fonte_hash: sha256:12e8afda47f5d8db67e69dc52d48da7c9d04f9c2439d479691857ca67f6dd263
+scaricato_il: '2026-12-14'
 stato: sconosciuto
 generato: true
 ---
@@ -23,7 +23,7 @@ Sono esonerati dalla presentazione della dichiarazione Iva:
 - i produttori agricoli esonerati dagli adempimenti (articolo 34, comma 6 del Dpr n. 633/1972)
 - gli esercenti attività di organizzazione di giochi, intrattenimenti e altre attività simili, esonerati dagli adempimenti Iva, che non hanno optato per l’applicazione dell’Iva nei modi ordinari
 - le imprese individuali che hanno dato in affitto l’unica azienda e non esercitano altre attività rilevanti agli effetti dell’Iva
-- i soggetti passivi d’imposta, residenti in altri stati membri della Comunità europea, se hanno effettuato nell’anno d’imposta solo operazioni non imponibili, esenti, non soggette o comunque senza obbligo di pagamento dell’imposta
+- i soggetti passivi d’imposta, residenti in altri stati membri della Comunità europea, se hanno effettuato nell’anno d’imposta solo operazioni non imponibili, esenti, non soggette o comunque senza obbligo di pagamento dell’imposta solo nell’ipotesi di cui all’art. 44, comma 3, secondo periodo, del decreto-legge n. 331 del 1993” (si tratta del caso del c.d. rappresentante fiscale leggero)
 - i soggetti che hanno esercitato l’opzione per l’applicazione delle disposizioni in materia di attività di intrattenimento e di spettacolo, esonerati dagli adempimenti Iva per tutti i proventi conseguiti nell’esercizio di attività commerciali connesse agli scopi istituzionali (legge 16 dicembre 1991, n. 398)
 - i soggetti domiciliati o residenti fuori dall’ Unione europea, non identificati in ambito comunitario, che si sono identificati ai fini dell’Iva nel territorio dello Stato con le modalità previste dall’articolo 74-quinquies del Dpr n. 633/1972 per l’assolvimento degli adempimenti relativi a tutti i servizi resi a committenti non soggetti passivi d’imposta
 - i contribuenti che per tutto l’anno d’imposta si sono avvalsi del regime forfetario per le persone fisiche esercenti attività d’impresa, arti e professioni (articolo 1, commi da 54 a 89, della legge 23 dicembre 2014, n. 190)
