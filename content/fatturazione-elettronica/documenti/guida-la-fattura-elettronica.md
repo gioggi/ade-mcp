@@ -4,11 +4,31 @@ sezione: fatturazione-elettronica
 tipo: guida
 titolo: La fattura elettronica e i servizi gratuiti dell'Agenzia delle Entrate (guida)
 fonte_url: https://www.agenziaentrate.gov.it/portale/documents/d/guest/la_fattura_elettronica
-fonte_hash: sha256:3f4ab3299041a158417017a70eadae63af6df96443b01dc4e776e32669810a75
-scaricato_il: '2026-12-03'
+fonte_hash: sha256:70de8e104a11e141d778620e8d8593222875741d54053da44aa1d88925b53408
+scaricato_il: '2026-12-14'
 stato: sconosciuto
 generato: true
 ---
+
+## INDICAZIONI PER LA CONSULTAZIONE
+
+LE NORME CHE REGOLANO IL SISTEMA TRIBUTARIO
+
+SONO STATE RICOLLOCATE IN OTTO TESTI UNICI,
+
+AVENTI EFFICACIA DAL 1° GENNAIO 2027.
+
+## SUL SITO DEL MEF È DISPONIBILE L’APPLICATIVO “TROVATU”,
+
+CHE PERMETTE DI INDIVIDUARE LA NUOVA COLLOCAZIONE
+
+DELLE DISPOSIZIONI E DI CONFRONTARE LA FORMULAZIONE
+
+PRECEDENTE CON QUELLA RISULTANTE DAL RIORDINO NORMATIVO.
+
+
+[VAI A TROVATU](https://trovatu.finanze.gov.it/app/cerca)
+
 
 # **LA FATTURA ELETTRONICA E I SERVIZI GRATUITI** **DELL’AGENZIA DELLE ENTRATE**
 
@@ -62,6 +82,7 @@ Il software“stand alone” e l’App .........................................
 4. PER SAPERNE DI PIÙ: NORMATIVA E PRASSI....................................... 35
 
 
+1
 
 
 # **1. LA FATTURA ELETTRONICA**
@@ -1176,7 +1197,9 @@ accedere con le stesse credenziali con cui si accede al portale “Fatture e Cor
 
 # **4. PER SAPERNE DI PIÙ: NORMATIVA E PRASSI**
 
-[Decreto Legislativo n. 127 del 5 agosto 2015](https://def.finanze.it/DocTribFrontend/getAttoNormativoDetail.do?ACTION=getSommario&id=%7bDA4DF9F3-F32A-48F5-88FB-500D2377C67C%7d)
+
+
+Decreto Legislativo n. 127 del 5 agosto 2015
 
 
 [Provvedimento del Direttore dell’Agenzia delle Entrate del 24 novembre 2022 (Regole](https://www.agenziaentrate.gov.it/portale/provv-24-nov-2022)

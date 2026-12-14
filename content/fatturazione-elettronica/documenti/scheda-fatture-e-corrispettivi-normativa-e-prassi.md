@@ -4,8 +4,8 @@ sezione: fatturazione-elettronica
 tipo: scheda
 titolo: Normativa e prassi – Fatture e corrispettivi
 fonte_url: https://www.agenziaentrate.gov.it/portale/schede/comunicazioni/fatture-e-corrispettivi/normativa-e-prassi-fatture-e-corrispettivi
-fonte_hash: sha256:3c606b293b11ad947f84c89c414190f51898692858294fa80900203f0c13ae41
-scaricato_il: '2026-12-03'
+fonte_hash: sha256:79f440afe2f96e74174692cf6177380f7cd4301abfa4f0a002ef8aa9a6b15b45
+scaricato_il: '2026-12-14'
 stato: sconosciuto
 generato: true
 ---
@@ -28,7 +28,7 @@ generato: true
 
 [Decreto Legge del 22 ottobre 2016, n. 193](https://www.agenziaentrate.gov.it/portale/documents/20143/288065/Decreto+Legislativo+22+ottobre+2016+193_Dl193-2016-DecrFiscale-.pdf/2c81d0a4-b1f9-8bc7-2477-2d3a9b0fcd75) - convertito con modificazioni nella Legge 1 dicembre 2016, n. 225
 
-[Decreto Legislativo del 5 agosto 2015 n. 127](https://www.agenziaentrate.gov.it/portale/documents/20143/0/Decreto+legislativo+del+05_08_2015+n.+127+-+.pdf/1e8fb5bd-e8b3-1b99-f002-aefdc047d5ca) - Trasmissione telematica delle operazioni IVA e di controllo delle cessioni di beni effettuate attraverso distributori automatici, in attuazione dell'articolo 9, comma 1, lettere d) e g), della legge 11 marzo 2014, n. 23
+[Decreto Legislativo del 5 agosto 2015 n. 127](https://www.agenziaentrate.gov.it/portale/documents/20143/0/Decreto+legislativo+del+05_08_2015+n.+127.pdf/1e8fb5bd-e8b3-1b99-f002-aefdc047d5ca) - Trasmissione telematica delle operazioni IVA e di controllo delle cessioni di beni effettuate attraverso distributori automatici, in attuazione dell'articolo 9, comma 1, lettere d) e g), della legge 11 marzo 2014, n. 23
 
 **Attenzione:** Dal 1° gennaio 2027 avranno efficacia gli otto Testi Unici che riorganizzano la legislazione fiscale in Italia. Per verificare la corrispondenza delle disposizioni di legge è disponibile il motore di ricerca del Ministero dell’Economia e delle Finanze [TrovaTU](https://trovatu.finanze.gov.it/app). Il testo delle norme attualmente in vigore resta consultabile anche utilizzando il [motore di ricerca della Documentazione economica e finanziaria](https://def.finanze.it/DocTribFrontend/RS2_HomePage.jsp).
 

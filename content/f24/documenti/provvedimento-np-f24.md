@@ -4,8 +4,8 @@ sezione: f24
 tipo: provvedimento
 titolo: Normativa e prassi
 fonte_url: https://www.agenziaentrate.gov.it/portale/schede/pagamenti/f24/np-f24
-fonte_hash: sha256:5315b5bb083b211a2591c87c2ffa3fea11f0329abccfd309fb6cc8ada36962fe
-scaricato_il: '2026-12-03'
+fonte_hash: sha256:efd30f60040b45b241d55c8f38360cc21145a5ce088c9cd7d8138b5348511d5c
+scaricato_il: '2026-12-14'
 stato: sconosciuto
 generato: true
 ---
@@ -25,6 +25,10 @@ Normativa
 [Articolo 3 del Testo unico in materia di versamenti e di riscossione allegato al Decreto legislativo 24/03/2025, n. 33 (applicabile dal 1° gennaio 2027): apre una nuova finestra](https://def.finanze.it/DocTribFrontend/getAttoNormativoDetail.do?ACTION=getArticolo&id=%7B656DFD1E-F9EF-4BDA-B1F3-60EDE4E903B7%7D&codiceOrdinamento=0000000000000030000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000&articolo=Articolo+3)
 
 [Provvedimento del 31 gennaio 2025](https://www.agenziaentrate.gov.it/portale/-/provvedimento-del-31-gennaio-2025-art16) - Disposizioni di attuazione dell’articolo 16 del decreto legislativo 8 gennaio 2024, n. 1 - semplificazione della dichiarazione annuale dei sostituti d'imposta
+
+**Attenzione:** Dal 1° gennaio 2027 avranno efficacia gli otto Testi Unici che riorganizzano la legislazione fiscale in Italia. Per verificare la corrispondenza delle disposizioni di legge è disponibile il motore di ricerca del Ministero dell’Economia e delle Finanze [TrovaTU](https://trovatu.finanze.gov.it/app). Il testo delle norme attualmente in vigore resta consultabile anche utilizzando il [motore di ricerca della Documentazione economica e finanziaria](https://def.finanze.it/DocTribFrontend/RS2_HomePage.jsp).
+
+**Attenzione:** Dal 1° gennaio 2027 avranno efficacia gli otto Testi Unici che riorganizzano la legislazione fiscale in Italia. Per verificare la corrispondenza delle disposizioni di legge è disponibile il motore di ricerca del Ministero dell’Economia e delle Finanze [TrovaTU](https://trovatu.finanze.gov.it/app). Il testo delle norme attualmente in vigore resta consultabile anche utilizzando il [motore di ricerca della Documentazione economica e finanziaria](https://def.finanze.it/DocTribFrontend/RS2_HomePage.jsp).
 
 [Provvedimento del 26 luglio 2024](https://www.agenziaentrate.gov.it/portale/documents/20143/6241354/Provvedimento_del_26_07_2024.pdf/4e2ee02c-0c6a-6161-9f19-4b435a43bc4d) - Criteri e modalità applicative dell’addebito in conto con scadenze future di cui all’articolo 17 del decreto legislativo 8 gennaio 2024, n. 1, previsto per i versamenti ricorrenti, rateizzati e predeterminati, di imposte, contributi e altre somme cui si applica l’articolo 17 del decreto legislativo 9 luglio 1997, n. 241, effettuati attraverso i servizi telematici dell’Agenzia delle entrate - pdf - (Pubblicato il 26/07/2024)
 
