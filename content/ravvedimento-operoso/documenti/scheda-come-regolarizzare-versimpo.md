@@ -4,8 +4,8 @@ sezione: ravvedimento-operoso
 tipo: scheda
 titolo: Come regolarizzare
 fonte_url: https://www.agenziaentrate.gov.it/portale/schede/accertamenti/ravvedimento-operoso/come-regolarizzare-versimpo
-fonte_hash: sha256:8575ea861b61dbf92f936e99fbfa8b84f364cbb89e92f3edeb48103093781f86
-scaricato_il: '2026-12-03'
+fonte_hash: sha256:c581c7c044da7ef7e1fc4adb72364453e5982d9c9d78996e1732e89640be1860
+scaricato_il: '2026-12-28'
 stato: sconosciuto
 generato: true
 ---
@@ -69,4 +69,4 @@ Pertanto, se la regolarizzazione avviene, per esempio, entro 30 giorni dall’or
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **Sanzione da applicare all’imposta dovuta** | 0.08% | 0.17% | 0.25% | 0.33% | 0.41% | 0.5% | 0.58% | 0.66% | 0.75% | 0.83% | 0.91% | 1% | 1.08% | 1.16% | 1.25% | 1.39% | 3.12% | 3.57% |
 
-**Formula per il calcolo degli interessi al tasso legale annuo:** Imposta da versare x tasso legale d’interesse x giorni di ritardo/36500 **La misura del tasso di interesse legale di cui all’art. 1284 del Codice Civile è pari a:** 0,8% (dal 01/01/2019 al 31/12/2019) 0,05% (dal 01/01/2020 al 31/12/2020) 0,01% (dal 01/01/2021 al 31/12/2021) 1,25% (dal 01/01/2022 al 31/12/2022) 5% (dal 01/01/2023 al 31/12/2023) 2,5% (dal 01/01/2024 al 31/12/2024) 2% (dal 01/01/2025 al 31/12/2025) 1,6% (dal 01/01/2026)
+**Formula per il calcolo degli interessi al tasso legale annuo:** Imposta da versare x tasso legale d’interesse x giorni di ritardo/36500 **La misura del tasso di interesse legale di cui all’art. 1284 del Codice Civile è pari a:** 0,8% (dal 01/01/2019 al 31/12/2019) 0,05% (dal 01/01/2020 al 31/12/2020) 0,01% (dal 01/01/2021 al 31/12/2021) 1,25% (dal 01/01/2022 al 31/12/2022) 5% (dal 01/01/2023 al 31/12/2023) 2,5% (dal 01/01/2024 al 31/12/2024) 2% (dal 01/01/2025 al 31/12/2025) 1,6% (dal 01/01/2026 al 31/12/2026) 3,4% (dal 01/01/2027)

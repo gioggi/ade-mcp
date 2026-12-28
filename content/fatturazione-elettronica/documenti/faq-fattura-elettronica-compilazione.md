@@ -4,13 +4,31 @@ sezione: fatturazione-elettronica
 tipo: faq
 titolo: Compilazione della fattura elettronica
 fonte_url: https://www.agenziaentrate.gov.it/portale/schede/comunicazioni/fatture-e-corrispettivi/faq-fe/risposte-alle-domande-piu-frequenti-categoria/compilazione-della-fattura-elettronica
-fonte_hash: sha256:ac9d1229cba8500507f27efd02b53f44e057fafe9180de6c2ccf7beeefc71dc7
-scaricato_il: '2026-12-03'
+fonte_hash: sha256:65c5556175ed0207fd00cedf1c0ec3f5f82b10e63b6d44b6af94421966e150ab
+scaricato_il: '2026-12-28'
 stato: sconosciuto
 generato: true
 ---
 
 # Compilazione della fattura elettronica
+
+### Come devono essere indicati nella fattura elettronica i rimborsi delle spese sostenute dal professionista per l'esecuzione dell'incarico e addebitate analiticamente al committente?
+
+Ai sensi dell'art.56, comma 2 lettera b) del nuovo [Testo unico delle disposizioni legislative in materia di imposte sui redditi](https://def.finanze.it/DocTribFrontend/decodeurn?urn=urn%3Adoctrib%3A%3ATU%3A2026-06-19%3B117) (articolo 54, comma 2 lettera b) decreto del Presidente della Repubblica 22 dicembre 1986, n. 917), i rimborsi delle spese sostenute dall'esercente arte o professione per l'esecuzione dell'incarico e addebitate analiticamente al committente non concorrono alla formazione del reddito di lavoro autonomo. La risposta dell’Agenzia delle entrate n. 213 del 2026 chiarisce che tale nuova disciplina è applicabile anche ai contribuenti che aderiscono al regime forfetario.
+
+Al fine di tracciare in maniera puntuale i rimborsi di cui al citato art.56, comma 2 lettera b) del nuovo TUIR, il professionista deve riportare gli stessi in apposite righe di dettaglio della fattura elettronica, distinguendoli dai compensi professionali.
+
+Inoltre, per ciascuna riga relativa agli importi dei rimborsi, deve essere compilato il blocco 2.2.1.16 “AltriDatiGestionali”, indicando nel campo 2.2.1.16.1 “TipoDato” il valore convenzionale “RISPAN” atto ad identificare quanto riportato nella riga della fattura come Rimborso Spese Analitico.
+
+Si precisa che con riferimento alle spese di vitto, alloggio, viaggio e trasporto mediante autoservizi pubblici non di linea sostenute nel territorio dello Stato, se il rimborso analitico è avvenuto con mezzi **non** tracciabili, lo stesso concorre alla formazione del reddito imponibile, per cui non dovrà essere identificato come Rimborso Spese Analitiche e perciò nel campo 2.2.1.16.1 “TipoDato” il valore convenzionale “RISPAN” del blocco 2.2.1.16 “AltriDatiGestionali” non deve essere riportato.
+
+Ad esempio, nel caso di una fattura contenente un compenso professionale di 1.000 euro e un rimborso documentato e tracciabile di spese di viaggio di 200 euro, il professionista dovrà:
+
+- indicare il compenso professionale di 1.000 euro in una riga di dettaglio;
+- riportare il rimborso delle spese di viaggio di 200 euro in una riga distinta;
+- valorizzare, esclusivamente per quest'ultima riga, il campo “TipoDato” del blocco “AltriDatiGestionali” con il valore “RISPAN”.
+
+La codifica “RISPAN” non deve essere utilizzata per le anticipazioni effettuate in nome e per conto del cliente ai sensi dell'articolo 29 del[nuovo](https://www.normattiva.it/uri-res/N2Ls?urn%3Anir%3Astato%3Adecreto.legislativo%3A2026-01-19%3B10%3A1~art29=) Testo Unico IVA (art.15 DPR 633/1972). Si ricorda che tali anticipazioni non sono soggette a IVA, poiché escluse ex art. 15 del DPR 633/72 e perciò deve essere utilizzato il codice natura “N1”.
 
 ### Come deve essere compilata la fattura elettronica emessa dalle Associazioni di Promozione Sociale (APS) e dalle Organizzazioni Di Volontariato (ODV) che hanno optato per il regime forfettario di cui all'art. 86 del codice del terzo settore?
 
