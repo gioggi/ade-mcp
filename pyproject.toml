@@ -42,6 +42,8 @@ build-backend = "uv_build"
 [tool.ruff]
 line-length = 100
 target-version = "py315"
+# Il chatbot di esempio gira in un ambiente suo, con un Python meno recente.
+per-file-target-version = { "examples/consulente_iva/*.py" = "py311" }
 
 [tool.ruff.lint]
 select = ["E", "F", "W", "I", "B", "UP", "SIM", "RUF"]

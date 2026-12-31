@@ -107,6 +107,8 @@ agente = create_agent("anthropic:claude-sonnet-5-5", tools, system_prompt=PROMPT
 
 Esempio completo con il prompt di sistema: [examples/langgraph_agent.py](examples/langgraph_agent.py).
 
+Chatbot locale che calcola l'IVA, spiegato passo per passo: [examples/consulente_iva](examples/consulente_iva/README.md).
+
 ### Esempio: «Come vengono gestiti gli F24 in Italia?»
 
 Collegato l'MCP, il modello non risponde a memoria: chiama `cerca` con la domanda (la ricerca riconosce la sezione `f24` e mette prima i suoi documenti), legge la scheda con `leggi_sezione("f24")` e il documento ufficiale con `leggi_documento("scheda-cosa-f24")`, poi risponde citando `https://www.agenziaentrate.gov.it/portale/schede/pagamenti/f24/cosa-f24`. Le chiamate reali, passo per passo, sono in [docs/esempi.md](docs/esempi.md); per rifarle:

@@ -16,7 +16,7 @@ uv run ade-mcp serve        # MCP su http://127.0.0.1:8000/mcp
 | Claude Code | `claude mcp add --transport http --scope user ade http://127.0.0.1:8000/mcp` |
 | Claude Desktop (server locale) | in `claude_desktop_config.json`: `{"mcpServers": {"ade": {"command": "npx", "args": ["-y", "mcp-remote", "http://127.0.0.1:8000/mcp"]}}}` |
 | Cursor | Impostazioni MCP → nuovo server HTTP → `http://127.0.0.1:8000/mcp` |
-| LangGraph / LangChain | `langchain-mcp-adapters`, vedi [examples/langgraph_agent.py](../examples/langgraph_agent.py) |
+| LangGraph / LangChain | `langchain-mcp-adapters`, vedi [examples/langgraph_agent.py](../examples/langgraph_agent.py) e il chatbot IVA in [examples/consulente_iva](../examples/consulente_iva/README.md) |
 | Qualsiasi client MCP | trasporto Streamable HTTP, nessuna autenticazione, server stateless |
 
 Una volta collegato, il client riceve dal server:
