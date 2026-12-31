@@ -4,17 +4,17 @@ titolo: Calcolo ravvedimento
 descrizione: Calcola sanzione ridotta e interessi legali per omesso o tardivo versamento
   di un'imposta, secondo le tabelle ufficiali del ravvedimento.
 fonte_url: https://www.agenziaentrate.gov.it/portale/schede/accertamenti/ravvedimento-operoso/come-regolarizzare-versimpo
-aggiornato_al: 2026-12-03
+aggiornato_al: 2026-12-28
 ordine: 10
 generato: false
-revisione: 2026-12-03
+revisione: 2026-12-31
 padre: calcoli
 tipo_nodo: calcolo
 documentazione_collegata: ravvedimento-operoso
 documenti_fonte:
 - id: scheda-come-regolarizzare-versimpo
-  hash_sync: sha256:8575ea861b61dbf92f936e99fbfa8b84f364cbb89e92f3edeb48103093781f86
-stato_calcolo: da_rivedere
+  hash_sync: sha256:c581c7c044da7ef7e1fc4adb72364453e5982d9c9d78996e1732e89640be1860
+stato_calcolo: ok
 ---
 
 Usa il tool MCP `calcola_ravvedimento` con imposta, data di scadenza e data di versamento.

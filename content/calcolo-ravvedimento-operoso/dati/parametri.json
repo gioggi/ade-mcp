@@ -11,7 +11,8 @@
     {"dal": "2023-01-01", "al": "2023-12-31", "percentuale": 5.0},
     {"dal": "2024-01-01", "al": "2024-12-31", "percentuale": 2.5},
     {"dal": "2025-01-01", "al": "2025-12-31", "percentuale": 2.0},
-    {"dal": "2026-01-01", "al": null, "percentuale": 1.6}
+    {"dal": "2026-01-01", "al": "2026-12-31", "percentuale": 1.6},
+    {"dal": "2027-01-01", "al": null, "percentuale": 3.4}
   ],
   "regimi": {
     "prima_2024_09_01": {

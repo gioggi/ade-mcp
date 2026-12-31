@@ -111,8 +111,8 @@ def test_interessi_su_piu_anni() -> None:
     assert risultato.interessi == attesi.quantize(Decimal("0.01"))
 
 
-def test_ultimo_tasso_resta_in_vigore_negli_anni_successivi() -> None:
-    """La scheda riporta «1,6% dal 01/01/2026» senza termine: il 2027 non deve fallire."""
+def test_interessi_a_cavallo_del_2027_usano_il_nuovo_tasso() -> None:
+    """La scheda riporta «1,6% (dal 01/01/2026 al 31/12/2026)» e «3,4% (dal 01/01/2027)»."""
     esito = valida_contenuti(CONTENT)
     risultato = calcola_ravvedimento(
         esito.contenuti,
@@ -122,7 +122,22 @@ def test_ultimo_tasso_resta_in_vigore_negli_anni_successivi() -> None:
         content_root=CONTENT,
     )
     assert risultato.giorni_ritardo == 55
-    assert risultato.interessi == Decimal("24.11")  # 10000 x 1,6% x 55 / 36500
+    # 10000 x 1,6% x 45 / 36500 + 10000 x 3,4% x 10 / 36500 = 19,726 + 9,315
+    assert risultato.interessi == Decimal("29.04")
+
+
+def test_ultimo_tasso_resta_in_vigore_negli_anni_successivi() -> None:
+    """La scheda riporta «3,4% (dal 01/01/2027)» senza termine: il 2028 non deve fallire."""
+    esito = valida_contenuti(CONTENT)
+    risultato = calcola_ravvedimento(
+        esito.contenuti,
+        imposta=Decimal("10000.00"),
+        data_scadenza=date(2027, 11, 16),
+        data_versamento=date(2028, 1, 10),
+        content_root=CONTENT,
+    )
+    assert risultato.giorni_ritardo == 55
+    assert risultato.interessi == Decimal("51.23")  # 10000 x 3,4% x 55 / 36500
 
 
 def test_scadenza_prima_dei_tassi_pubblicati_e_fuori_ambito() -> None:
@@ -141,16 +156,16 @@ def test_buco_nei_tassi_e_calcolo_da_rivedere(tmp_path: Path) -> None:
     esito = valida_contenuti(CONTENT)
     parametri = CONTENT / "calcolo-ravvedimento-operoso" / "dati" / "parametri.json"
     dati = json.loads(parametri.read_text(encoding="utf-8"))
-    dati["tassi_legali"][-1]["al"] = "2026-12-31"
+    dati["tassi_legali"][-1]["al"] = "2027-12-31"
     copia = tmp_path / "calcolo-ravvedimento-operoso" / "dati" / "parametri.json"
     copia.parent.mkdir(parents=True)
     copia.write_text(json.dumps(dati), encoding="utf-8")
-    with pytest.raises(CalcoloDaRivedere, match="2027-01-01"):
+    with pytest.raises(CalcoloDaRivedere, match="2028-01-01"):
         calcola_ravvedimento(
             esito.contenuti,
             imposta=Decimal("1000.00"),
-            data_scadenza=date(2026, 12, 16),
-            data_versamento=date(2027, 1, 10),
+            data_scadenza=date(2027, 12, 16),
+            data_versamento=date(2028, 1, 10),
             content_root=tmp_path,
         )
 
