@@ -20,7 +20,7 @@ from ade_mcp.crawler.meta import (
     normalizza_url,
     unisce_sillabe,
 )
-from ade_mcp.crawler.pdf import pdf_a_markdown
+from ade_mcp.crawler.pdf import pdf_a_markdown, rimuove_link_non_web
 from ade_mcp.crawler.robots import interpreta_robots
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -529,6 +529,18 @@ def test_pdf_reale() -> None:
     assert "Informativa sul trattamento" in testo
     assert "2016/679" in testo
     assert len(testo) > 1000
+
+
+def test_pdf_link_javascript_rimossi() -> None:
+    testo = (
+        "[art. 9 del TUIR.](javascript:kernel.go('doc',%7bmask:'',id:'I00',notxt:1%7d)) e "
+        "[sito](https://www.agenziaentrate.gov.it/portale) [posta](mailto:a@example.invalid) "
+        "[file](file:///etc/passwd)"
+    )
+    assert rimuove_link_non_web(testo) == (
+        "art. 9 del TUIR. e [sito](https://www.agenziaentrate.gov.it/portale) "
+        "[posta](mailto:a@example.invalid) file"
+    )
 
 
 def test_cli_senza_fonti(tmp_path: Path, capsys: pytest.CaptureFixture[str]) -> None:

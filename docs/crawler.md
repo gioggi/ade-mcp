@@ -35,7 +35,7 @@ sezioni:
 - **`hub`**: fetch della pagina; ogni link che matcha `pattern` e **non** è in `fonti` (né in `escludi`) → voce `Nuovi trovati` nel report. **Non** si scaricano.
 - Niente `segui_link` / profondità come motore di download.
 
-> Stato (2026-12-03): sezioni F24, ravvedimento, codici tributo, 730, Redditi PF, precompilata, versamento imposte, ISA, versamenti IVA, LIPE, dichiarazione IVA, fatturazione elettronica, partita IVA. Vedi [mappa-sito.md](mappa-sito.md). `robots.txt` risponde 403. Non inventare URL.
+> Stato (2026-12-31): sezioni F24, ravvedimento, codici tributo, 730, Redditi PF, precompilata, detrazioni e deduzioni, 8/5/2 per mille, controlli sulle dichiarazioni, versamento imposte, ISA, versamenti IVA, LIPE, dichiarazione IVA, fatturazione elettronica, partita IVA, regime forfetario, ristrutturazioni, riqualificazione energetica, bonus mobili, agevolazioni disabilità. Vedi [mappa-sito.md](mappa-sito.md). `robots.txt` risponde 403. Non inventare URL.
 
 ## Pipeline
 1. **Fetch** delle sole `fonti`: `httpx`, cache, ETag/Last-Modified, ≤1 req/s, User-Agent identificabile. Parametro `t` Liferay rimosso.

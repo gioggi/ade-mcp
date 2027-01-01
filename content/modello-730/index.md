@@ -4,10 +4,10 @@ titolo: "Modello 730/2026"
 descrizione: >-
   Il modello di dichiarazione dei redditi per lavoratori dipendenti e pensionati: chi può presentarlo, quando e come, istruzioni e FAQ.
 fonte_url: https://www.agenziaentrate.gov.it/portale/730-2026-cittadini
-aggiornato_al: 2026-12-03
+aggiornato_al: 2026-12-31
 ordine: 10
 generato: false
-revisione: 2026-12-03
+revisione: 2026-12-31
 padre: dichiarazione-redditi
 ---
 
@@ -53,3 +53,6 @@ Fonte: [Che cos'è](documenti/scheda-730-2026-che-cos-e.md).
 - [Modello e istruzioni](documenti/scheda-730-2026-modello-e-istruzioni.md),
   [Normativa e prassi](documenti/scheda-730-2026-normativa-e-prassi.md)
 - [Dichiarazione precompilata](agenzia://dichiarazione-precompilata)
+- Spese detraibili e deducibili (quadro E): [Detrazioni e deduzioni](agenzia://detrazioni-e-deduzioni)
+- [Scelte dell'8, 5 e 2 per mille](agenzia://scelte-8-5-2-per-mille);
+  dopo l'invio: [Comunicazioni sui controlli](agenzia://controlli-dichiarazioni)

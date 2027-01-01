@@ -104,5 +104,31 @@ le fonti hanno un `id` esplicito. Selettori uguali a F24.
 | partita-iva | `/schede/istanze/aa9_11-apertura-variazione-chiusura-pf` | che cos'è, apertura (anche online), variazione e chiusura, chiusura d'ufficio, VIES, istruzioni AA9/12, normativa |
 
 Non scaricati di proposito (in `escludi`): moduli in bianco, software di compilazione e controllo,
-specifiche tecniche, allegati 730 (bolla, busta, privacy). Non trovata sul portale una scheda dedicata
-al regime forfetario: le regole sono nelle istruzioni (quadro LM, fascicolo 3 di Redditi PF) e nel modello AA9/12.
+specifiche tecniche, allegati 730 (bolla, busta, privacy). La scheda dedicata al regime forfetario
+esiste (vedi sotto): nel 2026-12-03 non era stata trovata.
+
+## Detrazioni, agevolazioni e forfetario
+Ricognizione del 2026-12-31. Gli hub del 730 non segnalavano pagine nuove: i contenuti utili al 730 stanno
+fuori dal suo percorso, nelle schede «Agevolazioni» (`/portale/schede/agevolazioni`) e nelle guide
+«L'Agenzia informa» (`/portale/web/guest/agenzia/agenzia-comunica/prodotti-editoriali/guide-fiscali/agenzia-informa`).
+Le guide hanno una versione HTML su più pagine e un PDF unico: si scarica il PDF. Selettori uguali a F24.
+
+| Sezione | Radice (prefisso `/portale`) | Contenuti scaricati |
+|---|---|---|
+| detrazioni-e-deduzioni | `/tutte-le-agevolazioni-della-dichiarazione-2026` | guida «Tutte le agevolazioni della dichiarazione 2026», un PDF per capitolo (14); guida spese sanitarie PDF |
+| scelte-8-5-2-per-mille | `/scelte-dell-8-5-e-2-per-mille-irpef-2026-cittadini` | che cos'è, 8 per mille, tabelle e schede, normativa |
+| controlli-dichiarazioni | `/comunicazioni-sui-controlli-delle-dichiarazioni` | guida PDF (gennaio 2025) |
+| dichiarazione-precompilata | (come sopra) | in più la guida PDF «La dichiarazione precompilata 2026» |
+| regime-forfetario | `/regime-forfetario-le-regole-2020-` | che cos'è, accesso, semplificazioni, fuoriuscita, normativa |
+| ristrutturazioni-edilizie | `/schede/agevolazioni/detrristredil36` | che cos'è, lavori, a chi spetta, come e quando, normativa, guida PDF febbraio 2026 |
+| riqualificazione-energetica | `/schede/agevolazioni/detrazione-riqualificazione-energetica-55-2016` | che cos'è, come ottenerla, a chi spetta, interventi, normativa |
+| bonus-mobili | `/bonus-mobili` | che cos'è, normativa, guida PDF |
+| agevolazioni-disabilita | `/schede/agevolazioni/agevdisab` | che cos'è, guida PDF febbraio 2026 |
+
+Esclusi: piattaforme e software per cessione del credito e sconto in fattura, la versione per la stampa
+della guida disabilità (duplicato), l'infografica `bonus-elettrodomestici-gen-2026` (immagine PNG).
+Alcuni PDF delle guide contengono link `javascript:`: il crawler li toglie e lascia il testo.
+
+Candidati non ancora aggiunti: rimborsi (`/schede/rimborsi`: accredito su conto corrente, contribuente
+deceduto), Certificazione Unica (`/certificazione-unica-2026/che-cos-professionisti`), guide «L'acquisto
+della casa» e «Locazioni brevi», superbonus (`/superbonus-110-`: lunga lista di circolari e provvedimenti).

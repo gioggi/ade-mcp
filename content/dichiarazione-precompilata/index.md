@@ -4,10 +4,10 @@ titolo: "Dichiarazione precompilata"
 descrizione: >-
   La dichiarazione (730 e Redditi PF) che l'Agenzia mette a disposizione già compilata con i dati in suo possesso.
 fonte_url: https://www.agenziaentrate.gov.it/portale/schede/dichiarazioni/dichiarazione-precompilata
-aggiornato_al: 2026-12-03
+aggiornato_al: 2026-12-31
 ordine: 30
 generato: false
-revisione: 2026-12-03
+revisione: 2026-12-31
 padre: dichiarazione-redditi
 ---
 
@@ -32,6 +32,8 @@ Fonte: [Dichiarazione precompilata 2026](documenti/scheda-precompilata-2026.md).
 
 ## Dove approfondire
 
+- [Guida «La dichiarazione precompilata 2026»](documenti/guida-dichiarazione-precompilata-2026.md):
+  accesso, deleghe, operazioni prima e dopo l'invio, calendario
 - [Accedi alla tua precompilata](documenti/scheda-precompilata-accedi.md)
 - [Normativa e prassi](documenti/scheda-precompilata-normativa-e-prassi.md)
 - [Modello 730](agenzia://modello-730), [Modello Redditi PF](agenzia://redditi-persone-fisiche)

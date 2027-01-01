@@ -10,16 +10,19 @@ Un server **MCP** (Model Context Protocol) che permette a qualsiasi AI di consul
 ```text
 documentazione
 ├── f24                    → codici-tributo, ravvedimento-operoso
-├── dichiarazione-redditi  → modello-730, redditi-persone-fisiche, dichiarazione-precompilata,
-│                            versamento-imposte-redditi, isa
+├── dichiarazione-redditi  → modello-730, detrazioni-e-deduzioni, redditi-persone-fisiche,
+│                            dichiarazione-precompilata, versamento-imposte-redditi, isa,
+│                            scelte-8-5-2-per-mille, controlli-dichiarazioni
+├── agevolazioni           → ristrutturazioni-edilizie, riqualificazione-energetica, bonus-mobili,
+│                            agevolazioni-disabilita
 ├── iva                    → versamenti-iva, liquidazioni-periodiche-iva, dichiarazione-iva,
 │                            fatturazione-elettronica
-└── partita-iva
+└── partita-iva            → regime-forfetario
 calcoli
 └── calcolo-ravvedimento-operoso
 ```
 
-Ogni documento è una scheda, una guida, una FAQ, un provvedimento o le istruzioni ufficiali in PDF (730, Redditi PF fascicoli 1-3, IVA annuale, AA9/12), scaricati dal portale e verificati. Stato dei contenuti e cosa manca: [docs/report-contenuti.md](docs/report-contenuti.md).
+Ogni documento è una scheda, una guida, una FAQ, un provvedimento o le istruzioni ufficiali in PDF (730, Redditi PF fascicoli 1-3, IVA annuale, AA9/12) e le guide «L'Agenzia informa» (tutte le agevolazioni della dichiarazione 2026, ristrutturazioni, disabilità…), scaricati dal portale e verificati. Stato dei contenuti e cosa manca: [docs/report-contenuti.md](docs/report-contenuti.md).
 
 Chiedi all'AI «cos'è un F24?» o «calcola il ravvedimento su questo omesso versamento»: usa i tool MCP, con fonte e link ufficiale.
 

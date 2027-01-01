@@ -264,6 +264,10 @@ sezioni:
         tipo_default: scheda
         id: scheda-precompilata-normativa-e-prassi
         link_esterni: riferimento
+      - url: 'https://www.agenziaentrate.gov.it/portale/documents/d/guest/la_dichiarazione_precompilata_2026-1'
+        tipo_default: guida
+        id: guida-dichiarazione-precompilata-2026
+        titolo: Guida «La dichiarazione precompilata 2026» (L'Agenzia informa)
     hub:
       - url: https://www.agenziaentrate.gov.it/portale/schede/dichiarazioni/dichiarazione-precompilata
         pattern: '^https://www\.agenziaentrate\.gov\.it/portale/schede/dichiarazioni/dichiarazione-precompilata/'
@@ -300,6 +304,123 @@ sezioni:
     # Escluse dal report: moduli in bianco, software, specifiche tecniche, pagine-menu già coperte.
     escludi:
       - '/isa-2020/(commissione-degli-esperti|incontri-con-le-organizzazioni)'
+
+  detrazioni-e-deduzioni:
+    titolo: Detrazioni e deduzioni nella dichiarazione 2026
+    pagina_sezione: https://www.agenziaentrate.gov.it/portale/tutte-le-agevolazioni-della-dichiarazione-2026
+    selettore_contenuto: "div.journal-content-article"
+    selettore_titolo: "h1.underline-blue, h1.underline"
+    # Guida «Tutte le agevolazioni della dichiarazione 2026»: un PDF per capitolo.
+    fonti:
+      - url: 'https://www.agenziaentrate.gov.it/portale/documents/20143/10186910/Premessa.pdf/58c7775d-427b-cfcd-6fb0-0461a39bd4e2'
+        tipo_default: guida
+        id: guida-agevolazioni-2026-premessa
+        titolo: Tutte le agevolazioni della dichiarazione 2026 - Premessa
+      - url: 'https://www.agenziaentrate.gov.it/portale/documents/20143/10186910/Aspetti_generali.pdf/5bc948fe-1e5c-d944-9767-45dc9d282baf'
+        tipo_default: guida
+        id: guida-agevolazioni-2026-aspetti-generali
+        titolo: Tutte le agevolazioni della dichiarazione 2026 - Aspetti generali
+      - url: 'https://www.agenziaentrate.gov.it/portale/documents/20143/10186910/Spese_sanitarie.pdf/13188590-40b3-8e92-c766-bbc1f24e1ba7'
+        tipo_default: guida
+        id: guida-agevolazioni-2026-spese-sanitarie
+        titolo: Tutte le agevolazioni della dichiarazione 2026 - Spese sanitarie
+      - url: 'https://www.agenziaentrate.gov.it/portale/documents/20143/10186910/Interessi_passivi_per_mutui.pdf/b4f0b550-6579-9447-0c71-9db16ed05cc4'
+        tipo_default: guida
+        id: guida-agevolazioni-2026-interessi-passivi-mutui
+        titolo: Tutte le agevolazioni della dichiarazione 2026 - Interessi passivi per mutui
+      - url: 'https://www.agenziaentrate.gov.it/portale/documents/20143/10186910/Spese_istruzione.pdf/651954f7-f35e-762d-fe51-a747467bbdb5'
+        tipo_default: guida
+        id: guida-agevolazioni-2026-spese-istruzione
+        titolo: Tutte le agevolazioni della dichiarazione 2026 - Spese per istruzione
+      - url: 'https://www.agenziaentrate.gov.it/portale/documents/20143/10186910/Erogazioni_liberali_e_contributi_associativi.pdf/a0620dae-ff66-c05b-2047-1511ed62f1a1'
+        tipo_default: guida
+        id: guida-agevolazioni-2026-erogazioni-liberali
+        titolo: Tutte le agevolazioni della dichiarazione 2026 - Erogazioni liberali e contributi associativi
+      - url: 'https://www.agenziaentrate.gov.it/portale/documents/20143/10186910/Premi_di_assicurazione.pdf/2479e407-3f4e-8c51-c7b9-1a3701d60d7f'
+        tipo_default: guida
+        id: guida-agevolazioni-2026-premi-assicurazione
+        titolo: Tutte le agevolazioni della dichiarazione 2026 - Premi di assicurazione
+      - url: 'https://www.agenziaentrate.gov.it/portale/documents/20143/10186910/Contributi_previdenziali_e_assistenziali.pdf/67466985-8153-0ccb-cacb-aca200ee59a5'
+        tipo_default: guida
+        id: guida-agevolazioni-2026-contributi-previdenziali
+        titolo: Tutte le agevolazioni della dichiarazione 2026 - Contributi previdenziali e assistenziali
+      - url: 'https://www.agenziaentrate.gov.it/portale/documents/20143/10186910/Altre_detrazioni_e_deduzioni.pdf/3044e7d4-4fc6-e2c7-37b3-343f7f239ea7'
+        tipo_default: guida
+        id: guida-agevolazioni-2026-altre-detrazioni-e-deduzioni
+        titolo: Tutte le agevolazioni della dichiarazione 2026 - Altre detrazioni e deduzioni
+      - url: 'https://www.agenziaentrate.gov.it/portale/documents/20143/10186910/Crediti_di_imposta.pdf/4331c9fb-b465-2e2e-9ea1-0208652e06ec'
+        tipo_default: guida
+        id: guida-agevolazioni-2026-crediti-d-imposta
+        titolo: Tutte le agevolazioni della dichiarazione 2026 - Crediti d'imposta
+      - url: 'https://www.agenziaentrate.gov.it/portale/documents/20143/10186910/Recupero_patrimonio_edilizio.pdf/e35fb9b9-8b03-55a9-363d-ef20618276da'
+        tipo_default: guida
+        id: guida-agevolazioni-2026-recupero-patrimonio-edilizio
+        titolo: Tutte le agevolazioni della dichiarazione 2026 - Recupero del patrimonio edilizio
+      - url: 'https://www.agenziaentrate.gov.it/portale/documents/20143/10186910/Riqualificazione_energetica.pdf/d83df39d-2678-770c-4b81-84f49ab1bb49'
+        tipo_default: guida
+        id: guida-agevolazioni-2026-riqualificazione-energetica
+        titolo: Tutte le agevolazioni della dichiarazione 2026 - Riqualificazione energetica
+      - url: 'https://www.agenziaentrate.gov.it/portale/documents/20143/10186910/Bonus_mobili_ed_elettrodomestici.pdf/6813ed43-3768-eb5e-cf4b-91cf02bb440c'
+        tipo_default: guida
+        id: guida-agevolazioni-2026-bonus-mobili
+        titolo: Tutte le agevolazioni della dichiarazione 2026 - Bonus mobili ed elettrodomestici
+      - url: 'https://www.agenziaentrate.gov.it/portale/documents/20143/10186910/Superbonus.pdf/ac5d2bae-e2fb-c7d4-ca25-3369e2125a2e'
+        tipo_default: guida
+        id: guida-agevolazioni-2026-superbonus
+        titolo: Tutte le agevolazioni della dichiarazione 2026 - Superbonus
+      - url: 'https://www.agenziaentrate.gov.it/portale/documents/d/guest/le-agevolazioni_fiscali_sulle_spese_sanitarie'
+        tipo_default: guida
+        id: guida-agevolazioni-spese-sanitarie
+        titolo: Guida «Le agevolazioni fiscali sulle spese sanitarie» (L'Agenzia informa)
+    hub:
+      - url: https://www.agenziaentrate.gov.it/portale/tutte-le-agevolazioni-della-dichiarazione-2026
+        pattern: '^https://www\.agenziaentrate\.gov\.it/portale/documents/'
+      - url: https://www.agenziaentrate.gov.it/portale/web/guest/agenzia/agenzia-comunica/prodotti-editoriali/guide-fiscali/agenzia-informa
+        pattern: '^https://www\.agenziaentrate\.gov\.it/portale/tutte-le-agevolazioni-della-dichiarazione-20\d\d'
+    # La pagina indice della guida 2026 è già l'hub: segnalare solo l'edizione successiva.
+    escludi:
+      - '/tutte-le-agevolazioni-della-dichiarazione-2026$'
+
+  scelte-8-5-2-per-mille:
+    titolo: Scelte dell'8, 5 e 2 per mille IRPEF 2026
+    pagina_sezione: https://www.agenziaentrate.gov.it/portale/scelte-dell-8-5-e-2-per-mille-irpef-2026-cittadini
+    selettore_contenuto: "div.journal-content-article"
+    selettore_titolo: "h1.underline-blue, h1.underline"
+    fonti:
+      - url: 'https://www.agenziaentrate.gov.it/portale/scelte-dell-8-5-e-2-per-mille-irpef-2026/che-cos-cittadini'
+        tipo_default: scheda
+        id: scheda-8-5-2-per-mille-2026-che-cos-e
+      - url: 'https://www.agenziaentrate.gov.it/portale/8-per-mille-cittadini'
+        tipo_default: scheda
+        id: scheda-8-per-mille
+      - url: 'https://www.agenziaentrate.gov.it/portale/scelte-dell-8-5-e-2-per-mille-irpef-2026/tabelle-e-schede-cittadini'
+        tipo_default: scheda
+        id: scheda-8-5-2-per-mille-2026-tabelle-e-schede
+      - url: 'https://www.agenziaentrate.gov.it/portale/scelte-dell-8-5-e-2-per-mille-irpef-2026/normativa-e-prassi-cittadini'
+        tipo_default: scheda
+        id: scheda-8-5-2-per-mille-2026-normativa-e-prassi
+        link_esterni: riferimento
+    hub:
+      - url: https://www.agenziaentrate.gov.it/portale/cittadini/dichiarazioni
+        pattern: '^https://www\.agenziaentrate\.gov\.it/portale/scelte-dell-8-5-e-2-per-mille-irpef-20\d\d'
+      - url: https://www.agenziaentrate.gov.it/portale/scelte-dell-8-5-e-2-per-mille-irpef-2026/che-cos-cittadini
+        pattern: '^https://www\.agenziaentrate\.gov\.it/portale/(scelte-dell-8-5-e-2-per-mille-irpef-2026/|8-per-mille)'
+    escludi:
+      - '/scelte-dell-8-5-e-2-per-mille-irpef-20\d\d/(software-di-compilazione|procedura-di-controllo)'
+
+  controlli-dichiarazioni:
+    titolo: Comunicazioni sui controlli delle dichiarazioni
+    pagina_sezione: https://www.agenziaentrate.gov.it/portale/comunicazioni-sui-controlli-delle-dichiarazioni
+    selettore_contenuto: "div.journal-content-article"
+    selettore_titolo: "h1.underline-blue, h1.underline"
+    fonti:
+      - url: 'https://www.agenziaentrate.gov.it/portale/documents/d/guest/comunicazioni_sui_controlli_delle_dichiarazioni-pdf'
+        tipo_default: guida
+        id: guida-comunicazioni-sui-controlli-delle-dichiarazioni
+        titolo: Guida «Comunicazioni sui controlli delle dichiarazioni» (L'Agenzia informa)
+    hub:
+      - url: https://www.agenziaentrate.gov.it/portale/comunicazioni-sui-controlli-delle-dichiarazioni
+        pattern: '^https://www\.agenziaentrate\.gov\.it/portale/documents/'
 
   # --- IVA ---
   versamenti-iva:
@@ -509,3 +630,140 @@ sezioni:
     escludi:
       - '/aa9_11-apertura-variazione-chiusura-pf/(modello-e-istr-pi-pf|sw-compilazione|procedura-controllo|specifiche-tecniche)'
       - '/documents/(d/guest/motivo-aggiornamento-aa9|.*Modello\+aa9_AA9_12\+modello\.pdf|.*Caratteristiche\+tecniche\+per\+la\+stampa)'
+
+  # --- Regime forfetario (ricognizione 2026-12-31) ---
+  regime-forfetario:
+    titolo: Regime forfetario
+    pagina_sezione: https://www.agenziaentrate.gov.it/portale/regime-forfetario-le-regole-2020-
+    selettore_contenuto: "div.journal-content-article"
+    selettore_titolo: "h1.underline-blue, h1.underline"
+    fonti:
+      - url: 'https://www.agenziaentrate.gov.it/portale/regime-forfetario-le-regole-2020-/infogen-regime-forfetario-le-regole-2020-'
+        tipo_default: scheda
+        id: scheda-regime-forfetario-che-cos-e
+      - url: 'https://www.agenziaentrate.gov.it/portale/regime-forfetario-le-regole-2020-/modalita-di-accesso-al-regime'
+        tipo_default: scheda
+        id: scheda-regime-forfetario-modalita-di-accesso
+      - url: 'https://www.agenziaentrate.gov.it/portale/regime-forfetario-le-regole-2020-/semplificazioni-e-adempimenti'
+        tipo_default: scheda
+        id: scheda-regime-forfetario-semplificazioni-e-adempimenti
+      - url: 'https://www.agenziaentrate.gov.it/portale/conseguenze-della-fuoriuscita'
+        tipo_default: scheda
+        id: scheda-regime-forfetario-conseguenze-della-fuoriuscita
+      - url: 'https://www.agenziaentrate.gov.it/portale/regime-forfetario-le-regole-2020-/normativa-e-prassi'
+        tipo_default: scheda
+        id: scheda-regime-forfetario-normativa-e-prassi
+        link_esterni: riferimento
+    hub:
+      - url: https://www.agenziaentrate.gov.it/portale/regime-forfetario-le-regole-2020-
+        pattern: '^https://www\.agenziaentrate\.gov\.it/portale/(regime-forfetario-le-regole-2020-/|conseguenze-della-fuoriuscita)'
+
+  # --- Agevolazioni (ricognizione 2026-12-31) ---
+  ristrutturazioni-edilizie:
+    titolo: Detrazione per le ristrutturazioni edilizie
+    pagina_sezione: https://www.agenziaentrate.gov.it/portale/schede/agevolazioni/detrristredil36
+    selettore_contenuto: "div.journal-content-article"
+    selettore_titolo: "h1.underline-blue, h1.underline"
+    fonti:
+      - url: 'https://www.agenziaentrate.gov.it/portale/schede/agevolazioni/detrristredil36/schinfodetrristredil36'
+        tipo_default: scheda
+        id: scheda-ristrutturazioni-che-cos-e
+      - url: 'https://www.agenziaentrate.gov.it/portale/schede/agevolazioni/detrristredil36/per-quali-lavori-detrristredil36'
+        tipo_default: scheda
+        id: scheda-ristrutturazioni-per-quali-lavori
+      - url: 'https://www.agenziaentrate.gov.it/portale/schede/agevolazioni/detrristredil36/achispetta-detrristredil36'
+        tipo_default: scheda
+        id: scheda-ristrutturazioni-a-chi-spetta
+      - url: 'https://www.agenziaentrate.gov.it/portale/schede/agevolazioni/detrristredil36/comequando-detrristredil36'
+        tipo_default: scheda
+        id: scheda-ristrutturazioni-come-e-quando
+      - url: 'https://www.agenziaentrate.gov.it/portale/schede/agevolazioni/detrristredil36/np'
+        tipo_default: scheda
+        id: scheda-ristrutturazioni-normativa-e-prassi
+        link_esterni: riferimento
+      - url: 'https://www.agenziaentrate.gov.it/portale/documents/d/guest/ristrutturazioni_edilizie_le_agevolazioni_fiscali-3'
+        tipo_default: guida
+        id: guida-ristrutturazioni-edilizie-2026
+        titolo: Guida «Ristrutturazioni edilizie - le agevolazioni fiscali» (febbraio 2026)
+    hub:
+      - url: https://www.agenziaentrate.gov.it/portale/schede/agevolazioni/detrristredil36
+        pattern: '^https://www\.agenziaentrate\.gov\.it/portale/schede/agevolazioni/detrristredil36/'
+      - url: https://www.agenziaentrate.gov.it/portale/ristrutturazioni-edilizie-le-agevolazioni-fiscali
+        pattern: '^https://www\.agenziaentrate\.gov\.it/portale/documents/'
+    # Cessione del credito e sconto in fattura: piattaforme, software e specifiche, fuori v1.
+    escludi:
+      - '/detrristredil36/piattaforma-cessione-crediti'
+
+  riqualificazione-energetica:
+    titolo: Detrazione per la riqualificazione energetica (ecobonus)
+    pagina_sezione: https://www.agenziaentrate.gov.it/portale/schede/agevolazioni/detrazione-riqualificazione-energetica-55-2016
+    selettore_contenuto: "div.journal-content-article"
+    selettore_titolo: "h1.underline-blue, h1.underline"
+    fonti:
+      - url: 'https://www.agenziaentrate.gov.it/portale/schede/agevolazioni/detrazione-riqualificazione-energetica-55-2016/cosa-riqualificazione-55-2016'
+        tipo_default: scheda
+        id: scheda-riqualificazione-energetica-che-cos-e
+      - url: 'https://www.agenziaentrate.gov.it/portale/schede/agevolazioni/detrazione-riqualificazione-energetica-55-2016/come-e-quando-riqualificazione-energetica55'
+        tipo_default: scheda
+        id: scheda-riqualificazione-energetica-come-ottenere
+      - url: 'https://www.agenziaentrate.gov.it/portale/schede/agevolazioni/detrazione-riqualificazione-energetica-55-2016/a-chi-spetta'
+        tipo_default: scheda
+        id: scheda-riqualificazione-energetica-a-chi-spetta
+      - url: 'https://www.agenziaentrate.gov.it/portale/schede/agevolazioni/detrazione-riqualificazione-energetica-55-2016/per-quali-interventi'
+        tipo_default: scheda
+        id: scheda-riqualificazione-energetica-per-quali-interventi
+      - url: 'https://www.agenziaentrate.gov.it/portale/schede/agevolazioni/detrazione-riqualificazione-energetica-55-2016/normativa-e-prassi-2016'
+        tipo_default: scheda
+        id: scheda-riqualificazione-energetica-normativa-e-prassi
+        link_esterni: riferimento
+    hub:
+      - url: https://www.agenziaentrate.gov.it/portale/schede/agevolazioni/detrazione-riqualificazione-energetica-55-2016
+        pattern: '^https://www\.agenziaentrate\.gov\.it/portale/schede/agevolazioni/detrazione-riqualificazione-energetica-55-2016/'
+    escludi:
+      - '/detrazione-riqualificazione-energetica-55-2016/(agev-riqual-energetica-sw-compilazione|piattaforma-cessione-crediti|compilazione-web-cessione-crediti|specifiche-tecniche|modello-e-istruzioni)'
+
+  bonus-mobili:
+    titolo: Bonus mobili ed elettrodomestici
+    pagina_sezione: https://www.agenziaentrate.gov.it/portale/bonus-mobili
+    selettore_contenuto: "div.journal-content-article"
+    selettore_titolo: "h1.underline-blue, h1.underline"
+    fonti:
+      - url: 'https://www.agenziaentrate.gov.it/portale/bonus-mobili/infogen-bonus-mobili'
+        tipo_default: scheda
+        id: scheda-bonus-mobili-che-cos-e
+      - url: 'https://www.agenziaentrate.gov.it/portale/bonus-mobili/normativa-e-prassi'
+        tipo_default: scheda
+        id: scheda-bonus-mobili-normativa-e-prassi
+        link_esterni: riferimento
+      - url: 'https://www.agenziaentrate.gov.it/portale/documents/d/guest/bonus_mobili_ed_elettrodomestici-2'
+        tipo_default: guida
+        id: guida-bonus-mobili-ed-elettrodomestici
+        titolo: Guida «Bonus mobili ed elettrodomestici» (L'Agenzia informa)
+    hub:
+      - url: https://www.agenziaentrate.gov.it/portale/bonus-mobili
+        pattern: '^https://www\.agenziaentrate\.gov\.it/portale/bonus-mobili/'
+      - url: https://www.agenziaentrate.gov.it/portale/bonus-mobili-ed-elettrodomestici
+        pattern: '^https://www\.agenziaentrate\.gov\.it/portale/documents/'
+    # bonus-elettrodomestici-gen-2026 è un'immagine (infografica), non un documento.
+    escludi:
+      - '/documents/d/guest/bonus-elettrodomestici-gen-'
+
+  agevolazioni-disabilita:
+    titolo: Agevolazioni per le persone con disabilità
+    pagina_sezione: https://www.agenziaentrate.gov.it/portale/schede/agevolazioni/agevdisab
+    selettore_contenuto: "div.journal-content-article"
+    selettore_titolo: "h1.underline-blue, h1.underline"
+    fonti:
+      - url: 'https://www.agenziaentrate.gov.it/portale/schede/agevolazioni/agevdisab/schedainfoagevdisab'
+        tipo_default: scheda
+        id: scheda-agevolazioni-disabilita-che-cos-e
+      - url: 'https://www.agenziaentrate.gov.it/portale/documents/d/guest/le_agevolazioni_fiscali_per_le_persone_con_disabilita-1'
+        tipo_default: guida
+        id: guida-agevolazioni-fiscali-persone-con-disabilita
+        titolo: Guida «Le agevolazioni fiscali per le persone con disabilità» (L'Agenzia informa)
+    hub:
+      - url: https://www.agenziaentrate.gov.it/portale/schede/agevolazioni/agevdisab/schedainfoagevdisab
+        pattern: '^https://www\.agenziaentrate\.gov\.it/portale/documents/'
+    # Versione per la stampa linkata dalla scheda: la guida scaricata è quella della pagina della guida (-1).
+    escludi:
+      - '/documents/d/guest/le_agevolazioni_fiscali_per_le_persone_con_disabilita$'

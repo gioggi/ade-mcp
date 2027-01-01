@@ -1,6 +1,6 @@
-# Report contenuti (3 dicembre 2026)
+# Report contenuti (31 dicembre 2026)
 
-Stato del corpus dopo l'estensione a dichiarazione dei redditi, IVA e partita IVA: cosa c'è, come è stato verificato, cosa manca e cosa resta da fare a mano.
+Stato del corpus dopo l'estensione a dichiarazione dei redditi, IVA e partita IVA (3 dicembre) e a detrazioni, agevolazioni e regime forfetario (31 dicembre): cosa c'è, come è stato verificato, cosa manca e cosa resta da fare a mano.
 
 ## Sezioni coperte
 
@@ -11,19 +11,28 @@ Stato del corpus dopo l'estensione a dichiarazione dei redditi, IVA e partita IV
 | `ravvedimento-operoso` | f24 | 12 | scheda, circolari, tassi legali |
 | `dichiarazione-redditi` | documentazione | 0 | nodo di navigazione |
 | `modello-730` | dichiarazione-redditi | 7 | schede 730, istruzioni 730/2026 (PDF), FAQ, normativa |
+| `detrazioni-e-deduzioni` | dichiarazione-redditi | 15 | guida «Tutte le agevolazioni della dichiarazione 2026» (14 capitoli PDF, quadro E), guida spese sanitarie |
 | `redditi-persone-fisiche` | dichiarazione-redditi | 9 | schede, istruzioni fascicoli 1, 2 e 3 (quadri RE, LM, RS, RX, ecc.), FAQ |
-| `dichiarazione-precompilata` | dichiarazione-redditi | 4 | che cos'è, accesso, novità 2026, normativa |
+| `dichiarazione-precompilata` | dichiarazione-redditi | 5 | che cos'è, accesso, novità 2026, normativa, guida 2026 (PDF) |
 | `versamento-imposte-redditi` | dichiarazione-redditi | 1 | scheda ufficiale su saldo, acconti e versamento delle imposte sui redditi |
 | `isa` | dichiarazione-redditi | 2 | indici sintetici di affidabilità |
+| `scelte-8-5-2-per-mille` | dichiarazione-redditi | 4 | scelte 8, 5 e 2 per mille 2026, anche per gli esonerati |
+| `controlli-dichiarazioni` | dichiarazione-redditi | 1 | guida sui controlli automatici e formali, sanzioni ridotte, rate |
+| `agevolazioni` | documentazione | 0 | nodo di navigazione |
+| `ristrutturazioni-edilizie` | agevolazioni | 6 | schede, normativa, guida febbraio 2026 (PDF) |
+| `riqualificazione-energetica` | agevolazioni | 5 | ecobonus: schede e normativa |
+| `bonus-mobili` | agevolazioni | 3 | scheda, normativa, guida (PDF) |
+| `agevolazioni-disabilita` | agevolazioni | 2 | scheda, guida febbraio 2026 (PDF) |
 | `iva` | documentazione | 0 | nodo di navigazione |
 | `versamenti-iva` | iva | 9 | IVA periodica (mensile/trimestrale), acconto (5 schede), saldo annuale |
 | `liquidazioni-periodiche-iva` | iva | 5 | comunicazione LIPE, istruzioni del modello |
 | `dichiarazione-iva` | iva | 4 | dichiarazione annuale, istruzioni IVA 2026 (PDF) |
 | `fatturazione-elettronica` | iva | 15 | scheda, guida, 12 categorie di FAQ ufficiali |
 | `partita-iva` | documentazione | 8 | apertura (anche arti e professioni), variazione, chiusura, operazioni intracomunitarie, istruzioni AA9/12, normativa |
+| `regime-forfetario` | partita-iva | 5 | requisiti, accesso, semplificazioni, fuoriuscita, normativa |
 | `calcolo-ravvedimento-operoso` | calcoli | dati | calcolo pinnato alla scheda ufficiale |
 
-Totale: 18 sezioni, 124 documenti, 1515 chunk nell'indice. Le URL esatte sono in `content/_fonti.yml`.
+Totale: 27 sezioni, 166 documenti, 1981 chunk nell'indice. Le URL esatte sono in `content/_fonti.yml`.
 
 Percorso tipico per uno sviluppatore con partita IVA: `partita-iva` (apertura, regime) → `fatturazione-elettronica` → `versamenti-iva` e `liquidazioni-periodiche-iva` (trimestrali) → `dichiarazione-iva` → `redditi-persone-fisiche` (quadri RE/LM e RX) → `versamento-imposte-redditi` (saldo e acconti con F24).
 
@@ -38,7 +47,8 @@ Percorso tipico per uno sviluppatore con partita IVA: `partita-iva` (apertura, r
 
 ## Cosa manca o è stato escluso
 
-- **Regime forfetario**: il portale non ha una scheda dedicata stabile; le regole stanno nelle istruzioni del quadro LM (fascicolo 3 di Redditi PF) e nei modelli AA9/12, entrambi presenti. Se trovi una pagina ufficiale dedicata, aggiungila a `partita-iva` in `_fonti.yml`.
+- **Sezioni del 31 dicembre**: i 42 documenti nuovi non sono ancora passati dal confronto indipendente con il portale descritto sopra (va rifatto con lo stesso script).
+- **Candidati non ancora aggiunti**: rimborsi, Certificazione Unica, guide su acquisto casa e locazioni brevi, superbonus (vedi [mappa-sito.md](mappa-sito.md)).
 - **Concordato preventivo biennale**: non incluso.
 - **Addizionali regionali e comunali**: le tabelle di aliquote sono sul sito del Dipartimento Finanze, fuori allowlist.
 - **Modelli in bianco** (PDF dei moduli da compilare): esclusi, contengono campi e non istruzioni.

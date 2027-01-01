@@ -3,12 +3,24 @@
 from __future__ import annotations
 
 import importlib
+import re
 from typing import Any
 
 from ade_mcp.crawler.errori import ErroreRisorsa
 from ade_mcp.crawler.meta import unisce_sillabe
 
 _MINIMO_CARATTERI = 40
+
+# Link markdown con uno schema diverso da http(s)/mailto (es. ``javascript:`` nei PDF delle guide).
+# L'href può contenere un livello di parentesi annidate: ``javascript:kernel.go('doc',{...})``.
+_LINK_NON_WEB = re.compile(
+    r"\[([^\]]*)\]\((?!(?:https?|mailto):)[A-Za-z][A-Za-z0-9+.-]*:(?:[^()\s]|\([^()]*\))*\)"
+)
+
+
+def rimuove_link_non_web(testo: str) -> str:
+    """Toglie i link con schemi non web (``javascript:``, ``file:``...) e ne lascia il testo."""
+    return _LINK_NON_WEB.sub(r"\1", testo)
 
 
 def pdf_a_markdown(body: bytes) -> str:
@@ -36,7 +48,7 @@ def pdf_a_markdown(body: bytes) -> str:
             chiudi()
     if not isinstance(estratto, str):
         raise ErroreRisorsa("PDF senza testo")
-    testo = unisce_sillabe(estratto).strip()
+    testo = rimuove_link_non_web(unisce_sillabe(estratto)).strip()
     if len(testo) < _MINIMO_CARATTERI:
         raise ErroreRisorsa("PDF senza testo")
     return testo

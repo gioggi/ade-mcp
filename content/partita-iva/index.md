@@ -4,10 +4,10 @@ titolo: "Partita IVA persone fisiche (AA9/12)"
 descrizione: >-
   Apertura, variazione e chiusura della partita IVA per le persone fisiche con il modello AA9/12.
 fonte_url: https://www.agenziaentrate.gov.it/portale/schede/istanze/aa9_11-apertura-variazione-chiusura-pf
-aggiornato_al: 2026-12-03
+aggiornato_al: 2026-12-31
 ordine: 40
 generato: false
-revisione: 2026-12-03
+revisione: 2026-12-31
 padre: documentazione
 ---
 
@@ -44,6 +44,7 @@ raccomandata. Fonti: [Come variare o chiudere](documenti/scheda-partita-iva-come
 
 - [Istruzioni per la compilazione del modello AA9/12](documenti/istruzioni-aa9-12-2026.md)
   (anche la scelta del regime contabile e IVA)
+- [Regime forfetario](agenzia://regime-forfetario): requisiti, imposta sostitutiva, adempimenti, uscita
 - [Operazioni intracomunitarie (archivio VIES)](documenti/scheda-partita-iva-operazioni-intracomunitarie.md)
 - [Normativa e prassi](documenti/scheda-partita-iva-normativa-e-prassi.md)
 - Dopo l'apertura: [IVA](agenzia://iva), [Modello Redditi PF](agenzia://redditi-persone-fisiche),
