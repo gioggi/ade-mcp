@@ -35,6 +35,8 @@ Autocertificazioni .............................................................
 1
 
 
+
+
 # **Il rilascio del visto di conformità**
 
 L’art. 39, comma 1, lett. a), del decreto legislativo 9 luglio 1997, n. 241, come modificato dall’art. 7
@@ -135,6 +137,8 @@ RAF/CAF o dal professionista abilitato è « _pari all’imposta, agli interessi
 2
 
 
+
+
 _giorno del mese antecedente a quello dell’elaborazione della comunicazione e alla sanzione di cui_
 
 
@@ -229,6 +233,8 @@ risultanze dei dati della dichiarazione;
 
 
 3
+
+
 
 
 - dei crediti d’imposta non eccedenti le misure previste per legge e spettanti sulla base dei dati
@@ -330,6 +336,8 @@ redditi la medesima tipologia di onere già presente nella Certificazione Unica 
 4
 
 
+
+
 sul documento di spesa che la stessa è diversa da quella di cui ha tenuto conto il sostituto d’imposta.
 
 
@@ -424,6 +432,8 @@ ad euro 5.000.
 
 
 5
+
+
 
 
 Resta fermo che qualora un contribuente che non possieda redditi derivanti da attività di impresa o di
@@ -525,6 +535,8 @@ la comunicazione di cui all’art. 26, comma 3- _ter_, del regolamento di cui al
 6
 
 
+
+
 la quale è comunicato l’esito del controllo con l’indicazione dei motivi che hanno dato luogo alla
 
 
@@ -619,6 +631,8 @@ caso in questione, prima che sia comunicato l’esito del controllo.
 
 
 7
+
+
 
 
 In caso di presentazione di una dichiarazione rettificativa mediante modello 730, se la rettifica
@@ -718,6 +732,8 @@ identità, conservandolo per il periodo previsto dall’art. 43 del decreto del 
 
 
 8
+
+
 
 
 di identità rilasciato dall’Autorità competente che attesti tali stati, non sussistono preclusioni
@@ -820,6 +836,8 @@ dichiarazione precompilata senza modifiche ai sensi dell’art. 5, comma 1, del 
 
 
 9
+
+
 
 
 professionista abilitato riguarda esclusivamente la documentazione che attesta il sostenimento
@@ -927,6 +945,8 @@ documentazione (o il prospetto di dettaglio) esibita dal contribuente e le spese
 10
 
 
+
+
 nella dichiarazione precompilata, l’importo delle spese sanitarie non viene modificato e, pertanto,
 
 
@@ -991,6 +1011,8 @@ dell’art. 1, comma 3- _bis_, del medesimo d.lgs. n. 175 del 2014.
 
 
 11
+
+
 
 
 # **Redditi e ritenute certificati dai sostituti d’imposta e indicati in dichiarazione**
@@ -1094,6 +1116,8 @@ dilettantismo (codice 8 in colonna 1 dei righi da C1 a C3);
 12
 
 
+
+
 - i redditi indicati nella Sezione I del quadro C corrispondano a quelli riportati nei punti 782 o 785
 
 
@@ -1188,6 +1212,8 @@ orfani;
 
 
 13
+
+
 
 
 - l’importo indicato nella colonna 1 del rigo C9, relativo al totale delle ritenute sui redditi di lavoro
@@ -1292,6 +1318,8 @@ somma indicata al punto 463 CU 2026; tale importo può essere presente solo se l
 14
 
 
+
+
 “Codice” di cui al punto 462 CU 2026 risulti compilata con il codice “4, 6, 8, 9 o 13 o 14 o 16 o
 
 
@@ -1386,6 +1414,8 @@ _**20.04.2005 n. 15/E, risposta 3**_ ).
 
 
 15
+
+
 
 
 I lavoratori dipendenti o pensionati che hanno fruito della sospensione delle ritenute IRPEF,
@@ -1487,6 +1517,8 @@ brevi della CU 2026, per le quali nella casella dei punti 4, 104, 204, 304 e 404
 16
 
 
+
+
 “2025” e non risulta barrata la casella dei punti 21, 121, 221, 321 e 421, ridotti delle spese per
 
 
@@ -1583,6 +1615,8 @@ ognuna delle operazioni eseguite.
 17
 
 
+
+
 |Documentazione da controllare e conservare|Col2|
 |---|---|
 |**Tipologia di reddito**|**Documento**|
@@ -1591,6 +1625,8 @@ ognuna delle operazioni eseguite.
 
 
 18
+
+
 
 
 # **Oneri e spese per i quali spetta una detrazione dall’imposta lorda (Quadro E)**
@@ -1686,6 +1722,8 @@ rilevanza sociale, per i quali ricorrono entrambe le seguenti condizioni:
 19
 
 
+
+
 Tali spese, se sostenute dal dipendente in misura maggiore al rimborso ottenuto dal datore di lavoro,
 
 
@@ -1777,6 +1815,8 @@ degli oneri deducibili, computando anche le retribuzioni corrisposte da enti e o
 
 
 20
+
+
 
 
 internazionali, rappresentanze diplomatiche e consolari e missioni, nonché quelle corrisposte dalla
@@ -1873,6 +1913,8 @@ comma 1- _bis_ ;
 
 
 21
+
+
 
 
 - per i figli di età inferiore ai 21 anni, che sono fiscalmente a carico, anche se non spettano più le
@@ -1977,6 +2019,8 @@ detrazione relativa alle spese sostenute nell’interesse dell’altro convivent
 22
 
 
+
+
 Per i contribuenti titolari di un reddito complessivo superiore a euro 75.000, l’art. 16- _ter_ del TUIR,
 
 
@@ -2048,6 +2092,8 @@ sostenute fino al 31 dicembre 2024.
 
 
 23
+
+
 
 
 Di seguito si riporta una tabella riepilogativa dei massimali degli oneri e delle spese detraibili previsti
@@ -2145,6 +2191,8 @@ a conservatori di musica, a istituzioni di alta formazione artistica, musicale e
 24
 
 
+
+
 scuole di musica iscritte nei registri regionali, a cori, bande e scuole di musica riconosciuti da una
 
 
@@ -2232,6 +2280,8 @@ sempre di spese sanitarie di cui all’art. 15, comma 1, lett. c), del medesimo 
 
 
 25
+
+
 
 
 **ESEMPIO** che sintetizza il meccanismo di detraibilità dell’art. 16- _ter_ e dell’articolo 15, comma 3 _-_
@@ -2327,6 +2377,8 @@ contratto prima dell’1.1.25, tale spesa sarebbe esclusa dall’ammontare massi
 
 
 26
+
+
 
 
 spese di cui all’art. 16- _ter_ del TUIR, e, pertanto, il contribuente potrebbe imputare al suddetto
@@ -2426,6 +2478,8 @@ dell’Amministrazione finanziaria.
 
 
 27
+
+
 
 
 Ad esempio, si può far riferimento al pagamento effettuato tramite un Istituto di moneta elettronica
@@ -2530,6 +2584,8 @@ stabiliti dall’art. 15 del TUIR e dalle altre disposizioni normative ai fini d
 28
 
 
+
+
 dall’IRPEF come, in particolare, l’effettivo sostenimento degli stessi. Al riguardo, si ritiene che
 
 
@@ -2624,6 +2680,8 @@ precedenti, per le quali è prevista la rateizzazione della detrazione;
 
 
 29
+
+
 
 
 - il documento di spesa sia intestato al contribuente che espone nella dichiarazione tale onere ad
@@ -2723,6 +2781,8 @@ persone con disabilità, spese per la frequenza di asili nido).
 
 
 30
+
+
 
 
 Le spese intestate al contribuente e sostenute nell’interesse di un familiare, che nel corso dell’anno
@@ -2827,6 +2887,8 @@ speciali per i docenti e ricercatori e i cd. “impatriati” e al netto del red
 31
 
 
+
+
 e delle relative pertinenze - non sia superiore a euro 15.000. Se le condizioni precedenti sono
 
 
@@ -2926,6 +2988,8 @@ cui reddito complessivo non sia superiore a euro 20.000, è riconosciuta una som
 32
 
 
+
+
 alla formazione del reddito, determinata applicando al reddito di lavoro dipendente del contribuente
 
 
@@ -3003,6 +3067,8 @@ dichiarazione dei redditi delle persone fisiche relativa all’anno d’imposta 
 
 
 
+
+
 |QUADRO E SEZ. I|Col2|Col3|
 |---|---|---|
 |**Tipologia onere detraibile **|**Spese sostenute dal contribuente**|**Pagamento tracciabile**|
@@ -3024,6 +3090,8 @@ dichiarazione dei redditi delle persone fisiche relativa all’anno d’imposta 
 
 
 34
+
+
 
 
 |QUADRO E SEZ. I|Col2|Col3|
@@ -3064,6 +3132,8 @@ dichiarazione dei redditi delle persone fisiche relativa all’anno d’imposta 
 35
 
 
+
+
 |QUADRO E – SEZ. IV|Col2|Col3|
 |---|---|---|
 |**Tipologia onere detraibile  **|**Spese sostenute dal contribuente  **|**Pagamento tracciabile**|
@@ -3097,6 +3167,8 @@ dichiarazione dei redditi delle persone fisiche relativa all’anno d’imposta 
 
 
 36
+
+
 
 
 # **Oneri e spese per i quali spetta una deduzione dal reddito complessivo (Quadro E Sez. II)**
@@ -3189,6 +3261,8 @@ lett. d- _bis_, del TUIR).
 
 
 37
+
+
 
 
 Si precisa, tuttavia, come previsto dall’art. 10, comma 2- _bis_, del TUIR, che non costituiscono oneri
@@ -3288,6 +3362,8 @@ far data dal 1° marzo 2022, per i figli di età inferiore ai 21 anni che sono f
 
 
 38
+
+
 
 
 se non spettano più le detrazioni per figli a carico, continuano a spettare le detrazioni e le deduzioni
@@ -3392,6 +3468,8 @@ deduzione relativa alle spese sostenute nell’interesse dell’altro convivente
 39
 
 
+
+
 Il CAF o il professionista abilitato, in presenza di oneri e spese per i quali è richiesta la deduzione dal
 
 
@@ -3472,6 +3550,8 @@ rinvia al paragrafo “ _Il rilascio del visto di conformità_ ”.
 40
 
 
+
+
 |Tipologia onere deducibile|Spese sostenute dal contribuente|
 |---|---|
 |Altri oneri (Rigo E26, codice 6)<br>Contributi versati ai fondi integrativi<br>del Servizio sanitario nazionale|Nell’interesse proprio o dei familiari<br>fiscalmente a carico|
@@ -3484,6 +3564,8 @@ rinvia al paragrafo “ _Il rilascio del visto di conformità_ ”.
 
 
 41
+
+
 
 
 
@@ -3571,6 +3653,8 @@ certificati nei punti 321, 322, 324, 326 e 327.
 
 
 42
+
+
 
 
 **4.** Dichiarazione anno precedente presentata con modello 730 non congiunto senza sostituto
@@ -3667,6 +3751,8 @@ Gli importi vanno rilevati dal modello 730-3/2025 e/o da eventuali modelli F24:
 43
 
 
+
+
  - nel rigo F1, colonna 5, va indicato l’importo del rigo 100 del modello 730-3/2025;
 
  - nel rigo F1, colonna 6, vanno indicati gli importi versati con il codice tributo 1841 e l’anno
@@ -3754,6 +3840,8 @@ prescritto per la presentazione della dichiarazione relativa al periodo d’impo
 
 
 44
+
+
 
 
 entrambi i casi occorre fare riferimento all’importo di colonna 5 del rigo RX 1 del modello
@@ -3846,6 +3934,8 @@ il conguaglio.
 
 
 45
+
+
 
 
 _**Sezione III-B - Eccedenze risultanti da dichiarazioni integrative a favore presentate oltre l’anno**_
@@ -3947,6 +4037,8 @@ d’imposta 2024. Se il contribuente è in possesso della CU 2025 in cui nella c
 46
 
 
+
+
 indicato l’anno 2025, occorre verificare che gli importi indicati nel rigo F8, Sez. VII, siano
 
 
@@ -3975,6 +4067,8 @@ _**Documentazione da controllare e conservare**_
 
 
 47
+
+
 
 
 # **Autocertificazioni**
@@ -4032,6 +4126,8 @@ verità, dichiara quanto segue:
 48
 
 
+
+
 |Righi 730|DICHIARAZIONE|
 |---|---|
 |E4|È stato riconosciuto persona con disabilità psichica o mentale con assegnazione<br>dell’indennità di accompagnamento/invalido con grave limitazione della capacità di<br>deambulazione/affetto da pluriamputazione dalla Commissione medica istituita ai sensi<br>dell’art. 4 della l. n. 104 del 1992 o, limitatamente a determinate patologie, da altre<br>Commissioni mediche pubbliche ed è in possesso della relativa certificazione dalla quale<br>risulta una situazione di disabilità con necessità di sostegno elevato o molto elevato, così<br>come definito dall’art. 3, comma 3, della l. n. 104 del 1992 tale da riconoscere le<br>agevolazioni di cui all’art. 30, comma 7, della l. n. 388 del 2000.|
@@ -4050,6 +4146,8 @@ verità, dichiara quanto segue:
 
 
 49
+
+
 
 
 |Righi 730|DICHIARAZIONE|
@@ -4073,6 +4171,8 @@ verità, dichiara quanto segue:
 50
 
 
+
+
 |Righi 730|DICHIARAZIONE|
 |---|---|
 |E25|Le spese mediche e di assistenza specifica sono state sostenute per uno dei familiari<br>indicati nell’art. 433 c.c._(indicare vincolo di parentela_…………………)_. _|
@@ -4093,6 +4193,8 @@ verità, dichiara quanto segue:
 
 
 51
+
+
 
 
 |Righi 730|DICHIARAZIONE|
@@ -4120,6 +4222,8 @@ verità, dichiara quanto segue:
 52
 
 
+
+
 |Righi 730|DICHIARAZIONE|
 |---|---|
 |E57|Che l’arredo/elettrodomestico acquistato è destinato all’abitazione oggetto di interventi di<br>ristrutturazione per i quali fruisce delle agevolazioni fiscali e l’intervento rientra tra quelli<br>indicati nella circolare dell’Agenzia delle entrate 18.09.2013, n. 29/E|
@@ -4137,6 +4241,8 @@ DATA FIRMA
 
 
 53
+
+
 
 
 **ALLEGATO**

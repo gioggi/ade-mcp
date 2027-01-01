@@ -41,6 +41,7 @@ sezioni:
 1. **Fetch** delle sole `fonti`: `httpx`, cache, ETag/Last-Modified, ≤1 req/s, User-Agent identificabile. Parametro `t` Liferay rimosso.
 2. **robots.txt**: come prima; se illeggibile, solo dentro allowlist/hub dichiarati.
 3. **Parse** HTML/PDF → markdown (stesse regole di selettori e id di prima; vedi storico in [formato-contenuti.md](formato-contenuti.md)).
+   - PDF: pymupdf4llm pagina per pagina. Ogni pagina si confronta con il testo semplice di pymupdf (`get_text()`): se manca più del 20% delle parole (pagine con riquadri e tabelle disegnate), si rifà con `table_strategy="lines"` e, se non basta, con `ignore_graphics=True`; vince l'estrazione che perde meno. I link con schemi non web (`javascript:`) si tolgono, il testo resta.
 4. **Hash**: per i PDF i byte scaricati; per le pagine HTML il testo estratto (titolo + corpo), perché l'HTML del portale cambia a ogni richiesta (`Liferay.authToken`, parametri `t=`). Se invariato rispetto a `fonte_hash`, non riscrivere.
 5. **Scrittura** solo `generato: true`. `index.md` e `generato: false` non si toccano (salvo aggiornare `stato_calcolo` sui nodi calcolo dipendenti).
 6. **Hub**: solo segnalazione `nuovi_trovati`.
@@ -64,6 +65,15 @@ Cosa fare per ogni blocco del report (e della issue «documenti da rivedere a ma
 | Calcoli da rivedere | È cambiato un documento da cui dipende un calcolo | Controlla parametri e regole in `dati/`, poi aggiorna `hash_sync` e `stato_calcolo: ok` (vedi [formato-contenuti.md](formato-contenuti.md)) |
 | Errori | Download o estrazione falliti | Apri l'URL: se è stato spostato, aggiorna `_fonti.yml` |
 | Sospetti superato | Il testo dice che il documento è stato sostituito | Verifica e, se confermato, imposta `stato: superato` e `sostituito_da` |
+
+## Verifica contro il portale
+`scripts/verifica_contenuti.py` riscarica i documenti (≤1 richiesta ogni 1,5 s) e li estrae con metodi diversi dal crawler (`html.parser` per l'HTML, `get_text()` e hash dei byte per i PDF), poi scrive una tabella di copertura delle parole. Non tocca `content/`.
+
+```bash
+uv run python scripts/verifica_contenuti.py --da main --report verifica-report.md   # documenti cambiati
+uv run python scripts/verifica_contenuti.py --tutti                                 # tutto il corpus
+```
+Da guardare a mano: copertura sotto il 97% circa, «HASH DIVERSO» (PDF aggiornato: rilanciare il crawl), HTTP diverso da 200 (URL spostato).
 
 ## Test
 Fixture in `tests/fixtures/`; **nessuna rete** nei test ordinari.

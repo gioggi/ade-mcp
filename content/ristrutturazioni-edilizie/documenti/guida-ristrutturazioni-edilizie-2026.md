@@ -30,6 +30,8 @@ PRECEDENTE CON QUELLA RISULTANTE DAL RIORDINO NORMATIVO.
 [VAI A TROVATU](https://trovatu.finanze.gov.it/app/cerca)
 
 
+
+
 # **RISTRUTTURAZIONI EDILIZIE: LE AGEVOLAZIONI FISCALI**
 
 ( **FEBBRAIO 2026)**
@@ -88,6 +90,8 @@ INTRODUZIONE ...................................................................
 
 
 
+
+
 # **INTRODUZIONE**
 
 Gli interventi di recupero del patrimonio edilizio beneficiano di importanti agevolazioni
@@ -132,6 +136,8 @@ benefici fiscali, illustrando modalità e adempimenti.
 
 
 
+
+
 # **1. LA DETRAZIONE PER IL RECUPERO DEL PATRIMONIO EDILIZIO**
 
 ## **1.1 In cosa consiste**
@@ -167,6 +173,8 @@ Per quanto riguarda la percentuale di detrazione e il limite di spesa agevolabil
 normativa attuale prevede misure diverse a seconda del periodo d’imposta in cui sono
 effettuati i pagamenti e dell’utilizzo dell’immobile oggetto degli interventi (vedi
 paragrafo “La misura della detrazione e i limiti di detraibilità”).
+
+
 
 
 
@@ -236,6 +244,8 @@ legami affettivi di coppia e di reciproca assistenza morale e materiale, non
 
 
 
+
+
 vincolate da rapporti di parentela, affinità o adozione, da matrimonio o da
 un'unione civile”. Per l’accertamento della “stabile convivenza”, la citata legge
 richiama il concetto di famiglia anagrafica previsto dal regolamento anagrafico (Dpr
@@ -293,6 +303,8 @@ diversi criteri applicabili ai sensi degli articoli 1123 e seguenti del codice c
 
 Per parti comuni si intendono quelle riferibili a più unità immobiliari funzionalmente
 autonome, a prescindere dall’esistenza di più proprietari. Per l’individuazione delle
+
+
 
 
 
@@ -356,6 +368,8 @@ necessario, tuttavia, che non vi sia stato pregiudizio al rispetto, da parte del
 
 
 
+
+
 e di Poste Italiane SPA, dell’obbligo di operare la prevista ritenuta d’acconto al
 momento dell’accredito del pagamento.
 
@@ -397,6 +411,8 @@ immobiliari funzionalmente autonome, a prescindere dall’esistenza di una plura
 proprietari (risoluzione dell’Agenzia delle entrate n. 167/2007). In questo caso, quindi,
 l’unico proprietario (o i comproprietari) dell’intero edificio ha diritto alla detrazione per le
 spese relative agli interventi realizzati sulle suddette parti comuni.
+
+
 
 
 
@@ -467,6 +483,8 @@ combustibili fossili).
 
 
 
+
+
 PERCENTUALI DI DETRAZIONE E LIMITI DI SPESA
 
 
@@ -528,6 +546,8 @@ sostenute nel 2027
 
 
 
+
+
 2. occorre, inoltre, che l’unità immobiliare sulla quale sono stati effettuati gli
 interventi sia adibita ad abitazione principale . Per “abitazione principale” deve
 intendersi quella nella quale la persona fisica, che la possiede a titolo di proprietà o
@@ -581,6 +601,8 @@ acquisti ” (comma 1-septies.1 dell’articolo 16 del decreto legge n. 63/2013)
 immobiliare acquistata deve essere adibita ad abitazione principale del
 contribuente entro il termine di presentazione della dichiarazione dei redditi
 relativa all’anno in cui fruisce per la prima volta della detrazione
+
+
 
 
 
@@ -652,6 +674,8 @@ start-up innovative, le somme investite nelle piccole e medie imprese innovative
 
 
 
+
+
 Con riferimento alle spese detraibili in più annualità, ai fini del computo
 dell’ammontare complessivo degli oneri e delle spese che è possibile portare in
 detrazione rilevano solo le rate di spesa riferite a ciascun anno. Se, per esempio, nel
@@ -695,6 +719,8 @@ edilizio sull’intera spesa, nel limite massimo previsto, che quella del 19% (a
 
 - oltre il limite massimo di spesa previsto per la detrazione per interventi di recupero
 edilizio la detrazione del 19% è calcolata sull’intero importo.
+
+
 
 
 
@@ -762,6 +788,8 @@ ordinaria (lettere b, c e d dell’articolo 3 del Dpr n. 380/2001):
 
 
 
+
+
 Gli interventi devono essere effettuati su immobili residenziali (facenti parte di edifici
 esistenti) situati nel territorio dello Stato, di qualsiasi categoria catastale (anche
 rurali), e sulle loro pertinenze.
@@ -821,6 +849,8 @@ necessarie per rinnovare e sostituire parti anche strutturali degli edifici e pe
 ed integrare i servizi igienico/sanitari e tecnologici, sempre che non vadano a
 modificare la volumetria complessiva degli edifici e non comportino mutamenti delle
 destinazioni d’uso.
+
+
 
 
 
@@ -889,6 +919,8 @@ soggetto al relativo titolo abilitativo.
 
 
 
+
+
 La detrazione spetta anche in caso di interventi effettuati su edifici classificati nella
 categoria catastale F/2 (“unità collabenti”) o F/4 (“unità in corso di definizione”),
 purché dal titolo abilitativo che autorizza i lavori risulti che le opere edilizie consistono
@@ -950,6 +982,8 @@ attuazione del cosiddetto Piano Casa (Ris. Agenzia delle entrate n. 4/E del 2011
 
 
 
+
+
 ALTRI LAVORI AGEVOLABILI
 
 
@@ -1006,6 +1040,8 @@ all’abitazione, spetta unicamente per quelle effettuate per la realizzazione d
 interventi sugli immobili, mentre non compete per le spese sostenute in relazione
 al semplice acquisto di strumenti, anche se diretti a favorire la comunicazione e la
 mobilità interna ed esterna.
+
+
 
 
 
@@ -1078,6 +1114,8 @@ degli edifici
 
 
 
+
+
 D. Gli interventi finalizzati alla cablatura degli edifici e al contenimento
 dell’inquinamento acustico .
 
@@ -1119,6 +1157,8 @@ F. Gli interventi per l’adozione di misure antisismiche, con particolare rigua
 
 all’esecuzione di opere per la messa in sicurezza statica. Tali opere devono essere
 realizzate sulle parti strutturali degli edifici o complessi di edifici collegati
+
+
 
 
 
@@ -1188,6 +1228,8 @@ detrazione spetta sempre nella misura del 50% (art. 16-bis, comma 3.bis del Tuir
 
 
 
+
+
 ALTRE SPESE AMMESSE ALL’AGEVOLAZIONE
 Oltre alle spese necessarie per l’esecuzione dei lavori, è possibile portare in detrazione
 anche:
@@ -1233,6 +1275,8 @@ Diverso è il caso, invece, in cui l’amministratore del condominio sia nominat
 responsabile dei lavori. In tale situazione, infatti, il compenso che gli viene
 riconosciuto per lo svolgimento di tale ruolo rientra tra le spese ammesse alla
 detrazione, in quanto strettamente correlate all’esecuzione degli interventi agevolabili.
+
+
 
 
 
@@ -1296,6 +1340,8 @@ amministrazioni.
 
 
 
+
+
 Questo vale anche per la TOSAP (tassa per l’occupazione del suolo pubblico), per la
 quale è sufficiente il versamento mediante conto corrente intestato al concessionario
 del servizio di accertamento e riscossione del tributo.
@@ -1348,6 +1394,8 @@ possibile ripetere il bonifico, la detrazione spetta solo se il contribuente è 
 di una dichiarazione sostitutiva di atto di notorietà, rilasciata dall’impresa, con la quale
 quest’ultima attesta che i corrispettivi accreditati a suo favore sono stati correttamente
 contabilizzati nella determinazione del reddito d’impresa. Questa documentazione va
+
+
 
 
 
@@ -1409,6 +1457,8 @@ successivi la ripartizione della spesa sostenuta.
 
 
 
+
+
 Questo vale anche per chi ha un titolo idoneo a richiedere la detrazione (comodatario,
 familiare convivente, convivente di fatto, eccetera), il quale può usufruire
 dell’agevolazione se ha sostenuto le spese, anche se non è intestatario del bonifico e/o
@@ -1465,6 +1515,8 @@ di ultimazione dei lavori o del collaudo.
 
 
 
+
+
 Con la risoluzione n. 46/E del 18 aprile 2019, l’Agenzia delle entrate, nel condividere il
 parere espresso dal Ministero dello sviluppo economico, ha chiarito che, in assenza di una
 specifica previsione normativa, la mancata o tardiva trasmissione della comunicazione
@@ -1478,8 +1530,70 @@ Gli interventi soggetti all’obbligo della comunicazione all’Enea
 
 
 
+- riduzione della trasmittanza delle **pareti verticali** che delimitano
+gli ambienti riscaldati dall’esterno, dai vani freddi e dal terreno
+
+- riduzione delle trasmittanze delle strutture opache orizzontali e
+inclinate ( **coperture** ) che delimitano gli ambienti riscaldati
+dall’esterno e dai vani freddi
+
+- riduzione della trasmittanza termica dei **pavimenti** che delimitano
+gli ambienti riscaldati dall’esterno, dai vani freddi e dal terreno
 
 
+
+riduzione della trasmittanza dei serramenti comprensivi di infissi che
+delimitano gli ambienti riscaldati dall’esterno e dai vani freddi
+
+
+
+
+
+
+- installazione di **collettori solari** (solare termico) per la produzione
+di acqua calda sanitaria e/o il riscaldamento degli ambienti
+
+- sostituzione di generatori di calore con **caldaie a condensazione**
+per il riscaldamento degli ambienti (con o senza produzione di
+acqua calda sanitaria) o per la sola produzione di acqua calda per
+una pluralità di utenze ed eventuale adeguamento dell’impianto
+_(detrazione ammissibile per le spese sostenute entro il 31/12/2024)_
+
+- sostituzione di generatori con **generatori di calore ad aria a**
+**condensazione** ed eventuale adeguamento dell’impianto
+_(detrazione ammissibile per le spese sostenute entro il 31/12/2024)_
+
+- **pompe di calore** per climatizzazione degli ambienti ed eventuale
+adeguamento dell’impianto
+
+- **sistemi ibridi** (caldaia a condensazione e pompa di calore) ed
+eventuale adeguamento dell’impianto
+
+- **microcogeneratori** (Pe<50kWe)
+
+- **scaldacqua a pompa di calore**
+
+- **generatori di calore a biomassa**
+
+- installazione di **sistemi di contabilizzazione del calore** negli
+impianti centralizzati per una pluralità di utenze
+
+- installazione di **sistemi** **di** **termoregolazione** e _**building**_
+_**automation**_
+
+- **teleriscaldamento**
+
+- installazione di **impianti fotovoltaici** e **sistemi di accumulo**
+(limitatamente ai sistemi di accumulo i dati vanno trasmessi per
+gli interventi con data di fine lavori a partire dal 1° gennaio 2019)
+
+
+|Col1|COMPONENTI|Col3|
+|---|---|---|
+|<br>|**E TECNOLOGIE**|**E TECNOLOGIE**|
+|**STRUTTURE EDILIZIE**|**STRUTTURE EDILIZIE**|**STRUTTURE EDILIZIE**|
+|**INFISSI**|**INFISSI**|**INFISSI**|
+|**IMPIANTI TECNOLOGICI**|**IMPIANTI TECNOLOGICI**|**IMPIANTI TECNOLOGICI**|
 
 
 
@@ -1543,6 +1657,8 @@ attività di edilizia libera.
 
 
 
+
+
 QUANDO SI POSSONO PERDERE
 
 
@@ -1579,6 +1695,8 @@ quella che richiede la detrazione
 obblighi contributivi. Per queste violazioni il contribuente non perde l’agevolazione
 se è in possesso di una dichiarazione della ditta esecutrice dei lavori (resa ai sensi
 del Dpr n. 445/2000) che attesta l’osservanza delle suddette norme.
+
+
 
 
 
@@ -1638,6 +1756,8 @@ Il trasferimento di una quota dell’immobile non determina un analogo trasferim
 del diritto alla detrazione, che avviene solo in presenza della cessione dell’intero
 immobile. Se, tuttavia, per effetto della cessione della quota chi acquista diventa
 proprietario esclusivo dell’immobile, la residua detrazione si trasmette all’acquirente.
+
+
 
 
 
@@ -1702,6 +1822,8 @@ la detenzione materiale e diretta dell’immobile in corso d’anno e in un mome
 
 
 
+
+
 successivo all’apertura della successione, il diritto alla detrazione delle eventuali quote
 annuali residue sussisterà solo per i periodi d’imposta successivi, nei quali la
 detenzione materiale e diretta dell’immobile sia mantenuta ininterrottamente dal 1°
@@ -1735,6 +1857,8 @@ ha sostenuto le spese relative a interventi agevolabili effettuati sull’immobi
 proprietà di altro familiare che ne diventa erede. Anche in questo caso, per continuare
 a usufruire delle rate residue della detrazione spettante al de cuius, l’erede deve avere
 la detenzione materiale e diretta dell’immobile.
+
+
 
 
 
@@ -1806,6 +1930,8 @@ dell’ autonomia funzionale delle parti staccate rispetto al manufatto principa
 
 
 
+
+
 In sostanza, come l’Agenzia delle entrate aveva già spiegato nella circolare n. 12/E del
 2016, in presenza di questa autonomia i componenti o le parti staccate non devono
 essere ricompresi nel valore del bene ma in quello della prestazione (e quindi
@@ -1873,6 +1999,8 @@ lavori sia quando ad acquistare i beni è la ditta o il prestatore d’opera che
 
 
 
+
+
 # **3. LA DETRAZIONE DEL 75% PER ELIMINARE LE BARRIERE** **ARCHITETTONICHE**
 
 ## **3.1 In cosa consiste**
@@ -1929,6 +2057,8 @@ compongono.
 Pertanto, quando l’intervento riguarda un edificio in condominio, ciascun condomino
 potrà calcolare la detrazione in funzione della spesa a lui imputata in base ai millesimi
 di proprietà (o ai diversi criteri applicabili ai sensi degli artt. 1123 e seguenti del
+
+
 
 
 
@@ -1995,6 +2125,8 @@ essere richiesta esclusivamente con riferimento agli interventi aventi ad oggett
 
 
 
+
+
 Tali interventi devono rispettare i requisiti previsti dal decreto del Ministro dei lavori
 pubblici n. 236 del 14 giugno 1989 (Prescrizioni tecniche necessarie a garantire
 l’accessibilità, l’adattabilità e la visitabilità degli edifici privati e di edilizia residenziale
@@ -2050,6 +2182,8 @@ effettuato il bonifico.
 
 
 
+
+
 # **4. LE AGEVOLAZIONI PER L’ACQUISTO E LA COSTRUZIONE DI** **BOX E POSTI AUTO**
 
 La detrazione Irpef per il recupero del patrimonio edilizio spetta (nella stessa misura e
@@ -2094,6 +2228,8 @@ Il proprietario deve essere in possesso dei seguenti documenti:
 - concessione edilizia da cui risulti il vincolo di pertinenzialità con l’abitazione
 
 - bonifico bancario o postale per i pagamenti effettuati.
+
+
 
 
 
@@ -2159,6 +2295,8 @@ imputabili al box/posto auto
 
 
 
+
+
 Il bonifico deve essere effettuato dal beneficiario della detrazione (proprietario o
 titolare del diritto reale dell’unità immobiliare sulla quale è stato costituito il vincolo
 pertinenziale con il box).
@@ -2205,6 +2343,8 @@ anche se il pagamento è effettuato con mezzi diversi dal bonifico, a condizione
 del box, una dichiarazione sostitutiva di atto notorio in cui attesti che i corrispettivi
 accreditati a suo favore sono stati inclusi nella contabilità dell’impresa ai fini della
 loro concorrenza alla corretta determinazione del reddito del percipiente.
+
+
 
 
 
@@ -2262,6 +2402,8 @@ l’acquisto di altri immobili
 - per le spese effettuate nel 2027, una detrazione del 36% (con limite massimo di
 spesa agevolabile di 96.000 euro) quando si acquista l’ abitazione principale e del
 30% (sempre con limite di spesa di 96.000 euro) per l’acquisto di altri immobili.
+
+
 
 
 
@@ -2326,6 +2468,8 @@ e il titolare di un diritto reale di godimento sull’immobile (uso, usufrutto, 
 
 
 
+
+
 Nel caso di acquisto di nuda proprietà e di contestuale costituzione del diritto di
 usufrutto, occorre ripartire la detrazione in proporzione al valore dei due diritti reali.
 
@@ -2384,21 +2528,41 @@ quello di fine lavori.
 
 
 
+
+
 Interventi di restauro, risanamento conservativo e ristrutturazione edilizia
 
 art. 3, comma 1, del Dpr n. 380/2001 - lettere c) e d)
 
 
 
+INTERVENTI DI RESTAURO
+E RISANAMENTO CONSERVATIVO
+
+
+sono quelli fatti per la conservazione
+dell’edificio e per assicurarne la funzionalità
+
+(per esempio, consolidamento, ripristino e
+
+rinnovo degli elementi costitutivi
+dell’edificio, inserimento di elementi
+
+accessori e di impianti necessari)
 
 
 
+INTERVENTI
+DI RISTRUTTURAZIONE EDILIZIA
 
 
+sono quelli volti a trasformare un edificio
+mediante un insieme sistematico di opere
 
+che possono portare a un organismo
+edilizio in tutto o in parte diverso dal
 
-
-
+precedente
 
 
 ## **5.4 Come pagare e quali documenti conservare**
@@ -2414,6 +2578,20 @@ Se questi atti non riportano la data di ultimazione dei lavori o non indicano ch
 tratta di immobile facente parte di un edificio interamente ristrutturato, il contribuente
 dovrà chiedere all’impresa di costruzione o alla cooperativa edilizia una dichiarazione
 che attesti le condizioni richieste per avere l’agevolazione.
+
+
+ATTENZIONE
+L’acquirente dell’immobile può beneficiare della detrazione anche per gli importi versati in
+acconto, a condizione che il preliminare di vendita dell’immobile sia registrato entro la data
+di presentazione della dichiarazione dei redditi nella quale si intende usufruire della
+detrazione.
+Se gli acconti sono pagati in un anno diverso da quello in cui è stipulato il rogito, il
+contribuente ha la possibilità di far valere la detrazione degli importi versati in acconto o
+nel periodo di imposta in cui questi sono stati pagati o nel periodo di imposta in cui ha
+stipulato il rogito.
+
+
+43
 
 
 
@@ -2468,6 +2646,8 @@ A differenza di quanto avviene per gli interessi relativi al mutuo stipulato per
 dell’abitazione principale, per il mutuo acceso per la costruzione dell’abitazione
 principale la quota di interessi del coniuge fiscalmente a carico non può essere portata
 in detrazione dall’altro coniuge.
+
+
 
 
 
@@ -2532,6 +2712,8 @@ diritto.
 
 
 
+
+
 Comporta la perdita del diritto alla detrazione, inoltre, la mancata destinazione ad
 abitazione principale dell’unità immobiliare entro 6 mesi dalla conclusione dei lavori di
 costruzione della stessa. In questo caso, il termine per la rettifica della dichiarazione
@@ -2567,6 +2749,8 @@ L’agevolazione, quindi, non spetta sugli interessi che si riferiscono alla par
 eccedente l’ammontare delle spese documentate e qualora, per questi ultimi, negli
 anni precedenti si è fruito della detrazione è necessario che siano assoggettati a
 tassazione separata.
+
+
 
 
 
@@ -2618,6 +2802,8 @@ d’acconto sui bonifici)
 
 [Provvedimento del Direttore dell’Agenzia delle entrate del 30 giugno 2010 (ritenute sui](http://def.finanze.it/DocTribFrontend/getAttoNormativoDetail.do?ACTION=getSommario&id=%7b6C420499-C9DF-4A9A-9BF1-D721289AAA6D%7d)
 pagamenti con bonifici disposti dai contribuenti per beneficiare di oneri deducibili detraibili)
+
+
 
 
 
@@ -2692,6 +2878,8 @@ sulle detrazioni)
 
 
 [Risoluzione n. 166/1999 (acquisto di un box di pertinenza realizzato su area pubblica)](https://def.finanze.it/DocTribFrontend/getPrassiDetail.do?id=%7bAA6593B4-E0E9-4F01-91BF-511F5B9D66D3%7d)
+
+
 
 
 
@@ -2778,6 +2966,8 @@ pertinenze distintamente accatastate - limite di spesa su cui calcolare la detra
 
 
 
+
+
 [Risoluzione n. 264/2008 (installazione ascensore condominiale)](https://def.finanze.it/DocTribFrontend/getPrassiDetail.do?id=%7b6689516C-4F89-498C-B99B-F191E213E9D8%7d)
 
 
@@ -2859,6 +3049,8 @@ recupero del patrimonio edilizio)
 
 
 [Circolare n. 18/2016 (risposte a quesiti vari)](https://def.finanze.it/DocTribFrontend/getPrassiDetail.do?id=%7b4006B1F7-C67F-4022-BF60-6D7743FF9A9C%7d)
+
+
 
 
 

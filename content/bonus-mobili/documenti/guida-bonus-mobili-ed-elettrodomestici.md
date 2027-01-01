@@ -30,6 +30,8 @@ PRECEDENTE CON QUELLA RISULTANTE DAL RIORDINO NORMATIVO.
 [VAI A TROVATU](https://trovatu.finanze.gov.it/app/cerca)
 
 
+
+
 # **BONUS MOBILI ED ELETTRODOMESTICI**
 
 
@@ -62,6 +64,8 @@ PRECEDENTE CON QUELLA RISULTANTE DAL RIORDINO NORMATIVO.
 
 
 8. PER SAPERNE DI PIÙ ......................................................................... 10
+
+
 
 
 
@@ -121,6 +125,8 @@ patrimonio edilizio siano sostenute prima di quelle per l’arredo dell’immobi
 
 La data di avvio dei lavori può essere dimostrata, per esempio, da eventuali
 abilitazioni amministrative o dalla comunicazione preventiva all’Asl, se è obbligatoria.
+
+
 
 
 
@@ -185,6 +191,8 @@ Manutenzione straordinaria
 - costruzione di scale interne
 
 - sostituzione dei tramezzi interni senza alterazione della tipologia dell’unità immobiliare.
+
+
 
 
 
@@ -254,6 +262,8 @@ straordinaria, restauro o risanamento conservativo, ristrutturazione edilizia)
 
 
 
+
+
 ## **3. PER QUALI ACQUISTI**
 
 La detrazione spetta per l’acquisto di
@@ -303,6 +313,8 @@ edilizio.
 Questo vale anche quando con la cessione dell’immobile sono state trasferite
 all’acquirente le restanti rate della detrazione delle spese di recupero del patrimonio
 edilizio. Il contribuente potrà continuare a usufruire delle quote di detrazione non
+
+
 
 
 
@@ -385,6 +397,8 @@ non è ancora previsto l’obbligo di etichettatura
 
 
 
+
+
 ## **7. I QUESITI PIÙ FREQUENTI**
 
 Posso usufruire della detrazione per l’acquisto di mobili e di grandi elettrodomestici se ho
@@ -440,6 +454,8 @@ ristrutturazione edilizia (circ. Agenzia delle Entrate n. 7/E del 31 marzo _R._
 
 
 
+
+
 Ho acquistato un box pertinenziale per il quale ho diritto alla detrazione Irpef del 50%.
 Posso richiedere anche il bonus mobili?
 
@@ -490,6 +506,8 @@ edilizi e non quelle risultanti alla fine dei lavori.
 
 
 
+
+
 Può richiedere il bonus mobili il contribuente che ha pagato solo gli oneri di urbanizzazione
 relativi all’intervento di recupero del patrimonio edilizio?
 
@@ -515,10 +533,69 @@ riferimento all’Allegato II del decreto legislativo n. 49/2014, nel quale
 rientrano:
 
 
+Grandi apparecchi di refrigerazione
+
+
+Frigoriferi
+
+
+Congelatori
+
+
 
 _R._
 
 
+
+Altri grandi elettrodomestici utilizzati per la refrigerazione, la conservazione e il deposito degli alimenti
+
+
+Lavatrici
+
+
+Lavasciuga e Asciugatrici
+
+
+Lavastoviglie
+
+
+Apparecchi per la cottura – Piani cottura
+
+
+Stufe elettriche
+
+
+Piastre riscaldanti elettriche
+
+
+Forni e forni a microonde
+
+
+Altri grandi elettrodomestici utilizzati per la cottura e l’ulteriore trasformazione degli alimenti
+
+
+Apparecchi elettrici di riscaldamento
+
+
+Radiatori elettrici
+
+
+Altri grandi elettrodomestici utilizzati per riscaldare stanze, letti e mobili per sedersi
+
+
+Ventilatori elettrici
+
+
+Apparecchi per il condizionamento, come definiti dalle disposizioni di attuazione della direttiva
+2002/40/CE dell’8 maggio 2002 della Commissione (che stabilisce le modalità di applicazione della
+direttiva 92/75/CEE del Consiglio per quanto riguarda l’etichettatura indicante il consumo di energia
+dei forni elettrici per uso domestico)
+
+
+Altre apparecchiature per la ventilazione, l’estrazione d’aria e il condizionamento
+
+
+9
 
 
 
@@ -572,6 +649,8 @@ l’anno 2026)
 
 [Circolare dell’Agenzia delle Entrate n. 10/E del 14 maggio 2014, risposta 7.1](http://def.finanze.it/DocTribFrontend/getPrassiDetail.do?id=%7bBCF0B04B-51CA-4F87-858E-621E12E05EAE%7d)
 (chiarimenti sugli interventi edilizi che costituiscono il presupposto della detrazione)
+
+
 
 
 

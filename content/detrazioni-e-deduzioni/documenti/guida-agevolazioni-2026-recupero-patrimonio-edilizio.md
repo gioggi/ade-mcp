@@ -71,6 +71,8 @@ Aspetti generali................................................................
 1
 
 
+
+
 ## **Spese per interventi di recupero del patrimonio edilizio, Sisma bonus, Bonus verde** **(Righi E41/E53, quadro E, sez. IIIA e IIIB)**
 
 _**Art. 16-bis del TUIR - Art. 16 del decreto-legge 4 giugno 2013, n. 63 – Art. 1, commi 12-15, della**_
@@ -152,6 +154,8 @@ emergenza a gas di ultima generazione (cfr. comma 3-ter del citato articolo 16-b
 
 
 2
+
+
 
 
 La detrazione è attualmente disciplinata dall’art. 16 del decreto-legge 4 giugno 2013, n. 63 che
@@ -250,6 +254,8 @@ detrazione stessa. I soggetti legittimati sono:
 3
 
 
+
+
 - imprenditori individuali, per gli immobili non rientranti fra i beni strumentali o beni merce
 
 
@@ -341,6 +347,8 @@ giuridica e materiale - che risulti da un documento con data certa.
 
 
 4
+
+
 
 
 _**Soci di cooperative**_
@@ -442,6 +450,8 @@ marito non può fruire della detrazione per le spese di ristrutturazione di un i
 5
 
 
+
+
 della moglie dato in comodato alla figlia) o di terzi. Non è invece richiesto che l’immobile oggetto
 
 
@@ -541,6 +551,8 @@ _**18.11.2016 n. 43/E**_ ).
 6
 
 
+
+
 Occorre, altresì, che il promissario acquirente sia stato immesso nel possesso dell’immobile ed esegua
 
 
@@ -636,6 +648,8 @@ necessarie all’uso comune;
 
 
 7
+
+
 
 
 centrale, per gli stenditoi o per altri simili servizi in comune;
@@ -735,6 +749,8 @@ legittimato a porre in essere tutti gli adempimenti inerenti alla gestione dell�
 8
 
 
+
+
 il rilascio della certificazione dell’avvenuto assolvimento degli obblighi necessari ai fini
 
 
@@ -832,6 +848,8 @@ utilizzando il codice fiscale del condomino che ha effettuato il relativo bonifi
 
 
 9
+
+
 
 
 codice fiscale nell’ipotesi in cui ogni condomino effettui il bonifico per la propria quota di
@@ -936,6 +954,8 @@ anche se la detenzione cessa ( _**Circolare 24.02.1998 n. 57, paragrafo 4**_ ).
 10
 
 
+
+
 Analogo ragionamento vale anche per il familiare convivente del proprietario dell’immobile che,
 
 
@@ -1033,6 +1053,8 @@ codice civile, le norme stabilite per la vendita si applicano anche alla permuta
 
 
 11
+
+
 
 
 Diversamente, in caso di costituzione del diritto di usufrutto, sia a titolo oneroso che gratuito, le quote
@@ -1133,6 +1155,8 @@ A tal riguardo, si precisa che:
 
 
 12
+
+
 
 
 - se vi sono più eredi, qualora uno solo di essi abiti l’immobile, la detrazione spetta per intero a
@@ -1236,6 +1260,8 @@ che aveva sostenuto le spese per interventi di recupero del patrimonio edilizio 
 13
 
 
+
+
 convivente di fatto non nominato erede ed il coniuge che non accetta l’eredità), non spetta la
 
 
@@ -1333,6 +1359,8 @@ lavori non comporta il mancato riconoscimento della detrazione, purché tale ind
 
 
 14
+
+
 
 
 nell’atto di affidamento e il contribuente sia in possesso di una dichiarazione sostitutiva rilasciata
@@ -1434,6 +1462,8 @@ del decreto legge n. 78 del 2010).
 15
 
 
+
+
 È stato quindi precisato che la non completa compilazione del bonifico bancario/postale, che
 
 
@@ -1527,6 +1557,8 @@ con modalità obbligate, in favore di pubbliche amministrazioni.
 16
 
 
+
+
 Ciò vale anche per il pagamento di oneri previsti per l’occupazione di suolo pubblico per i quali è
 
 
@@ -1613,6 +1645,8 @@ essere attestata dal contribuente mediante una dichiarazione sostitutiva di atto
 
 
 17
+
+
 
 
 _**Trasmissione all’ENEA dei dati relativi a interventi di recupero del patrimonio edilizio che**_
@@ -1705,6 +1739,8 @@ sostenuta ( _**Circolare 21.05.2014 n. 11/E, risposta 4.1,**_ e _**Circolare 13.
 18
 
 
+
+
 Al fine di individuare il soggetto avente diritto alla detrazione, si riporta di seguito uno schema
 
 
@@ -1771,6 +1807,8 @@ esemplificativo delle possibili situazioni che potrebbero verificarsi.
 
 
 19
+
+
 
 
 Analoghe considerazioni valgono per tutti i soggetti aventi un titolo idoneo ai fini della detrazione
@@ -1852,6 +1890,8 @@ intervenute.
 
 
 20
+
+
 
 
 Per il riconoscimento della maggiorazione, fermi restando tutti gli altri requisiti stabiliti dalla
@@ -1950,6 +1990,8 @@ principale, anche se realizzati soltanto sulle pertinenze in questione.
 21
 
 
+
+
 Qualora l’unità immobiliare non sia adibita ad abitazione principale all’inizio dei lavori, la
 
 
@@ -2044,6 +2086,8 @@ ed effettivamente rimaste a carico _._
 
 
 22
+
+
 
 
 L’ammontare massimo di spesa ammessa alla detrazione va riferito all’unità abitativa e alle sue
@@ -2142,6 +2186,8 @@ riportati, applicabili disgiuntamente per ciascun intervento ( _**Risoluzione 03
 23
 
 
+
+
 Nel caso di titolarità di più appartamenti, il limite massimo di spesa relativo ai lavori sulle parti
 
 
@@ -2236,6 +2282,8 @@ _**152/E,**_ e _**Circolare 31.05.2007 n. 36/E, paragrafo 8**_ ).
 
 
 24
+
+
 
 
 Le agevolazioni previste per gli interventi di recupero del patrimonio edilizio, per espressa previsione
@@ -2335,6 +2383,8 @@ le parti comuni. Se tale percentuale risulta non superiore al 50 per cento, è c
 25
 
 
+
+
 detrazione per le spese realizzate sulle parti comuni da parte dei possessori o detentori di unità
 
 
@@ -2423,6 +2473,8 @@ _**24.02.1998 n. 57, paragrafo 3.4**_ ) _._
 26
 
 
+
+
 _**Manutenzione ordinaria**_
 
 
@@ -2509,6 +2561,8 @@ immobiliari.
 
 
 27
+
+
 
 
 A seguito delle modifiche apportate dall’art. 10, comma 1, lett. b), n. 1), del decreto legge 16 luglio
@@ -2609,6 +2663,8 @@ immobiliari e dell’edificio;
 28
 
 
+
+
 - consolidamento delle strutture di fondazione e in elevazione;
 
 - rifacimento vespai e scannafossi;
@@ -2699,6 +2755,8 @@ rinnovo degli elementi costitutivi dell’edificio, l’inserimento degli elemen
 
 
 29
+
+
 
 
 richiesti dalle esigenze dell’uso e l’eliminazione di elementi estranei all’organismo edilizio.
@@ -2799,6 +2857,8 @@ dell’immobile, cui seguirà atto di vendita).
 
 
 30
+
+
 
 
 Ad analoghe conclusioni si perviene, sia pure a determinate condizioni, anche qualora l’immobile sia
@@ -2903,6 +2963,8 @@ _della cubatura preesistente_ ».
 31
 
 
+
+
 Di conseguenza, secondo il citato Consiglio Superiore, « _interventi di demolizione e ricostruzione che_
 
 
@@ -3002,6 +3064,8 @@ dalla legge 27 aprile 2022, n. 34.
 32
 
 
+
+
 Qualora la ristrutturazione avvenga senza demolizione dell’edificio esistente e con ampliamento dello
 
 
@@ -3098,6 +3162,8 @@ interventi di “ _nuova costruzione_ ”.
 33
 
 
+
+
 La detrazione, pertanto, non spetta se il _box_ auto è venduto dall’impresa proprietaria di un edificio
 
 
@@ -3186,6 +3252,8 @@ realizzazione del _box_ pertinenziale, il cui ammontare deve essere specificamen
 
 
 34
+
+
 
 
 In caso di assegnazione di alloggi e di _box_ auto pertinenziali da parte di cooperative edilizie di
@@ -3283,6 +3351,8 @@ _**risposta 4.6**_ ). Analogo criterio si applica anche al convivente di fatto.
 35
 
 
+
+
 In caso di versamento di acconti, la detrazione spetta in relazione ai pagamenti effettuati con bonifico,
 
 
@@ -3354,6 +3424,8 @@ un’altra unità immobiliare a destinazione residenziale.
 
 
 36
+
+
 
 
 _**Lavori, su singole unità immobiliari e su parti comuni, finalizzati all’eliminazione delle barriere**_
@@ -3452,6 +3524,8 @@ sostituita dall’espressione «persona con necessità di sostegno intensivo».
 37
 
 
+
+
 In caso di installazione, nel cavedio condominiale, dell’ascensore e di spesa sostenuta per intero da
 
 
@@ -3530,6 +3604,8 @@ comma 1, lett. c), del TUIR ( _**Circolare 06.02.2001 n. 13/E, risposta 2**_ ).
 
 
 38
+
+
 
 
 _**Lavori, su singole unità immobiliari e su parti comuni, finalizzati alla prevenzione del rischio del**_
@@ -3625,6 +3701,8 @@ servizi telematici e di trasmissione dati informativi e di assistenza quali, ad 
 39
 
 
+
+
 contabilizzazione dell’energia da centrali di teleriscaldamento o di co-generazione e la teleassistenza
 
 
@@ -3706,6 +3784,8 @@ acquisire alcuna documentazione per provare il conseguimento dei risparmi energe
 40
 
 
+
+
 Si riporta nella tabella seguente un elenco non esaustivo di interventi di efficienza energetica e utilizzo
 
 
@@ -3770,6 +3850,8 @@ attività commerciale come, ad esempio, nell’ipotesi di impianto con potenza s
 
 
 41
+
+
 
 
 di impianto con potenza non superiore a 20 kW che non sia posto a servizio dell’abitazione
@@ -3872,6 +3954,8 @@ adeguamento e di “messa a norma” dell’impianto esistente, in ottemperanza 
 
 
 42
+
+
 
 
 _**Lavori, su singole unità immobiliari e su parti comuni, finalizzati all’adozione di misure**_
@@ -3979,6 +4063,8 @@ non prevede nessuna specifica retroattività ( _Parere della Commissione consult
 43
 
 
+
+
 _dell'applicazione del D.M. 28 febbraio 2017, n. 58, e delle linee guida ad esso allegate del 02.02.2021_
 
 
@@ -4078,6 +4164,8 @@ interventi in questione non devono necessariamente riguardare un intero aggregat
 44
 
 
+
+
 tipicamente caratterizza i centri storici ( _**Circolare 23 giugno 2022, n. 23/E, paragrafi 3.3.1 e 3.3.2**_ ).
 
 
@@ -4171,6 +4259,8 @@ indipendentemente dalla categoria di intervento edilizio ( _**Circolare 24.02.19
 45
 
 
+
+
 _**Altre spese**_
 
 
@@ -4259,6 +4349,8 @@ _**23.06.2022 n. 23/E, paragrafo 4)**_ .
 
 
 46
+
+
 
 
 _**Titoli abilitativi**_
@@ -4362,6 +4454,8 @@ conseguimento di risparmi energetici con particolare riguardo all’istallazione
 47
 
 
+
+
 sull’impiego delle fonti rinnovabili di energia), lett. l) (interventi rivolti alla prevenzione degli
 
 
@@ -4453,6 +4547,8 @@ TUIR e, dunque, tali modifiche, salvo diverso avviso del Ministero delle Infrast
 
 
 48
+
+
 
 
 _**Acquisto di unità immobiliare facente parte di fabbricati interamente ristrutturati**_
@@ -4547,6 +4643,8 @@ sostenute dal 26 giugno 2012 e ad euro 48.000 per quelle sostenute in precedenza
 
 
 49
+
+
 
 
 Per le spese sostenute dal 26 giugno 2012 al 31 dicembre 2024 [9], la detrazione spettava all’acquirente
@@ -4651,6 +4749,8 @@ la detrazione degli importi versati in acconto o nel periodo di imposta in cui q
 50
 
 
+
+
 Hanno diritto a fruire della detrazione, oltre al proprietario, anche il nudo proprietario e il titolare di
 
 
@@ -4750,6 +4850,8 @@ emergenza a gas di ultima generazione [10] .
 51
 
 
+
+
 _**Alternative alla fruizione diretta della detrazione: cessione del credito o contributo sotto forma di**_
 
 
@@ -4834,6 +4936,8 @@ fruite relative alle spese sostenute nel 2020 e 2021.
 
 
 52
+
+
 
 
 ## **_Sisma bonus_**
@@ -4934,6 +5038,8 @@ Se l’intervento è realizzato sulle parti comuni di edifici la detrazione spet
 
 
 53
+
+
 
 
 interventi le cui procedure autorizzatorie sono iniziate a partire dal 1° gennaio 2017, ovvero per
@@ -5037,6 +5143,8 @@ Per maggiori approfondimenti si rimanda alla Circolare 29.05.2025 n. 6/E.
 54
 
 
+
+
 Si ricorda che, per le spese sostenute dal 1° luglio 2020 per gli interventi di riduzione del rischio
 
 
@@ -5131,6 +5239,8 @@ siano rispettati gli adempimenti specificamente previsti in relazione a ciascuna
 
 
 55
+
+
 
 
 **Classificazione del rischio sismico**
@@ -5233,6 +5343,8 @@ dichiarazione.
 
 
 56
+
+
 
 
 Analoghe conclusioni valgono per i contribuenti che non hanno allegato l’asseverazione alla richiesta
@@ -5340,6 +5452,8 @@ quote annuali di pari importo (art. 16, comma 1, del decreto legge n. 63 del 201
 57
 
 
+
+
 Il direttore dei lavori e il collaudatore statico, se nominato per legge, dopo l’ultimazione dei lavori e
 
 
@@ -5383,6 +5497,8 @@ sostenute a partire dalla data in cui ha effetto il passaggio in una delle prede
 
 
 58
+
+
 
 
 _**Interventi sulle parti comuni degli edifici**_
@@ -5476,6 +5592,8 @@ effettivamente rimborsata al condominio che può essere anche di ammontare super
 
 
 59
+
+
 
 
 _**Cumulabilità della detrazione con i contributi pubblici per la riparazione o ricostruzione di**_
@@ -5580,6 +5698,8 @@ ricevuti, occorre considerare per ciascun intervento, solo le spese eccedenti i 
 60
 
 
+
+
 _**Alternative alla fruizione diretta della detrazione: cessione del credito o contributo sotto forma di**_
 
 
@@ -5676,6 +5796,8 @@ casi esclusi dal _Superbonus_ ( _**Circolare 23.06.2022 n. 23/E, paragrafo 3.3**
 61
 
 
+
+
 Per le spese documentate sostenute negli anni 2025 e 2026, a seguito delle recenti modifiche
 
 
@@ -5767,6 +5889,8 @@ gli adempimenti previsti in generale, per l’applicazione del _Sisma bonus_ .
 
 
 62
+
+
 
 
 In particolare, ai sensi dell’art. 3, commi da 1 a 3, del d.m. n. 58 del 2017 - come modificato da ultimo
@@ -5868,6 +5992,8 @@ facoltà di integrare i titoli abilitativi con la predetta asseverazione, può e
 
 
 63
+
+
 
 
 di stipula del rogito dell'immobile oggetto degli interventi di riduzione del rischio sismico, anche in
@@ -5972,6 +6098,8 @@ cessione di un credito d’imposta di importo corrispondente alla detrazione ad 
 64
 
 
+
+
 istituti di credito e altri intermediari finanziari ( _**Circolare 08.08.2020 n. 24/E, Circolare 22.12.2020**_
 
 
@@ -6002,6 +6130,8 @@ _**Documentazione da controllare e conservare**_
 65
 
 
+
+
 |Tipologia|Documenti|
 |---|---|
 |**Costruzione****_box_ **<br>**pertinenziale**|- _Concessione edilizia da cui risulti il vincolo di pertinenzialità con l’abitazione che_<br>_potrebbe anche essere ultimata in un momento successivo_<br>- _Bonifico bancario o postale per i pagamenti effettuati_<br>- _Fatture o ricevute fiscali idonee a comprovare il sostenimento della spesa di realizzazione_<br>_degli interventi eseguiti_<br>- _Autocertificazione, per le spese sostenute a decorrere dal 1° ottobre 2006, attestante_<br>_l’importo delle spese di costruzione sostenute da ciascuno dei contitolari_<br>- _Comunicazione preventiva indicante la data di inizio dei lavori all’Azienda sanitaria_<br>_locale, qualora la stessa sia obbligatoria secondo le vigenti disposizioni in materia di_<br>_sicurezza dei cantieri_|
@@ -6010,6 +6140,8 @@ _**Documentazione da controllare e conservare**_
 
 
 66
+
+
 
 
 |Tipologia|Documenti|
@@ -6021,12 +6153,16 @@ _**Documentazione da controllare e conservare**_
 67
 
 
+
+
 |Tipologia|Documenti|
 |---|---|
 |**_Sisma bonus_**|- _Abilitazioni amministrative dalle quali si evince la tipologia dei lavori e la data di inizio_<br>_dei lavori o, in assenza, dichiarazione sostitutiva dell’atto di notorietà, resa ai sensi_<br>_dell’art. 47 del d.P.R. n. 445 del 2000, che attesti la data di inizio e la detraibilità delle_<br>_spese sostenute_<br>- _Fatture o ricevute fiscali idonee a comprovare il sostenimento della spesa di realizzazione_<br>_degli interventi effettuati_<br>- _Bonifico bancario o postale (anche on line) da cui risulti la causale del versamento, il_<br>_codice fiscale del soggetto che beneficia della detrazione e il codice fiscale o partita IVA_<br>_del soggetto a favore del quale il bonifico è effettuato_<br>- _Altra documentazione relativa alle spese il cui pagamento è previsto possa non essere_<br>_eseguito con bonifico bancario (ad es., per pagamenti relativi ad oneri di urbanizzazione,_<br>_ritenute d’acconto operate sui compensi, imposta di bollo e diritti pagati per le_<br>_concessioni, autorizzazioni e denunce di inizio lavori)_<br>- _Autocertificazione attestante che l’ammontare delle spese sulle quali è calcolata la_<br>_detrazione da parte di tutti gli aventi diritto non ecceda il limite massimo ammissibile_<br>- _Dichiarazione dell’Amministratore condominiale che attesti di aver adempiuto a tutti gli_<br>_obblighi previsti dalla legge e che certifichi l’entità della somma corrisposta dal_<br>_condomino e la misura della detrazione. In assenza di amministratore, sarà necessario_<br>_visionare tutta la documentazione inerente la spesa sostenuta_<br>- _In mancanza del codice fiscale del condominio minimo (documentazione ordinariamente_<br>_richiesta per comprovare il diritto alla agevolazione), una autocertificazione che attesti_<br>_la natura dei lavori effettuati e indichi i dati catastali delle unità immobiliari facenti parte_<br>_del condominio_<br>- _Atto di cessione dell’immobile nell’ipotesi in cui lo stesso contenga la previsione del_<br>_mantenimento del diritto alla detrazione in capo al cedente_<br>- _Comunicazione preventiva indicante la data di inizio dei lavori all’Azienda sanitaria_<br>_locale, qualora la stessa sia obbligatoria secondo le vigenti disposizioni in materia di_<br>_sicurezza dei cantieri_<br>- _Copia dell’asseverazione della classe di rischio dell’edificio precedente l’intervento e_<br>_quella_<br>_conseguibile_<br>_a _<br>_seguito_<br>_dell’esecuzione_<br>_dell’intervento_<br>_progettato_<br>_e _<br>_dell’attestazione della conformità degli interventi eseguiti al progetto depositato come_<br>_asseverato dal progettista_<br>- _Dichiarazione sostitutiva dell’atto di notorietà resa ai sensi dell’art. 47 del d.P.R. n. 445_<br>_del 2000 che attesti che il contribuente non ha usufruito delle modalità alternative alla_<br>_fruizione diretta della detrazione (sconto in fattura o cessione del credito)_ <br>- _Dichiarazione sostitutiva dell’atto di notorietà, resa ai sensi dell’art. 47 del d.P.R. n. 445_<br>_del 2000, che attesti che gli interventi siano realizzati dai titolari di diritto di proprietà o_<br>_di diritto reale di godimento sull’unità immobiliare adibita ad abitazione principale_|
 
 
 68
+
+
 
 
 ## **_Bonus verde_**
@@ -6068,6 +6204,8 @@ Guida “Tutte le agevolazioni della dichiarazione 2025 - Recupero del patrimoni
 
 
 69
+
+
 
 
 ## **_Interventi direttamente finalizzati al superamento e all’eliminazione di barriere_** **_architettoniche in edifici già esistenti (Righi da E41 a E43 – cod. 21 e cod. 22)_**
@@ -6163,6 +6301,8 @@ bilancio 2022).
 
 
 70
+
+
 
 
 La detrazione spettante va portata in diminuzione dell’imposta dovuta nell’anno di sostenimento delle
@@ -6263,6 +6403,8 @@ edifici composti da due a otto unità immobiliari;
 71
 
 
+
+
 c) euro 30.000 moltiplicati per il numero delle unità immobiliari che compongono l'edificio per gli
 
 
@@ -6357,6 +6499,8 @@ nel limite massimo già previsto per le unità unifamiliari di 50.000 euro.
 
 
 72
+
+
 
 
 _**Modalità di pagamento**_
@@ -6454,6 +6598,8 @@ smaltimento e alla bonifica dei materiali e degli impianti sostituiti.
 73
 
 
+
+
 Ai fini dell'accesso alla detrazione, gli interventi devono rispettare i requisiti previsti dal regolamento
 
 
@@ -6520,6 +6666,8 @@ Ministero dei lavori pubblici 14 giugno 1989, n. 236.
 74
 
 
+
+
 _**Alternative alla fruizione diretta della detrazione: cessione del credito o contributo sotto forma di**_
 
 
@@ -6579,6 +6727,8 @@ _**Documentazione da controllare e conservare**_
 75
 
 
+
+
 ## **Acquisto e posa in opera di infrastrutture di ricarica dei veicoli alimentati ad energia** **elettrica (Rigo E56 – Sez. III C)**
 
 _**Art. 16-ter del decreto-legge 4 giugno 2013, n. 63 – Art. 9 del decreto Ministero dello Sviluppo**_
@@ -6610,6 +6760,8 @@ stata oggetto di proroga e, pertanto, il 2021 deve considerarsi l’ultimo anno 
 
 
 76
+
+
 
 
 ## **Detrazione Iva acquisti immobili (Rigo E59, Sez. III C)**

@@ -96,6 +96,8 @@ controllo documentale ex art. 36-ter del decreto del Presidente della Repubblica
 1
 
 
+
+
 L’obiettivo di questa guida, pertanto, è quello di offrire a tutti gli operatori, in ossequio ai principi
 
 
@@ -181,6 +183,8 @@ del medesimo decreto.
 
 
 2
+
+
 
 
 A tal fine è allegato un elenco esemplificativo delle dichiarazioni che possono essere rese dal

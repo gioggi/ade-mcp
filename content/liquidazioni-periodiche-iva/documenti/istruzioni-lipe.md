@@ -156,8 +156,16 @@ pubblicità nella sezione dedicata del sito internet www.agenziaentrate.gov.it.
 **La presente informativa viene data in via generale per tutti i titolari del trattamento sopra indicati.**
 
 
-CODICE FISCALE
 
+
+**DATI GENERALI**
+
+
+**FIRMA**
+
+
+
+CODICE FISCALE
 
 
 **COMUNICAZIONE LIQUIDAZIONI**
@@ -165,10 +173,53 @@ CODICE FISCALE
 **PERIODICHE IVA**
 
 
+Anno di imposta
+
+
+**– CONTRIBUENTE –**
+
+
+Partita IVA
+
+
+Partita IVA della controllante
+(liquidazione IVA di gruppo)
+
+
+**– DICHIARANTE (COMPILARE SE DIVERSO DAL CONTRIBUENTE) –**
+
+
+Codice fiscale
+
+
+Codice fiscale
+società dichiarante
 
 
 
+Ultimo mese Liquidazione del gruppo
 
+
+Codice carica
+
+
+
+**IMPEGNO ALLA**
+**PRESENTAZIONE**
+**TELEMATICA**
+
+**Riservato**
+**all’incaricato**
+
+
+
+Codice fiscale dell’incaricato
+
+
+Impegno alla presentazione
+
+
+Data dell’impegno giorno mese anno **FIRMA DELL’INCARICATO**
 
 
 
@@ -227,20 +278,15 @@ CODICE FISCALE
 
 
 
-
-
-
-
-
-
-
-
-
-
+|Col1|PERIODO DI RIFERIMENTO Subforniture Eventi eccezionali Operazioni straordinarie<br>1 2 3 4 5<br>VP1 Mese Trimestre (*)|
+|---|---|
+|**LIQUIDAZIONE**<br>**DELL’IMPOSTA**<br>|**VP2**<br>Totale operazioni attive (al netto dell’IVA)<br>, <br>**VP3**<br>Totale operazioni passive (al netto dell’IVA)<br>**VP4**<br>IVA esigibile<br>**VP5**<br>IVA detratta<br>**VP6**<br>IVA dovuta<br>o a credito<br>o a credito<br>**VP7**<br>Debito periodo precedente non superiore a 100 euro<br>Versamenti auto F24 elementi identificativi<br>**VP8**<br>Credito periodo precedente<br>**VP9**<br>**VP10**<br>Credito anno precedente<br>Crediti d’imposta<br>**VP11**<br>Interessi dovuti per liquidazioni trimestrali<br>**VP12**<br>Acconto dovuto<br>**VP13**<br>IVA da versare<br>**VP14**<br>CREDITI<br>DEBITI<br>1<br>Metodo<br>, <br>, <br>, <br>, <br>, <br>1<br>1<br>, <br>, <br>, <br>, <br>, <br>, <br>, <br>, <br>, <br>2<br>2<br>2|
 
 
 
 (*) **ATTENZIONE** : I contribuenti che hanno optato per la liquidazione trimestrale ai sensi dell’art. 7 del D.P.R. n. 542/99 devono indicare “5” per il quarto trimestre
+
+
 
 
 # **ntrate** COMUNICAZIONE LIQUIDAZIONI PERIODICHE IVA
@@ -297,6 +343,8 @@ Per quanto riguarda le modalità di abilitazione alla presentazione telematica d
 
 
 **1**
+
+
 
 
 **COMUNICAZIONE LIQUIDAZIONI PERIODICHE IVA**
@@ -361,6 +409,8 @@ del modulo relativo al mese di aprile (da compilare nella Comunicazione successi
 
 
 **2**
+
+
 
 
 **COMUNICAZIONE LIQUIDAZIONI PERIODICHE IVA**
@@ -428,6 +478,8 @@ SOGGETTIVE (FUSIONI, SCISSIONI, CESSIONI DI AZIENDA, CONFERIMENTI, ECC.)
 **3**
 
 
+
+
 **COMUNICAZIONE LIQUIDAZIONI PERIODICHE IVA**
 
 
@@ -491,6 +543,8 @@ di gruppo nel secondo o terzo mese del trimestre.
 
 
 **4**
+
+
 
 
 **COMUNICAZIONE LIQUIDAZIONI PERIODICHE IVA**
@@ -566,6 +620,8 @@ un modulo per il trimestre (nel particolare caso di anticipazione, ai fini compe
 **5**
 
 
+
+
 **COMUNICAZIONE LIQUIDAZIONI PERIODICHE IVA**
 
 
@@ -630,6 +686,8 @@ _annotazione della bolletta doganale nei registri di cui agli artt. 23 (o 24) e 
 **6**
 
 
+
+
 **COMUNICAZIONE LIQUIDAZIONI PERIODICHE IVA**
 
 
@@ -692,6 +750,8 @@ paragrafo “Contribuenti con liquidazioni trimestrali”).
 
 
 **7**
+
+
 
 
 **COMUNICAZIONE LIQUIDAZIONI PERIODICHE IVA**

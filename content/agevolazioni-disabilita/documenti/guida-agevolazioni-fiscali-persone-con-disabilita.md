@@ -30,6 +30,8 @@ PRECEDENTE CON QUELLA RISULTANTE DAL RIORDINO NORMATIVO.
 [VAI A TROVATU](https://trovatu.finanze.gov.it/app/cerca)
 
 
+
+
 # **LE AGEVOLAZIONI FISCALI** **PER LE PERSONE CON DISABILITÀ**
 
 **(febbraio 2026)**
@@ -87,6 +89,8 @@ Note al quadro riassuntivo delle agevolazioni ..................................
 1
 
 
+
+
 # **1. INTRODUZIONE**
 
 La normativa tributaria mostra particolare attenzione per le persone con disabilità e
@@ -105,7 +109,86 @@ ARTICOLO 3 DELLA LEGGE N. 104/1992
 
 
 
+( in vigore fino al 29/06/2024 )
 
+
+Soggetti aventi diritto
+
+
+1. È persona handicappata colui che presenta una
+minorazione fisica, psichica o sensoriale, stabilizzata o
+progressiva, che è causa di difficoltà di apprendimento,
+di relazione o di integrazione lavorativa e tale da
+determinare un processo di svantaggio sociale o di
+emarginazione.
+
+
+2. La persona handicappata ha diritto alle prestazioni
+stabilite in suo favore in relazione alla natura e alla
+consistenza della minorazione, alla capacità complessiva
+individuale residua e alla efficacia delle terapie
+riabilitative.
+
+
+3. Qualora la minorazione, singola o plurima, abbia
+ridotto l'autonomia personale, correlata all'età, in modo
+da rendere necessario un intervento assistenziale
+permanente, continuativo e globale nella sfera
+individuale o in quella di relazione, la situazione assume
+connotazione di gravità. Le situazioni riconosciute di
+gravità determinano priorità nei programmi e negli
+interventi dei servizi pubblici.
+
+
+4. La presente legge si applica anche agli stranieri e agli
+apolidi, residenti, domiciliati o aventi stabile dimora nel
+territorio nazionale. Le relative prestazioni sono
+corrisposte nei limiti ed alle condizioni previste dalla
+vigente legislazione o da accordi internazionali.
+
+
+
+( in vigore dal 30/06/2024 )
+
+
+Persona con disabilità avente diritto ai sostegni
+
+
+1. È persona con disabilità chi presenta durature
+compromissioni fisiche, mentali, intellettive sensoriali che, in interazione con barriere di diversa
+natura, possono ostacolare la piena ed effettiva
+partecipazione nei diversi contesti di vita su base di
+uguaglianza con gli altri, accertate all'esito della
+valutazione di base.
+
+
+2. La persona con disabilità ha diritto alle prestazioni
+stabilite in suo favore in relazione alla necessità di
+sostegno o di sostegno intensivo, correlata ai domini
+della Classificazione internazionale del funzionamento,
+della disabilità e della salute (ICF) dell'Organizzazione
+mondiale della sanità, individuata all’esito della
+valutazione di base, anche in relazione alla capacità
+complessiva individuale residua e alla efficacia delle
+terapie. La necessità di sostegno può essere di livello
+lieve o medio, mentre il sostegno intensivo è sempre
+di livello elevato o molto elevato.
+
+
+3. Qualora la compromissione, singola o plurima,
+abbia ridotto l'autonomia personale, correlata all'età,
+in modo da rendere necessario un intervento
+assistenziale permanente, continuativo e globale nella
+sfera individuale o in quella di relazione, il sostegno è
+intensivo e determina priorità nei programmi e negli
+interventi dei servizi pubblici.
+
+
+4. La presente legge si applica anche agli stranieri e
+agli apolidi, residenti, domiciliati o aventi stabile
+dimora nel territorio nazionale. Le relative prestazioni
+sono corrisposte nei limiti ed alle condizioni previste
+dalla vigente legislazione o da accordi internazionali.
 
 
 
@@ -116,6 +199,8 @@ gennaio 2027.
 
 
 2
+
+
 
 
 Questa guida illustra il quadro aggiornato delle varie situazioni in cui sono
@@ -182,6 +267,8 @@ enti competenti (Inps e Asl).
 3
 
 
+
+
 # **2. AGEVOLAZIONI PER IL SETTORE AUTO**
 
 ## **Chi ne ha diritto**
@@ -241,6 +328,8 @@ all’adattamento del veicolo.
 4
 
 
+
+
 ATTENZIONE
 Le agevolazioni sono riconosciute solo se i veicoli sono utilizzati, in via esclusiva o
 prevalente, a beneficio delle persone con disabilità.
@@ -284,6 +373,8 @@ agevolazioni fiscali.
 5
 
 
+
+
 Requisito medico legale richiesto
 
 
@@ -311,6 +402,8 @@ Requisito medico legale richiesto
 
 
 6
+
+
 
 
 ## **Per quali veicoli?**
@@ -352,6 +445,8 @@ ibrido, e di potenza non superiore a 150 kW se con motore elettrico.
 
 
 7
+
+
 
 
 Dal 2020 la detrazione delle spese per l’acquisto di veicoli per persone con disabilità
@@ -409,6 +504,8 @@ detrarle.
 
 
 8
+
+
 
 
 Trascorsi almeno quattro anni dalla data dell’acquisto effettuato con le agevolazioni
@@ -469,6 +566,8 @@ riparazione del mezzo.
 
 
 9
+
+
 
 
 Sono esclusi, comunque, i costi di ordinaria manutenzione e i costi di esercizio
@@ -534,6 +633,8 @@ destinati al trasporto di persone con disabilità).
 10
 
 
+
+
 L’Iva ridotta per l’acquisto di veicoli si applica, senza limiti di valore, per una sola
 volta nel corso di quattro anni (decorrenti dalla data di acquisto).
 È possibile riottenere il beneficio, per acquisti entro il quadriennio, solo se il primo
@@ -597,6 +698,8 @@ esercitarsi al termine della durata della locazione finanziaria.
 11
 
 
+
+
 In questa ipotesi, come precisato dall’Agenzia delle entrate con la risoluzione n. 66/E
 del 20 giugno 2012, la società di leasing potrà applicare l’aliquota agevolata sia sul
 prezzo di riscatto sia sui canoni di locazione finanziaria.
@@ -656,6 +759,8 @@ Per la gestione delle pratiche di esenzione alcune regioni si avvalgono dell’A
 12
 
 
+
+
 ATTENZIONE
 Le Regioni possono estendere l’agevolazione anche ad altre categorie di persone con
 disabilità, rispetto a quelle indicate all’inizio del presente capitolo. È quindi opportuno
@@ -712,6 +817,8 @@ L’esenzione non è prevista per i veicoli dei non vedenti e dei sordi.
 13
 
 
+
+
 Il beneficio è riconosciuto sia per la prima iscrizione al PRA di un veicolo nuovo sia
 per la trascrizione di un passaggio di proprietà di un veicolo usato.
 
@@ -752,6 +859,8 @@ ognuno di essi.
 
 
 14
+
+
 
 
 ## **La documentazione**
@@ -816,6 +925,8 @@ essendo in grado di svolgere i normali atti quotidiani della vita”. In tal cas
 15
 
 
+
+
 infatti, anche se rilasciata da una Commissione medica pubblica, la
 certificazione non consente di riscontrare la presenza della specifica disabilità
 richiesta dalla normativa fiscale.
@@ -870,6 +981,8 @@ dell’intestatario dell’auto.
 
 
 16
+
+
 
 
 SEMPLIFICAZIONI SULLE CERTIFICAZIONI
@@ -934,6 +1047,8 @@ spettanza delle agevolazioni.
 17
 
 
+
+
 ATTENZIONE
 L’indicazione che il soggetto “è invalido con capacità di deambulazione sensibilmente
 ridotta”, ai sensi dell’art. 381 del Dpr n. 495/1992, attesta esclusivamente che lo stesso
@@ -989,6 +1104,8 @@ usufruirne, esso costituisce il titolo per la fruizione delle relative agevolazi
 
 
 18
+
+
 
 
 In sede di ricorso, quindi, è opportuno chiedere esplicitamente al giudice di
@@ -1050,6 +1167,8 @@ la relativa dichiarazione.
 19
 
 
+
+
 In assenza di contestazione, il giudice, se non procede ai sensi dell'articolo 196, con
 decreto pronunciato fuori udienza entro trenta giorni dalla scadenza del termine previsto
 dal comma precedente omologa l'accertamento del requisito sanitario secondo le
@@ -1071,6 +1190,8 @@ La sentenza che definisce il giudizio previsto dal comma precedente è inappella
 
 
 20
+
+
 
 
 ## **Regole particolari per le persone con ridotte o impedite capacità** **motorie**
@@ -1126,6 +1247,8 @@ Concessione. Essi possono riguardare sia le modifiche ai comandi di guida sia
 
 
 21
+
+
 
 
 soltanto la carrozzeria o la sistemazione interna del veicolo, per mettere la persona
@@ -1186,6 +1309,8 @@ del veicolo, montabili in alternativa e su semplice richiesta dell’acquirente.
 
 
 22
+
+
 
 
 La detrazione Irpef spetta anche per le spese sostenute per le riparazioni degli
@@ -1252,6 +1377,8 @@ sono indicati i sub codici armonizzati degli adattamenti alla guida. Per la
 23
 
 
+
+
 detrazione Irpef si prescinde dal possesso di una qualsiasi patente di guida, sia
 da parte della persona con disabilità sia del familiare del quale risulta fiscalmente
 a carico
@@ -1307,6 +1434,8 @@ del veicolo”.
 24
 
 
+
+
 RIEPILOGO AGEVOLAZIONI PER ACQUISTO VEICOLO
 
 
@@ -1327,6 +1456,8 @@ RIEPILOGO AGEVOLAZIONI PER ACQUISTO VEICOLO
 
 
 25
+
+
 
 
 
@@ -1424,6 +1555,8 @@ opera nei servizi socio-educativi, socio-assistenziali e socio-culturali)
 26
 
 
+
+
 - le spese sanitarie specialistiche (analisi, prestazioni chirurgiche e specialistiche)
 e quelle per l’acquisto dei dispositivi medici. Per queste spese, però, spetta la
 detrazione del 19% sulla parte che eccede 129,11 euro. Nel caso in cui il
@@ -1484,6 +1617,8 @@ vertebrale
 27
 
 
+
+
 - la costruzione di rampe per l’eliminazione di barriere architettoniche esterne e
 interne alle abitazioni. Per queste spese la detrazione del 19% non è fruibile
 contemporaneamente all’agevolazione prevista per gli interventi di
@@ -1541,6 +1676,8 @@ collegamento funzionale.
 28
 
 
+
+
 Anche per le spese per i servizi di interpretariato sostenute dai sordi (riconosciuti tali
 in base alla legge n. 381 del 26 maggio 1970) è prevista la detrazione del 19%,
 sull’intero costo sostenuto, purché si possiedano le certificazioni fiscali rilasciate dai
@@ -1593,6 +1730,8 @@ riconoscimento della sussistenza delle condizioni personali di disabilità.
 
 
 29
+
+
 
 
 Con la risoluzione n. 79/E del 23 settembre 2016 l’Agenzia delle entrate ha precisato
@@ -1655,6 +1794,8 @@ del destinatario del farmaco.
 30
 
 
+
+
 ## **La detrazione per gli addetti all’assistenza a persone non** **autosufficienti**
 
 Sono detraibili dall’Irpef, nella misura del 19%, le spese sostenute per gli addetti
@@ -1711,6 +1852,8 @@ prestazioni fornite dall’istituto ospitante
 
 
 31
+
+
 
 
 - una cooperativa di servizi; in questo caso, la documentazione deve specificare la
@@ -1774,6 +1917,8 @@ architettoniche.
 32
 
 
+
+
 L’ALIQUOTA AGEVOLATA PER I SUSSIDI TECNICI E INFORMATICI
 
 Oltre alla detrazione Irpef del 19%, si applica l’aliquota Iva agevolata al 4% (anziché
@@ -1827,6 +1972,8 @@ doganale al momento della presentazione della dichiarazione di importazione.
 
 
 33
+
+
 
 
 ## **Le altre agevolazioni per i non vedenti**
@@ -1883,6 +2030,8 @@ realizzati in scrittura braille e su supporti audiomagnetici.
 
 
 34
+
+
 
 
 ## **L’eliminazione delle barriere architettoniche**
@@ -1945,6 +2094,8 @@ ai sensi dell’art. 3, comma 3, della legge n. 104/1992.
 35
 
 
+
+
 La detrazione non è fruibile contemporaneamente alla detrazione del 19% prevista per le
 spese sanitarie riguardanti i mezzi necessari al sollevamento della persona con disabilità.
 
@@ -2005,6 +2156,8 @@ spesa può continuare a fruire delle quote di detrazione non utilizzate.
 
 
 36
+
+
 
 
 La detrazione deve essere calcolata su un importo complessivo non superiore a:
@@ -2072,6 +2225,8 @@ autosufficienza nel compimento degli atti della vita quotidiana.
 37
 
 
+
+
 Dal 2016 è stato elevato da 530 a 750 euro l’importo detraibile per i premi versati
 per le polizze assicurative, a tutela delle persone con necessità di sostegno intensivo
 (come definita dall’articolo 3, comma 3, della legge 104/1992), che coprono il rischio
@@ -2131,6 +2286,8 @@ regolamento dei fondi speciali o nell’atto istitutivo del vincolo di destinazi
 38
 
 
+
+
 # **4. QUADRO RIASSUNTIVO**
 
 
@@ -2163,6 +2320,8 @@ regolamento dei fondi speciali o nell’atto istitutivo del vincolo di destinazi
 39
 
 
+
+
 |Col1|Tipo di<br>disabilità<br>(vedi note<br>1 e 2)|Aliquota<br>Iva<br>agevolata<br>al 4%|Detrazione<br>integrale Irpef<br>del 19%|Detrazione<br>Irpef in misura<br>fissa|Deduzione per<br>intero dal<br>reddito<br>complessivo|
 |---|---|---|---|---|---|
 |**8.** Spese mediche a seguito di ricovero di<br>persona anziana (se con disabilità, si applica la<br>precedente riga) in istituti di assistenza e<br>ricovero (in caso di retta pagata all’istituto, la<br>detrazione non spetta per le spese relative alla<br>retta di ricovero, ma solo per le spese mediche<br>e di assistenza specifica, le quali debbono<br>essere separatamente indicate nella<br>documentazione rilasciata dall’istituto)|D|=|per<br>l’importo<br>che eccede<br>129,11 euro|=|=|
@@ -2178,6 +2337,8 @@ regolamento dei fondi speciali o nell’atto istitutivo del vincolo di destinazi
 
 
 40
+
+
 
 
 ## **Note al quadro riassuntivo delle agevolazioni**
@@ -2243,6 +2404,8 @@ beneficio è subordinato al fatto che la cessione o la prestazione sia effettuat
 41
 
 
+
+
 personalmente nei confronti della persona con disabilità (cioè per le agevolazioni di
 riga 1 e 2) è stabilito, limitatamente alle agevolazioni auto, che il beneficiario
 dell’operazione può anche essere un familiare rispetto al quale la persona con
@@ -2304,6 +2467,8 @@ agevolata si applica indipendentemente dai citati limiti di cilindrata.
 
 
 42
+
+
 
 
 **(5) DETRAZIONE IRPEF AUTO**
@@ -2374,6 +2539,8 @@ dentaria, oculistica e altre
 43
 
 
+
+
 - apparecchi per facilitare l’audizione ai sordi e altri apparecchi da tenere in mano,
 da portare sulla persona o da inserire nell’organismo, per compensare una
 deficienza o una infermità
@@ -2399,6 +2566,8 @@ egli è fiscalmente a carico ed utilizzata, a scelta del contribuente, in unica 
 
 
 44
+
+
 
 
 # **5. PER SAPERNE DI PIÙ**
@@ -2457,6 +2626,8 @@ con disabilità)
 
 
 45
+
+
 
 
 - [Legge n. 228/2012 - art. 1, comma 483 (detrazioni per figli con disabilità)](https://def.finanze.it/DocTribFrontend/getAttoNormativoDetail.do?ACTION=getArticolo&id=%7b972C181C-26BE-44EC-9A06-0A5E7315E9DE%7d&codiceOrdinamento=300010000483000&articolo=Articolo%201-com483)
@@ -2526,6 +2697,8 @@ fiscali)
 
 
 46
+
+
 
 
 - Decreto legge n. 212/2023 - [articolo 3](https://def.finanze.it/DocTribFrontend/getAttoNormativoDetail.do?ACTION=getArticolo&id=%7b3F73944E-7298-4FC2-9BF3-47EB7FAA73E3%7d&codiceOrdinamento=0000000000000030000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000&articolo=Articolo%203) (modifiche alla detrazione fiscale per
@@ -2605,6 +2778,8 @@ prestazione resa da cooperative di servizio)
 
 
 47
+
+
 
 
 [n. 39/2010, risposta 3.1 (spese mediche e di assistenza specifica)](https://def.finanze.it/DocTribFrontend/getPrassiDetail.do?id=%7bFFD8B0D0-7B6D-4751-879F-A441D4D23CB0%7d)
@@ -2687,6 +2862,8 @@ trasporto di persone con disabilità)
 
 
 48
+
+
 
 
 [n. 66/2006](https://def.finanze.it/DocTribFrontend/getPrassiDetail.do?id=%7bD3E9649E-67C8-49D2-84ED-7E0496A62E4F%7d) (agevolazioni fiscali previste in favore di persone con disabilità per

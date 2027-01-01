@@ -62,6 +62,8 @@ mediante modello F24 e la relativa legenda, riportato nell’allegato n. 1, che 
 integrante del presente provvedimento.
 
 
+
+
 2
 
 _**2.**_ _**Decorrenza delle modifiche**_
@@ -126,6 +128,8 @@ Gazzetta Ufficiale n. 36 del 13 febbraio 2001 (art. 2, comma 1);
 Ufficiale n. 9 del 12 gennaio 2001.
 
 
+
+
 3
 
 _Disciplina normativa di riferimento_
@@ -175,12 +179,34 @@ Attilio Befera*
                             - Firma autografa sostituita a mezzo stampa ai sensi dell’art. 3, comma 2, D.L.gs n. 39/1993
 
 
+
+
 # ALLEGATO 1
 
 ### (Modello quietanza telematica F24)
 
 
+
+
+```
+  genzia
 ## **`ntrate`**
+
+```
+
+**ESTREMI DEL VERSAMENTO**
+
+
+~~**P**~~ **ROTOCOLLO TELEMATICO**
+
+
+**DATA DEL VERSAMENTO**
+
+
+**CONTRIBUENTE**
+
+
+**CODICE FISCALE**
 
 
 
@@ -191,20 +217,47 @@ Attilio Befera*
 **del Direttore dell’Agenzia delle Entrate 2012/61908**
 
 
+**Saldo delega**
+
+
+giorno mese anno
+
+**ABI**
 
 
 
+**CAB**
 
 
 
+~~**,**~~
 
 
 
+cognome e nome, denominazione o ragione sociale
+
+
+**DATI ANAGRAFICI**
+
+
+**CODICE FISCALE** **del coobbligato, erede,**
+**genitore, tutore o curatore fallimentare** codice identificativo
+
+
+**DETTAGLIO DEI TRIBUTI**
 
 
 
+**CODICE UFFICIO**
 
 
+
+**CODICE ATTO**
+
+
+
+tributo
+sezione codice causale estremi identificativi periodo di riferimento importo a debito importo a credito
 
 
 

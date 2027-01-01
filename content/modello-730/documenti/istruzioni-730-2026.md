@@ -73,6 +73,8 @@ n **IV. APPENDICE** **134**
 Codici catastali comunali I-XV
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 ### I. INTRODUZIONE
@@ -137,6 +139,8 @@ Le principali fonti utilizzate per precompilare i quadri del modello 730 sono el
 
 
 **2**
+
+
 
 
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -204,6 +208,8 @@ www.agenziaentrate.gov.it.
 **3**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -268,6 +274,8 @@ il Caf o il professionista consegna al contribuente una copia della dichiarazion
 sulla base dei dati e dei documenti presentati dal contribuente. Nel prospetto di liquidazione sono evidenziate le eventuali variazioni in
 
 **4**
+
+
 
 
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -341,6 +349,8 @@ per il 2025.
 
 
 **5**
+
+
 
 
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -441,6 +451,8 @@ CASI DI ESONERO
 **6**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -521,6 +533,8 @@ d'imposta da utilizzare esclusivamente in compensazione nel Mod. F24;
 **7**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -585,6 +599,8 @@ medesima Agenzia delle entrate (art. 37, comma 49- _bis_, del decreto-legge n. 2
 
 
 **8**
+
+
 
 
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -656,6 +672,8 @@ e D. Crediti o eccedenze di versamento derivanti dalle dichiarazioni degli anni 
 
 
 **9**
+
+
 
 
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -734,6 +752,8 @@ cembre 2025, la detrazione per il comparto sicurezza e difesa spetta per un impo
 **10**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -808,6 +828,8 @@ specifica finalità tra le seguenti: fame nel mondo, calamità, edilizia scolast
 
 
 **11**
+
+
 
 
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -891,6 +913,8 @@ I dati forniti con questo modello verranno trattati dall’Agenzia delle Entrate
 **12**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -960,6 +984,8 @@ relative al trattamento dei dati personali.
 
 
 **13**
+
+
 
 
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -1047,6 +1073,8 @@ averli forniti in modo inesatto) sia di non aver fornito tutti gli elementi da i
 **14**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -1117,6 +1145,8 @@ utilizzata per la compilazione del modello 730.
 
 
 **15**
+
+
 
 
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -1190,6 +1220,8 @@ Per le persone decedute nel 2025 o i soggetti deceduti entro il 28 febbraio 2026
 **16**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 ### III - GUIDA ALLA COMPILAZIONE DELLA DICHIARAZIONE
@@ -1259,6 +1291,8 @@ Il domicilio fiscale consente di individuare la Regione e il Comune per i quali 
 
 
 **17**
+
+
 
 
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -1351,6 +1385,8 @@ esclusivo del rapporto lavorativo da soggetti residenti nel territorio dello Sta
 **18**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -1427,6 +1463,8 @@ fuori del matrimonio riconosciuti, quelli adottivi, affiliati o affidati, e quel
 **19**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -1497,6 +1535,8 @@ salvaguardare la riservatezza delle informazioni ad essi relative.
 
 
 **20**
+
+
 
 
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -1692,6 +1732,8 @@ rettamente all’Agenzia delle entrate.
 **21**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -1765,6 +1807,8 @@ essere assoggettato alle ordinarie imposte sui redditi. Pertanto, chi presta l�
 **22**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -1831,6 +1875,8 @@ dall’art. 32 del Tuir, i soci devono indicare le quote di partecipazione agli 
 
 
 **23**
+
+
 
 
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -1902,6 +1948,8 @@ c) oltre 15.000 euro, 100 per cento.
 
 
 **24**
+
+
 
 
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -1978,6 +2026,8 @@ in comodato d’uso gratuito (codici ‘2’, ‘9’, ‘10’, ‘15’ nella 
 **25**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -2039,6 +2089,8 @@ di pensione ed altri redditi, le detrazioni per canoni di locazione e per stabil
 
 
 **26**
+
+
 
 
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -2104,6 +2156,8 @@ pensione ed altri redditi, le detrazioni per canoni di locazione e per stabilire
 
 
 **27**
+
+
 
 
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -2175,6 +2229,8 @@ il codice 11 o 12.
 
 
 **28**
+
+
 
 
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -2273,6 +2329,8 @@ Se per il reddito da locazione si è optato per il regime della cedolare secca v
 **29**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -2368,6 +2426,8 @@ dal locatore sulla base dei consumi effettivamente sostenuti.
 **30**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -2443,6 +2503,8 @@ redditi o, per i canoni non percepiti dal 1° gennaio 2020, se entro il termine 
 **31**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -2510,6 +2572,8 @@ relativi ad immobili ubicati nei comuni per i quali è stato deliberato, nei cin
 a seguito del verificarsi di eventi calamitosi. Per i contratti stipulati nel 2020, questo codice va utilizzato solo se l’immobile si trova nei sud
 
 **32**
+
+
 
 
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -2580,6 +2644,8 @@ Pertanto, per la compilazione della dichiarazione dei redditi, i dati devono ess
 
 
 **33**
+
+
 
 
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -2656,6 +2722,8 @@ derivano da controversie o transazioni in materia di cessazione del rapporto di 
 
 
 **34**
+
+
 
 
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -2738,6 +2806,8 @@ mesi precedenti al trasferimento, di un'unità immobiliare di tipo residenziale 
 **35**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -2814,6 +2884,8 @@ Unica non conguagliati. In questo caso nei righi da C1 a C3 va riportato il redd
 **36**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -2888,6 +2960,8 @@ di vecchiaia, si applica un regime fiscale agevolato in presenza delle condizion
 
 
 **37**
+
+
 
 
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -3016,6 +3090,8 @@ Chi presta l’assistenza fiscale terrà conto della sola parte di reddito ecced
 **38**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -3117,6 +3193,8 @@ In tali casi nella colonna 4 **non va** indicato il codice ‘5’.
 **39**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -3180,6 +3258,8 @@ Diversamente, se la somma degli importi indicati nelle relative Certificazioni U
 
 
 **40**
+
+
 
 
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -3257,6 +3337,8 @@ tassazione ordinaria) e, pertanto, si conferma la tassazione ordinaria delle som
 
 
 **41**
+
+
 
 
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -3338,6 +3420,8 @@ legislativo 13 luglio 2017, n. 116;
 **42**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -3411,6 +3495,8 @@ F5 del quadro F va indicato l’importo sospeso. Al riguardo vedere in Appendice
 **43**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -3481,6 +3567,8 @@ titolari di lavoro dipendente di cui all’articolo 49 del Tuir, ad eccezione de
 
 
 **44**
+
+
 
 
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -3557,6 +3645,8 @@ In nessun caso, invece, deve essere riportato nel modello 730 l’importo della 
 **45**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -3629,6 +3719,8 @@ Questa sezione va compilata dai lavoratori dipendenti delle strutture ricettive 
 
 
 **46**
+
+
 
 
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -3707,6 +3799,8 @@ precedente sono state percepite somme superiori ad importo 75.000 euro) barrare 
 **47**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -3772,6 +3866,8 @@ della Certificazione Unica 2026 – Lavoro autonomo.
 
 
 **48**
+
+
 
 
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -3856,6 +3952,8 @@ e fino all’esercizio in corso al 31 dicembre 2016;
 **49**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -3935,6 +4033,8 @@ dice 2, ma per i quali sia stato dimostrato il rispetto, sin dal primo periodo d
 al comma 2, lett. b, dell’art. 47- _bis_ del Tuir e sia stato rilasciato parere favorevole dall’Agenzia delle entrate a seguito di interpello pro
 
 **50**
+
+
 
 
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -4023,6 +4123,8 @@ del quadro D.
 **51**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -4091,6 +4193,8 @@ La casella può essere compilata solo se nella colonna 3 è indicato il codice 1
 
 
 **52**
+
+
 
 
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -4184,6 +4288,8 @@ dello stesso quadro, indicare la somma dei corrispettivi lordi incassati nel 202
 **53**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -4262,6 +4368,8 @@ Nella **colonna 4 (ritenute)** indicare l’importo delle ritenute d’acconto s
 **54**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -4330,6 +4438,8 @@ diritto a detrazioni forfetarie, nonché:
 
 
 **55**
+
+
 
 
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -4403,6 +4513,8 @@ Nella nuova tabella che segue sono riportati gli oneri e le spese detraibili coi
 **56**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -4470,6 +4582,8 @@ Nelle tabelle che seguono, con riferimento a ciascuna spesa, è indicato il rigo
 **57**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -4535,6 +4649,8 @@ MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
 **58**
+
+
 
 
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -4605,6 +4721,8 @@ _stenute all’estero sono riportate in Appendice alla voce “Spese sanitarie�
 **59**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -4670,6 +4788,8 @@ l’imposta che sarebbe stata determinata in assenza dell’agevolazione e quell
 
 
 **60**
+
+
 
 
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -4751,6 +4871,8 @@ Se il mutuo è intestato a più persone, ogni cointestatario può fruire della d
 **61**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -4805,6 +4927,8 @@ oneri accessori correlati con l’estinzione del vecchio mutuo e l’accensione 
 
 
 **62**
+
+
 
 
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -4874,6 +4998,8 @@ contratto di mutuo” in Appendice);
 **63**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -4938,6 +5064,8 @@ codice onere 12. Non possono essere indicate le spese sostenute nel 2025 che nel
 
 
 **64**
+
+
 
 
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -5012,6 +5140,8 @@ sostenuta con riferimento a ciascun ragazzo.
 **65**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -5078,6 +5208,8 @@ il codice onere 25.
 
 
 **66**
+
+
 
 
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -5150,6 +5282,8 @@ L’importo da indicare nel rigo non può essere superiore a 550 euro. La detraz
 **67**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -5217,6 +5351,8 @@ rischio di morte o di invalidità permanente (codici 36 e 51), e deve comprender
 
 
 **68**
+
+
 
 
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -5293,6 +5429,8 @@ il codice onere 61 e con il codice onere 20.
 **69**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -5366,6 +5504,8 @@ La detrazione riguarda i canoni e i relativi oneri accessori derivanti da contra
 
 
 **70**
+
+
 
 
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -5445,6 +5585,8 @@ di culto e di evangelizzazione;
 **71**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -5513,6 +5655,8 @@ Le spese indicate in questo rigo sono deducibili anche se sostenute per i seguen
 
 
 **72**
+
+
 
 
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -5589,6 +5733,8 @@ diretta di progetti di utilità sociale;
 che a tali casse hanno aderito durante il rapporto di lavoro, di rimanervi iscritti anche dopo la cessazione del rapporto di lavoro, con
 
 **73**
+
+
 
 
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -5671,6 +5817,8 @@ oppure i contribuenti che a quella data non avevano una posizione contributiva a
 **74**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -5748,6 +5896,8 @@ l’acquisto delle unità immobiliari oggetto dell’agevolazione.
 **75**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -5811,6 +5961,8 @@ fini antisismici se l’installazione avviene congiuntamente con l’effettuazio
 
 
 **76**
+
+
 
 
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -5905,6 +6057,8 @@ previste le detrazioni per interventi di recupero del patrimonio edilizio e di r
 **77**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -5995,6 +6149,8 @@ edilizi e tecnologici per cui vi è l’obbligo della comunicazione all’ENEA.
 **78**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -6062,6 +6218,8 @@ ad alta pericolosità (zone 1 e 2) e nelle zone sismiche 3 di cui all’ordinanz
 
 
 **79**
+
+
 
 
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -6148,6 +6306,8 @@ Per le spese sostenute dal 1° luglio 2020, la detrazione prevista dall’artico
 **80**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -6211,6 +6371,8 @@ ammontare complessivo non superiore a 5.000 euro per unità immobiliare ad uso a
 
 
 **81**
+
+
 
 
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -6281,6 +6443,8 @@ _Per altre informazioni sull’agevolazione, vedere in appendice le voci “Supe
 
 
 **82**
+
+
 
 
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -6355,6 +6519,8 @@ casella di colonna 7;
 **83**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -6422,6 +6588,8 @@ interventi di cui ai codici 30, 31, 32 e 33 della sezione IV-Spese per intervent
 
 
 **84**
+
+
 
 
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -6510,6 +6678,8 @@ di pari importo a condizione che la menzionata spesa non fosse già stata indica
 **85**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -6577,6 +6747,8 @@ a seconda dei casi di quattro o cinque caratteri come indicato nel documento cat
 **86**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -6642,6 +6814,8 @@ Indicare:
 
 
 **87**
+
+
 
 
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -6714,6 +6888,8 @@ voci d’appendice “Superbonus”. Per le spese sostenute dal 1° gennaio 2022
 **88**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -6779,6 +6955,8 @@ specificazione della natura, qualità e quantità dei beni e servizi acquisiti.
 
 
 **89**
+
+
 
 
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -6849,6 +7027,8 @@ redditi relativa all’anno d’imposta 2016. Con la circolare n. 7/E del 31 mar
 **90**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -6914,6 +7094,8 @@ imposte sui redditi relative al periodo d’imposta 2024 senza applicazione di s
 
 
 **91**
+
+
 
 
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -6983,6 +7165,8 @@ solari non occorre più presentare l’attestato di prestazione energetica.
 **92**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -7044,6 +7228,8 @@ sce le modalità di applicazione della metodologia di calcolo delle prestazioni 
 
 
 **93**
+
+
 
 
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -7111,6 +7297,8 @@ Dal 1° gennaio 2023 la detrazione Superbonus spetta nella percentuale del **90 
 su edifici composti da due a quattro unità immobiliari distintamente accatastate, anche se posseduti da un unico proprietario o in com
 
 **94**
+
+
 
 
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -7192,6 +7380,8 @@ dell’11 marzo 2008 - Allegato A. Rientrano in questo tipo di intervento la sos
 **95**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -7268,6 +7458,8 @@ disperdente lorda dell’edificio medesimo. A partire dal 1° gennaio 2025, spet
 **96**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -7332,6 +7524,8 @@ calore, ivi compresi gli impianti ibridi o geotermici, **anche abbinati** all’
 agli obblighi previsti dalla direttiva 2008/50/CE, l’allaccio a sistemi di teleriscaldamento efficiente, definiti ai sensi dell’articolo 2, com
 
 **97**
+
+
 
 
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -7399,6 +7593,8 @@ e 33 e si possiedono le condizioni per fruire dell’aumento del limite di spesa
 **98**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -7461,6 +7657,8 @@ La detrazione spetta esclusivamente ai lavoratori dipendenti anche se la variazi
 
 
 **99**
+
+
 
 
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -7541,6 +7739,8 @@ dicato nel rigo 94 (114 per il coniuge) del prospetto di liquidazione modello 73
 **100**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -7614,6 +7814,8 @@ codice 3.
 **101**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -7676,6 +7878,8 @@ Inoltre, nella colonna 12 di questo rigo F3 va indicato l’eventuale credito pe
 **102**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -7733,6 +7937,8 @@ coniuge).
 
 
 **103**
+
+
 
 
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -7799,6 +8005,8 @@ Indicare nella **colonna 3** del rigo l’importo della soglia di esenzione deli
 
 
 **104**
+
+
 
 
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -7868,6 +8076,8 @@ Mod. 730-3/2026 originario;
 
 
 **105**
+
+
 
 
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -7945,6 +8155,8 @@ In questo quadro vanno indicati:
 **106**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -8020,6 +8232,8 @@ canoni di locazione di immobili ad uso abitativo scaduti e non percepiti, come r
 **107**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -8080,6 +8294,8 @@ trova nel rigo RN26, colonna 2, del Mod. REDDITI PF 2025 o nel rigo 50 del Mod. 
 
 
 **108**
+
+
 
 
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -8160,6 +8376,8 @@ Se è stato riconosciuto il credito con riferimento a più immobili deve essere 
 **109**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -8234,6 +8452,8 @@ comma 2 della medesima legge n. 131 del 2025 (cd. Comuni di montagna).
 
 
 **110**
+
+
 
 
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -8313,6 +8533,8 @@ emanazione, sono definiti i criteri e le modalità di concessione del credito d�
 **111**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -8387,6 +8609,8 @@ consumo di contenitori di plastica per acque destinate ad uso potabile, dal 1° 
 **112**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -8442,6 +8666,8 @@ litati ad assisterli nel procedimento di negoziazione assistita, nonché alle pa
 
 
 **113**
+
+
 
 
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -8505,6 +8731,8 @@ d’imposta residuo che è riportato nel rigo 157, colonna 19 (colonna 20 per il
 
 
 **114**
+
+
 
 
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -8571,6 +8799,8 @@ che, entro la data di presentazione del modello 730 integrativo, ha già utilizz
 **115**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -8633,6 +8863,8 @@ sua fruizione, sono tenuti all’indicazione dell’aiuto nel prospetto degli �
 
 
 **116**
+
+
 
 
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -8706,6 +8938,8 @@ d’imposta, fatti salvi i versamenti dovuti relativi all’IVIE. Ai soli fini d
 
 
 **117**
+
+
 
 
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -8813,6 +9047,8 @@ zando il modello F24;
 **118**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -8893,6 +9129,8 @@ Nel rigo M2 indicare i redditi, le indennità e le plusvalenze di seguito elenca
 **119**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -8970,6 +9208,8 @@ redditi fondiari, di impresa e derivanti dall’esercizio di arti e professioni.
 
 
 **120**
+
+
 
 
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -9064,6 +9304,8 @@ ordinaria (es.: indennità per la cessazione di rapporti di agenzia delle person
 **121**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -9130,6 +9372,8 @@ d’imposta;
 
 
 **122**
+
+
 
 
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -9203,6 +9447,8 @@ tassazione esclusiva in Svizzera, i quali possono optare per un’imposta sostit
 **123**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -9265,6 +9511,8 @@ se spettante. Si precisa, tuttavia, che tale credito d’imposta non è in alcun
 
 
 **124**
+
+
 
 
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -9336,6 +9584,8 @@ presso terzi;
 **125**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -9404,6 +9654,8 @@ Nel **rigo T2**, **colonna 3 (Corrispettivo)**, indicare l’importo del corrisp
 **126**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -9469,6 +9721,8 @@ Nel **rigo T12**, **colonna 3 (Corrispettivo)**, indicare l’importo del corris
 **127**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -9530,6 +9784,8 @@ del quadro T del Modello 730 2025 o nel rigo RT103 del quadro RT del Modello Red
 
 
 **128**
+
+
 
 
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -9597,6 +9853,8 @@ in partecipazione e cointeressenza e da strumenti finanziari similari alle azion
 **129**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -9661,6 +9919,8 @@ percepiti nel periodo di imposta sono assoggettati a tassazione senza alcuna ded
 
 
 **130**
+
+
 
 
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -9735,6 +9995,8 @@ Nel **rigo T112**, indicare in **colonna 1 (Eccedenza precedente)**, l’ammonta
 **131**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -9799,6 +10061,8 @@ con un’unica numerazione progressiva.
 
 
 **132**
+
+
 
 
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -9872,6 +10136,8 @@ anagrafici (sesso, data, comune e provincia di nascita);
 
 
 **133**
+
+
 
 
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -10025,6 +10291,8 @@ solo nel caso in cui la somma dei redditi imponibili ai fini dell'addizionale re
 **134**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -10171,6 +10439,8 @@ giugno 1985, non compresi nei punti precedenti;
 
 
 **135**
+
+
 
 
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -10332,6 +10602,8 @@ diversi periodi.
 **136**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -10462,6 +10734,8 @@ anche che dimora abitualmente in luogo diverso da quello indicato nei registri a
 
 
 **137**
+
+
 
 
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -10655,6 +10929,8 @@ superiore a 1.300 euro;
 **138**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -10800,6 +11076,8 @@ Stati inclusi nella lista di cui al decreto ministeriale 4 settembre 1996 e suc
 **139**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -10939,6 +11217,8 @@ l’intervento di intermediari, in mercati regolamentati. L’irrilevanza delle 
 
 
 **140**
+
+
 
 
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -11109,6 +11389,8 @@ ché agli orfani ed ai figli di quest’ultimi (legge 23 novembre 1998, n. 407);
 **141**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -11272,6 +11554,8 @@ detentore dell’immobile, se diverso dai familiari conviventi, dichiarazione di
 
 
 **142**
+
+
 
 
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -11438,6 +11722,8 @@ che attesti il collegamento tra le spese e la patologia esente, ovvero autocerti
 **143**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -11600,6 +11886,8 @@ stabilire anche se sono soddisfatti i requisiti per poter chiedere il contrasseg
 
 
 **144**
+
+
 
 
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -11771,6 +12059,8 @@ se un contribuente residente in Italia soggiorna per motivi di studio in uno
 **145**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -11909,6 +12199,8 @@ www.agenziaentrate.gov.it.
 
 
 **146**
+
+
 
 
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -12065,6 +12357,8 @@ variazione colturale, applicandosi in caso di inadempimento la sanzione prevista
 **147**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -12148,6 +12442,8 @@ il figlio del coniuge deceduto, per cui è possibile beneficiare della sola detr
 **148**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -12212,6 +12508,8 @@ La detrazione è rapportata al periodo di pensione nell’anno e non è cumulabi
 **149**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -12259,6 +12557,8 @@ MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 **150**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -12266,17 +12566,295 @@ MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
 
+ABU DHABI ........................................ 238
+AFGHANISTAN .................................. 002
+AJMAN ............................................... 239
+ALAND ISOLE.................................... 292
+ALBANIA ............................................ 087
+ALGERIA............................................ 003
+AMERICAN SAMOA .......................... 148
+ANDORRA.......................................... 004
+ANGOLA............................................. 133
+ANGUILLA.......................................... 209
+ANTARTIDE........................................ 180
+ANTIGUA E BARBUDA...................... 197
+ARABIA SAUDITA .............................. 005
+ARGENTINA....................................... 006
+ARMENIA ........................................... 266
+ARUBA ............................................... 212
+ASCENSION ...................................... 227
+AUSTRALIA........................................ 007
+AUSTRIA............................................ 008
+AZERBAIGIAN ................................... 268
+AZZORRE ISOLE............................... 234
+BAHAMAS.......................................... 160
+BAHRAIN............................................ 169
+BANGLADESH................................... 130
+BARBADOS........................................ 118
+BELGIO .............................................. 009
+BELIZE ............................................... 198
+BENIN................................................. 158
+BERMUDA.......................................... 207
+BHUTAN............................................. 097
+BIELORUSSIA.................................... 264
+BOLIVIA.............................................. 010
+BONAIRE SAINT EUSTATIUS AND SABA. 295
+BOSNIA-ERZEGOVINA ..................... 274
+BOTSWANA ....................................... 098
+BOUVET ISLAND............................... 280
+BRASILE ............................................ 011
+BRUNEI DARUSSALAM .................... 125
+BULGARIA ......................................... 012
+BURKINA FASO ................................. 142
+BURUNDI ........................................... 025
+CAMBOGIA ........................................ 135
+CAMERUN ......................................... 119
+CAMPIONE D'ITALIA ......................... 139
+CANADA............................................. 013
+CANARIE ISOLE................................ 100
+CAPO VERDE.................................... 188
+CAROLINE ISOLE.............................. 256
+CAYMAN (ISOLE)............................... 211
+CECA (REPUBBLICA)........................ 275
+CENTROAFRICANA (REPUBBLICA) 143
+CEUTA................................................ 246
+CHAFARINAS..................................... 230
+CHAGOS ISOLE ................................ 255
+CHRISTMAS ISLAND ........................ 282
 
 
 
+CIAD................................................... 144
+CILE.................................................... 015
+CINA .................................................. 016
+CIPRO ................................................ 101
+CITTÀ DEL VATICANO....................... 093
+CLIPPERTON..................................... 223
+COCOS (KEELING) ISLAND ............. 281
+COLOMBIA......................................... 017
+COMORE, ISOLE............................... 176
+CONGO.............................................. 145
+CONGO (REP. DEMOCRATICA DEL) 018
+COOK ISOLE ..................................... 237
+COREA DEL NORD ........................... 074
+COREA DEL SUD............................... 084
+COSTA D'AVORIO.............................. 146
+COSTA RICA...................................... 019
+CROAZIA............................................ 261
+CUBA.................................................. 020
+CURACAO.......................................... 296
+DANIMARCA...................................... 021
+DOMINICA.......................................... 192
+DOMINICANA (REPUBBLICA)........... 063
+DUBAI................................................. 240
+ECUADOR.......................................... 024
+EGITTO .............................................. 023
+ERITREA............................................ 277
+ESTONIA............................................ 257
+ETIOPIA ............................................. 026
+FAEROER (ISOLE) ............................ 204
+FALKLAND (ISOLE) ........................... 190
+FIJI, ISOLE......................................... 161
+FILIPPINE........................................... 027
+FINLANDIA......................................... 028
+FRANCIA............................................ 029
+FUIJAYRAH........................................ 241
+GABON............................................... 157
+GAMBIA.............................................. 164
+GEORGIA........................................... 267
+GERMANIA ........................................ 094
+GHANA............................................... 112
+GIAMAICA.......................................... 082
+GIAPPONE......................................... 088
+GIBILTERRA....................................... 102
+GIBUTI................................................ 113
+GIORDANIA ....................................... 122
+GOUGH.............................................. 228
+GRECIA.............................................. 032
+GRENADA.......................................... 156
+GROENLANDIA ................................. 200
+GUADALUPA...................................... 214
+GUAM................................................. 154
+GUATEMALA...................................... 033
+GUAYANA FRANCESE ...................... 123
+GUERNSEY........................................ 201
+GUINEA.............................................. 137
 
 
 
-
-
+GUINEA BISSAU................................ 185
+GUINEA EQUATORIALE.................... 167
+GUYANA............................................. 159
+HAITI .................................................. 034
+HEARD AND MCDONALD ISLAND... 284
+HONDURAS....................................... 035
+HONG KONG ..................................... 103
+INDIA.................................................. 114
+INDONESIA........................................ 129
+IRAN................................................... 039
+IRAQ................................................... 038
+IRLANDA............................................ 040
+ISLANDA ............................................ 041
+ISOLE AMERICANE DEL PACIFICO . 252
+ISRAELE ............................................ 182
+JERSEY C.I........................................ 202
+KAZAKISTAN...................................... 269
+KENYA................................................ 116
+KIRGHIZISTAN................................... 270
+KIRIBATI............................................. 194
+KOSOVO............................................ 291
+KUWAIT.............................................. 126
+LAOS.................................................. 136
+LESOTHO .......................................... 089
+LETTONIA.......................................... 258
+LIBANO .............................................. 095
+LIBERIA.............................................. 044
+LIBIA................................................... 045
+LIECHTENSTEIN ............................... 090
+LITUANIA ........................................... 259
+LUSSEMBURGO................................ 092
+MACAO .............................................. 059
+MACEDONIA...................................... 278
+MADAGASCAR.................................. 104
+MADEIRA ........................................... 235
+MALAWI.............................................. 056
+MALAYSIA.......................................... 106
+MALDIVE............................................ 127
+MALI ................................................... 149
+MALTA ................................................ 105
+MAN ISOLA........................................ 203
+MARIANNE SETTENTRIONALI (ISOLE) 219
+MAROCCO......................................... 107
+MARSHALL (ISOLE) .......................... 217
+MARTINICA........................................ 213
+MAURITANIA...................................... 141
+MAURITIUS........................................ 128
+MAYOTTE........................................... 226
+MELILLA............................................. 231
+MESSICO........................................... 046
+MICRONESIA (STATI FEDERATI DI). 215
+MIDWAY ISOLE.................................. 177
+MOLDOVIA......................................... 265
+MONGOLIA ........................................ 110
+MONTENEGRO ................................. 290
 
 
 **151**
+
+
+
+MONTSERRAT................................... 208
+MOZAMBICO ..................................... 134
+MYANMAR.......................................... 083
+NAMIBIA............................................. 206
+NAURU............................................... 109
+NEPAL................................................ 115
+NICARAGUA ...................................... 047
+NIGER ................................................ 150
+NIGERIA............................................. 117
+NIUE................................................... 205
+NORFOLK ISLAND ............................ 285
+NORVEGIA......................................... 048
+NUOVA CALEDONIA.......................... 253
+NUOVA ZELANDA.............................. 049
+OMAN................................................. 163
+PAESI BASSI...................................... 050
+PAKISTAN .......................................... 036
+PALAU................................................ 216
+PALESTINA (TERRITORI AUTONOMI DI) 279
+PANAMA............................................. 051
+PAPUA NUOVA GUINEA.................... 186
+PARAGUAY ........................................ 052
+PENON DE ALHUCEMAS.................. 232
+PENON DE VELEZ DE LA GOMERA 233
+PERÙ.................................................. 053
+PITCAIRN........................................... 175
+POLINESIA FRANCESE .................... 225
+POLONIA............................................ 054
+PORTOGALLO................................... 055
+PORTORICO...................................... 220
+PRINCIPATO DI MONACO ................ 091
+QATAR................................................ 168
+RAS EL KAIMAH ................................ 242
+REGNO UNITO .................................. 031
+REUNION........................................... 247
+ROMANIA........................................... 061
+RUANDA ............................................ 151
+RUSSIA (FEDERAZIONE DI)............. 262
+SAHARA OCCIDENTALE................... 166
+SAINT KITTS E NEVIS....................... 195
+SAINT LUCIA...................................... 199
+SAINT MARTIN SETTENTRIONALE . 222
+SAINT-PIERRE E MIQUELON........... 248
+SALOMONE ISOLE............................ 191
+SALVADOR......................................... 064
+SAMOA .............................................. 131
+SAINT BARTHELEMY........................ 293
+SAN MARINO..................................... 037
+SAO TOME E PRINCIPE ................... 187
+SENEGAL........................................... 152
+SEYCHELLES.................................... 189
+SERBIA .............................................. 289
+SHARJAH........................................... 243
+SIERRA LEONE ................................. 153
+SINGAPORE ...................................... 147
+
+
+
+SINT MAARTEN................................. 294
+SIRIA .................................................. 065
+SLOVACCA REPUBBLICA................. 276
+SLOVENIA.......................................... 260
+SOMALIA............................................ 066
+SOUTH GEORGIA AND SOUTH SANDWICH. 283
+SPAGNA............................................. 067
+SRI LANKA......................................... 085
+ST. HELENA....................................... 254
+ST. VINCENTE E LE GRENADINE.... 196
+STATI UNITI D’AMERICA................... 069
+SUD SUDAN ...................................... 297
+SUDAFRICANA REPUBBLICA .......... 078
+SUDAN............................................... 070
+SURINAM........................................... 124
+SVALBARD AND JAN MAYEN ISLANDS. 286
+SVEZIA............................................... 068
+SVIZZERA.......................................... 071
+SWAZILAND....................................... 138
+TAGIKISTAN....................................... 272
+TAIWAN.............................................. 022
+TANZANIA.......................................... 057
+TERRITORI FRANCESI DEL SUD..... 183
+TERRITORIO BRIT. OCEANO INDIANO 245
+THAILANDIA ...................................... 072
+TIMOR EST........................................ 287
+TOGO................................................. 155
+TOKELAU........................................... 236
+TONGA............................................... 162
+TRINIDAD E TOBAGO....................... 120
+TRISTAN DA CUNHA......................... 229
+TUNISIA ............................................. 075
+TÜRKIYE ............................................ 076
+TURKMENISTAN................................ 273
+TURKS E CAICOS (ISOLE) ............... 210
+TUVALU.............................................. 193
+UCRAINA ........................................... 263
+UGANDA ............................................ 132
+UMM AL QAIWAIN.............................. 244
+UNGHERIA......................................... 077
+URUGUAY.......................................... 080
+UZBEKISTAN ..................................... 271
+VANUATU........................................... 121
+VENEZUELA ...................................... 081
+VERGINI AMERICANE (ISOLE)......... 221
+VERGINI BRITANNICHE (ISOLE)...... 249
+VIETNAM............................................ 062
+WAKE ISOLE...................................... 178
+WALLIS E FUTUNA............................ 218
+YEMEN............................................... 042
+ZAMBIA .............................................. 058
+ZIMBABWE ........................................ 073
+
+
 
 
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -12354,6 +12932,8 @@ MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
 **152**
+
+
 
 
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -12438,6 +13018,8 @@ MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
 **153**
+
+
 
 
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -12565,6 +13147,8 @@ MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 **154**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -12656,38 +13240,144 @@ MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 **155**
 
 
+
+
 MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
 **TABELLA 18 - INTERVENTI PER I QUALI SPETTA LA DETRAZIONE DEL 50 PER CENTO**
 
 
+**CODICE** **TIPOLOGIA INTERVENTO** **LIMITE DI DETRAZIONE** **LIMITE DI SPESA** **PERIODO**
 
 
 
+Acquisto e posa in opera di finestre
+**12**
+comprensive di infissi
+
+
+Sostituzione di impianti di climatizzazione
+**13** invernale con caldaie a condensazione
+almeno pari alla classe A
 
 
 
+**60.000**
+(alla formazione concorrono anche
+le spese indicate con il codice 2
+e riferite allo stesso immobile)
 
-|CODICE|TIPOLOGIA INTERVENTO|LIMITE DI DETRAZIONE|LIMITE DI SPESA|PERIODO|
-|---|---|---|---|---|
-|**12**|Acquisto e posa in opera di finestre<br>comprensive di infissi|**60.000** <br>(alla formazione concorrono anche<br>le spese indicate con il codice 2<br>e riferite allo stesso immobile)|**120.000**|Dal 1° gennaio 2018<br>al 31 dicembre 2024|
-|**13**|Sostituzione di impianti di climatizzazione<br>invernale con caldaie a condensazione<br>almeno pari alla classe A|**30.000**<br>(alla formazione concorrono anche<br>le spese indicate con il codice 4<br>e riferite allo stesso immobile)|**60.000**|Dal 1° gennaio 2018<br>al 31 dicembre 2024|
-|**5**|Acquisto e posa in opera di schermature<br>solari di cui all’allegato M del d.lgs.<br>311/2006|**60.000**|**120.000**|Dal 1° gennaio 2018<br>al 31 dicembre 2024|
-|**6**|Acquisto e posa in opera di impianti<br>di climatizzazione invernale a biomasse|**30.000**|**60.000**|Dal 1° gennaio 2018<br>al 31 dicembre 2024|
+**30.000**
+(alla formazione concorrono anche
+le spese indicate con il codice 4
+e riferite allo stesso immobile)
+
+
+
+Dal 1° gennaio 2018
+**120.000**
+al 31 dicembre 2024
+
+
+Dal 1° gennaio 2018
+**60.000**
+al 31 dicembre 2024
+
+
+
+Acquisto e posa in opera di schermature
+Dal 1° gennaio 2018
+**5** solari di cui all’allegato M del d.lgs. **60.000** **120.000**
+al 31 dicembre 2024
+311/2006
+
+
+Acquisto e posa in opera di impianti Dal 1° gennaio 2018
+**6** **30.000** **60.000**
+di climatizzazione invernale a biomasse al 31 dicembre 2024
 
 
 **TABELLA 19 - CODICI INVESTIMENTI ALL’ESTERO E ATTIVITÀ ESTERE DI NATURA FINANZIARIA**
 
 
 
+**CONTI CORRENTI E DEPOSITI ESTERI** ...................................1
+
+
+**PARTECIPAZIONI AL CAPITALE O**
+**AL PATRIMONIO DI SOCIETÀ NON RESIDENTI** ......................2
+
+
+**OBBLIGAZIONI ESTERE E TITOLI SIMILARI** ...........................3
+
+
+**TITOLI NON RAPPRESENTATIVI DI MERCE**
+**E CERTIFICATI DI MASSA EMESSI DA NON RESIDENTI** .......4
+
+
+**VALUTE ESTERE DA DEPOSITI E CONTI CORRENTI** ............5
+
+
+**TITOLI PUBBLICI ITALIANI EMESSI ALL’ESTERO** ..................6
+
+
+**CONTRATTI DI NATURA FINANZIARIA STIPULATI**
+**CON CONTROPARTI NON RESIDENTI** .....................................7
 
 
 
+**POLIZZE DI ASSICURAZIONE SULLA VITA**
+**E DI CAPITALIZZAZIONE** ..........................................................8
 
+
+**CONTRATTI DERIVATI E ALTRI RAPPORTI FINANZIARI**
+**CONCLUSI AL DI FUORI DEL TERRITORIO DELLO STATO** ...9
+
+
+**METALLI PREZIOSI ALLO STATO GREZZO O MONETATO**
+**DETENUTI ALL’ESTERO** .........................................................10
+
+
+**PARTECIPAZIONI PATRIMONIO DI TRUST, FONDAZIONI O**
+**ALTRE ENTITÀ GIURIDICHE DIVERSE DALLE SOCIETÀ** ...11
+
+
+**FORME DI PREVIDENZA GESTITE DA SOGGETTI ESTERI** ....12
+
+
+**ALTRI STRUMENTI FINANZIARI**
+**ANCHE DI NATURA NON PARTECIPATIVA** ............................13
 
 
 **156**
+
+
+
+**ALTRE ATTIVITÀ ESTERE DI NATURA FINANZIARIA** ..........14
+
+
+**BENI IMMOBILI** .........................................................................15
+
+
+**BENI MOBILI REGISTRATI (es. yacht e auto di lusso)** .........16
+
+
+**OPERE D’ARTE E GIOIELLI** ....................................................17
+
+
+**ALTRI BENI PATRIMONIALI** ....................................................18
+
+
+**IMMOBILE ESTERO ADIBITO AD ABITAZIONE PRINCIPALE** ....19
+
+
+**CONTO DEPOSITO TITOLI ALL’ESTERO** ........................................20
+
+
+**CRIPTO-ATTIVITÀ** ...................................................................................21
+
+
 
 
 |C CO OD M. . COMUNE PROV.|C CO OD M. . COMUNE PROV.|C CO OD M. . COMUNE PROV.|C CO OD M. . COMUNE PROV.|C CO OD M. . COMUNE PROV.|
@@ -12700,6 +13390,8 @@ MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
 
+
+
 |C CO OD M. . COMUNE PROV.|C CO OD M. . COMUNE PROV.|C CO OD M. . COMUNE PROV.|C CO OD M. . COMUNE PROV.|C CO OD M. . COMUNE PROV.|
 |---|---|---|---|---|
 |A681<br>BARUMINI<br>SU<br>A683<br>BARZAGO<br>LC<br>A684<br>BARZANA<br>BG<br>A686<br>BARZANO'<br>LC<br>A687<br>BARZIO<br>LC<br>A689<br>BASALUZZO<br>AL<br>A690<br>BASCAPE'<br>PV<br>A691<br>BASCHI<br>TR<br>A692<br>BASCIANO<br>TE<br>A694<br>BASELGA DI PINE'<br>TN<br>A696<br>BASELICE<br>BN<br>A697<br>BASIANO<br>MI<br>A698<br>BASICO'<br>ME<br>A699<br>BASIGLIO<br>MI<br>A700<br>BASILIANO<br>UD<br>A701<br>VASANELLO<br>VT<br>A702<br>BASSANO BRESCIANO<br>BS<br>A703<br>BASSANO DEL GRAPPA<br>VI<br>A704<br>BASSANO ROMANO<br>VT<br>A705<br>TRONZANO LAGO MAGGIORE<br>VA<br>A706<br>BASSANO IN TEVERINA<br>VT<br>A707<br>BASSIANO<br>LT<br>A708<br>BASSIGNANA<br>AL<br>A709<br>BASTIA MONDOVI'<br>CN<br>A710<br>BASTIA UMBRA<br>PG<br>A712<br>BASTIDA PANCARANA<br>PV<br>A713<br>BASTIGLIA<br>MO<br>A714<br>BATTAGLIA TERME<br>PD<br>A716<br>BATTIFOLLO<br>CN<br>A717<br>BATTIPAGLIA<br>SA<br>A718<br>BATTUDA<br>PV<br>A719<br>BAUCINA<br>PA<br>A720<br>BOVILLE ERNICA<br>FR<br>A721<br>BAULADU<br>OR<br>A722<br>BAUNEI<br>NU<br>A725<br>BAVENO<br>VB<br>A728<br>BEDERO VALCUVIA<br>VA<br>A729<br>BEDIZZOLE<br>BS<br>A730<br>BEDOLLO<br>TN<br>A731<br>BEDONIA<br>PR<br>A732<br>BEDULITA<br>BG<br>A733<br>BEE<br>VB<br>A734<br>BEINASCO<br>TO<br>A735<br>BEINETTE<br>CN<br>A736<br>BELCASTRO<br>CZ<br>A737<br>BELFIORE<br>VR<br>A738<br>BELFORTE MONFERRATO<br>AL<br>A739<br>BELFORTE DEL CHIENTI<br>MC<br>A740<br>BELFORTE ALL'ISAURO<br>PU<br>A741<br>BELGIOIOSO<br>PV<br>A742<br>BELGIRATE<br>VB<br>A743<br>BELLA<br>PZ<br>A745<br>BELLANO<br>LC<br>A746<br>BELLANTE<br>TE<br>A747<br>BELLARIA-IGEA MARINA<br>RN<br>A749<br>BELLEGRA<br>RM<br>A750<br>BELLINO<br>CN<br>A751<br>BELLINZAGO LOMBARDO<br>MI<br>A752<br>BELLINZAGO NOVARESE<br>NO<br>A755<br>BELLONA<br>CE<br>A756<br>BELLOSGUARDO<br>SA<br>A757<br>BELLUNO<br>BL<br>A759<br>BELLUSCO<br>MB<br>A760<br>BELMONTE PICENO<br>FM<br>A761<br>BELMONTE DEL SANNIO<br>IS<br>A762<br>BELMONTE CALABRO<br>CS<br>A763<br>BELMONTE CASTELLO<br>FR<br>A764<br>BELMONTE MEZZAGNO<br>PA<br>A765<br>BELMONTE IN SABINA<br>RI<br>A766<br>BELPASSO<br>CT<br>A768<br>BELSITO<br>CS<br>A769<br>BELVEDERE OSTRENSE<br>AN<br>A770<br>BELVEGLIO<br>AT<br>A771<br>LIZZANO IN BELVEDERE<br>BO<br>A772<br>BELVEDERE DI SPINELLO<br>KR<br>A773<br>BELVEDERE MARITTIMO<br>CS<br>A774<br>BELVEDERE LANGHE<br>CN<br>A776<br>BELVI'<br>NU<br>A777<br>BEMA<br>SO<br>A778<br>BENE LARIO<br>CO<br>A779<br>BENE VAGIENNA<br>CN<br>A780<br>BENESTARE<br>RC<br>A781<br>BENETUTTI<br>SS<br>A782<br>BENEVELLO<br>CN<br>A783<br>BENEVENTO<br>BN<br>A784<br>BENNA<br>BI<br>A785<br>BENTIVOGLIO<br>BO<br>A786<br>BERBENNO<br>BG<br>A787<br>BERBENNO DI VALTELLINA<br>SO<br>A788<br>BERCETO<br>PR<br>A789<br>BERCHIDDA<br>SS<br>A791<br>BEREGAZZO CON FIGLIARO<br>CO<br>A792<br>BEREGUARDO<br>PV<br>A793<br>BERGAMASCO<br>AL<br>A794<br>BERGAMO<br>BG<br>A795<br>BERGANTINO<br>RO<br>A796<br>BERGEGGI<br>SV<br>A798<br>BERGOLO<br>CN<br>A799<br>BERLINGO<br>BS<br>A801<br>BERNALDA<br>MT<br>A802<br>BERNAREGGIO<br>MB<br>A804<br>BERNATE TICINO<br>MI<br>A805<br>BERNEZZO<br>CN<br>A809<br>BERTINORO<br>FC<br>A810<br>BERTIOLO<br>UD<br>A811<br>BERTONICO<br>LO<br>A812<br>BERZANO DI SAN PIETRO<br>AT<br>A813<br>BERZANO DI TORTONA<br>AL<br>A815<br>BERZO SAN FERMO<br>BG<br>A816<br>BERZO DEMO<br>BS|A817<br>BERZO INFERIORE<br>BS<br>A818<br>BESANA IN BRIANZA<br>MB<br>A819<br>BESANO<br>VA<br>A820<br>BESATE<br>MI<br>A821<br>BESENELLO<br>TN<br>A823<br>BESENZONE<br>PC<br>A825<br>BESNATE<br>VA<br>A826<br>BESOZZO<br>VA<br>A827<br>BESSUDE<br>SS<br>A831<br>BETTOLA<br>PC<br>A832<br>BETTONA<br>PG<br>A834<br>BEURA-CARDEZZA<br>VB<br>A835<br>BEVAGNA<br>PG<br>A836<br>BEVERINO<br>SP<br>A837<br>BEVILACQUA<br>VR<br>A841<br>BIANCAVILLA<br>CT<br>A842<br>BIANCHI<br>CS<br>A843<br>BIANCO<br>RC<br>A844<br>BIANDRATE<br>NO<br>A845<br>BIANDRONNO<br>VA<br>A846<br>BIANZANO<br>BG<br>A847<br>BIANZE'<br>VC<br>A848<br>BIANZONE<br>SO<br>A849<br>BIASSONO<br>MB<br>A850<br>BIBBIANO<br>RE<br>A851<br>BIBBIENA<br>AR<br>A852<br>BIBBONA<br>LI<br>A853<br>BIBIANA<br>TO<br>A854<br>BICCARI<br>FG<br>A855<br>BICINICCO<br>UD<br>A856<br>BIDONI'<br>OR<br>A857<br>BLERA<br>VT<br>A859<br>BIELLA<br>BI<br>A861<br>BIENNO<br>BS<br>A863<br>BIENO<br>TN<br>A864<br>BIENTINA<br>PI<br>A870<br>BINAGO<br>CO<br>A872<br>BINASCO<br>MI<br>A874<br>BINETTO<br>BA<br>A876<br>BIOGLIO<br>BI<br>A877<br>BIONAZ<br>AO<br>A878<br>BIONE<br>BS<br>A880<br>BIRORI<br>NU<br>A881<br>BISACCIA<br>AV<br>A882<br>BISACQUINO<br>PA<br>A883<br>BISCEGLIE<br>BT<br>A884<br>BISEGNA<br>AQ<br>A885<br>BISENTI<br>TE<br>A887<br>BISIGNANO<br>CS<br>A889<br>BISTAGNO<br>AL<br>A891<br>BISUSCHIO<br>VA<br>A892<br>BITETTO<br>BA<br>A893<br>BITONTO<br>BA<br>A894<br>BITRITTO<br>BA<br>A895<br>BITTI<br>NU<br>A896<br>BIVONA<br>AG<br>A897<br>BIVONGI<br>RC<br>A898<br>BIZZARONE<br>CO<br>A902<br>BLEGGIO SUPERIORE<br>TN<br>A903<br>BLELLO<br>BG<br>A904<br>BLESSAGNO<br>CO<br>A905<br>BLEVIO<br>CO<br>A906<br>BOARA PISANI<br>PD<br>A909<br>BOBBIO<br>PC<br>A910<br>BOBBIO PELLICE<br>TO<br>A911<br>BOCA<br>NO<br>A912<br>BOCCHIGLIERO<br>CS<br>A914<br>BOCCIOLETO<br>VC<br>A916<br>BOCENAGO<br>TN<br>A918<br>BODIO LOMNAGO<br>VA<br>A919<br>BOFFALORA D'ADDA<br>LO<br>A920<br>BOFFALORA SOPRA TICINO<br>MI<br>A922<br>BOGLIASCO<br>GE<br>A925<br>BOGNANCO<br>VB<br>A929<br>BOGOGNO<br>NO<br>A930<br>BOJANO<br>CB<br>A931<br>BOISSANO<br>SV<br>A932<br>BOLANO<br>SP<br>A937<br>BOLGARE<br>BG<br>A940<br>BOLLATE<br>MI<br>A941<br>BOLLENGO<br>TO<br>A942<br>NOVA SIRI<br>MT<br>A944<br>BOLOGNA<br>BO<br>A945<br>BOLOGNANO<br>PE<br>A946<br>BOLOGNETTA<br>PA<br>A947<br>BOLOGNOLA<br>MC<br>A948<br>BOLOTANA<br>NU<br>A949<br>BOLSENA<br>VT<br>A950<br>BOLTIERE<br>BG<br>A952<br>BOLZANO .BOZEN.<br>BZ<br>A953<br>BOLZANO NOVARESE<br>NO<br>A954<br>BOLZANO VICENTINO<br>VI<br>A955<br>BOMARZO<br>VT<br>A956<br>BOMBA<br>CH<br>A957<br>BOMPENSIERE<br>CL<br>A958<br>BOMPIETRO<br>PA<br>A959<br>BOMPORTO<br>MO<br>A960<br>BONARCADO<br>OR<br>A961<br>BONASSOLA<br>SP<br>A962<br>BONATE SOTTO<br>BG<br>A963<br>BONATE SOPRA<br>BG<br>A964<br>BONAVIGO<br>VR<br>A965<br>BONDENO<br>FE<br>A968<br>BONDONE<br>TN<br>A970<br>BONEA<br>BN<br>A971<br>BONEFRO<br>CB<br>A972<br>BONEMERSE<br>CR<br>A973<br>BONIFATI<br>CS<br>A975<br>BONITO<br>AV<br>A976<br>BONNANARO<br>SS|A977<br>BONO<br>SS<br>A978<br>BONORVA<br>SS<br>A979<br>BONVICINO<br>CN<br>A981<br>BORBONA<br>RI<br>A982<br>BORCA DI CADORE<br>BL<br>A983<br>BORDANO<br>UD<br>A984<br>BORDIGHERA<br>IM<br>A986<br>BORDOLANO<br>CR<br>A987<br>BORE<br>PR<br>A988<br>BORETTO<br>RE<br>A989<br>BORGARELLO<br>PV<br>A990<br>BORGARO TORINESE<br>TO<br>A991<br>BORGETTO<br>PA<br>A992<br>BORGHETTO DI VARA<br>SP<br>A993<br>BORGHETTO D'ARROSCIA<br>IM<br>A995<br>BORGHETTO LODIGIANO<br>LO<br>A996<br>BORGO VELINO<br>RI<br>A998<br>BORGHETTO DI BORBERA<br>AL<br>A999<br>BORGHETTO SANTO SPIRITO<br>SV<br>B001<br>BORGHI<br>FC<br>B002<br>BORGIA<br>CZ<br>B003<br>BORGIALLO<br>TO<br>B005<br>BORGIO VEREZZI<br>SV<br>B006<br>BORGO VALSUGANA<br>TN<br>B007<br>BORGO A MOZZANO<br>LU<br>B008<br>BORGOROSE<br>RI<br>B009<br>BORGO D'ALE<br>VC<br>B010<br>BORGO DI TERZO<br>BG<br>B012<br>MOTTEGGIANA<br>MN<br>B014<br>SUARDI<br>PV<br>B015<br>BORGOFRANCO D'IVREA<br>TO<br>B016<br>BORGOLAVEZZARO<br>NO<br>B017<br>BORGO SAN GIOVANNI<br>LO<br>B018<br>BORGOMALE<br>CN<br>B019<br>BORGOMANERO<br>NO<br>B020<br>BORGOMARO<br>IM<br>B021<br>BORGOMASINO<br>TO<br>B024<br>BORGONE SUSA<br>TO<br>B025<br>BORGONOVO VAL TIDONE<br>PC<br>B026<br>BORGO PACE<br>PU<br>B028<br>BORGO PRIOLO<br>PV<br>B029<br>BORGORATTO ALESSANDRINO<br>AL<br>B030<br>BORGORATTO MORMOROLO<br>PV<br>B031<br>BORGORICCO<br>PD<br>B033<br>BORGO SAN DALMAZZO<br>CN<br>B034<br>FIDENZA<br>PR<br>B035<br>BORGO SAN GIACOMO<br>BS<br>B036<br>BORGO SAN LORENZO<br>FI<br>B037<br>BORGO SAN MARTINO<br>AL<br>B038<br>BORGO SAN SIRO<br>PV<br>B040<br>BORGOSATOLLO<br>BS<br>B041<br>BORGOSESIA<br>VC<br>B042<br>BORGO VAL DI TARO<br>PR<br>B043<br>BORGO TICINO<br>NO<br>B044<br>BORGO TOSSIGNANO<br>BO<br>B046<br>BORGO VERCELLI<br>VC<br>B048<br>BORMIDA<br>SV<br>B049<br>BORMIO<br>SO<br>B051<br>BORNASCO<br>PV<br>B054<br>BORNO<br>BS<br>B055<br>BORONEDDU<br>OR<br>B056<br>BORORE<br>NU<br>B057<br>BORRELLO<br>CH<br>B058<br>BORRIANA<br>BI<br>B061<br>BORSO DEL GRAPPA<br>TV<br>B062<br>BORTIGALI<br>NU<br>B063<br>BORTIGIADAS<br>SS<br>B064<br>BORUTTA<br>SS<br>B067<br>BORZONASCA<br>GE<br>B068<br>BOSA<br>OR<br>B069<br>BOSARO<br>RO<br>B070<br>BOSCHI SANT'ANNA<br>VR<br>B071<br>BOSCO MARENGO<br>AL<br>B073<br>BOSCO CHIESANUOVA<br>VR<br>B075<br>BOSCONERO<br>TO<br>B076<br>BOSCOREALE<br>NA<br>B077<br>BOSCOTRECASE<br>NA<br>B079<br>BOSIA<br>CN<br>B080<br>BOSIO<br>AL<br>B081<br>BOSISIO PARINI<br>LC<br>B082<br>BOSNASCO<br>PV<br>B083<br>BOSSICO<br>BG<br>B084<br>BOSSOLASCO<br>CN<br>B085<br>BOTRICELLO<br>CZ<br>B086<br>BOTRUGNO<br>LE<br>B088<br>BOTTANUCO<br>BG<br>B091<br>BOTTICINO<br>BS<br>B094<br>BOTTIDDA<br>SS<br>B097<br>BOVA<br>RC<br>B098<br>BOVALINO<br>RC<br>B099<br>BOVA MARINA<br>RC<br>B100<br>BOVEGNO<br>BS<br>B101<br>BOVES<br>CN<br>B102<br>BOVEZZO<br>BS<br>B104<br>BOVINO<br>FG<br>B105<br>BOVISIO-MASCIAGO<br>MB<br>B106<br>BOVOLENTA<br>PD<br>B107<br>BOVOLONE<br>VR<br>B109<br>BOZZOLE<br>AL<br>B110<br>BOZZOLO<br>MN<br>B111<br>BRA<br>CN<br>B112<br>BRACCA<br>BG<br>B114<br>BRACCIANO<br>RM<br>B115<br>BRACIGLIANO<br>SA<br>B116<br>BRAIES .PRAGS.<br>BZ<br>B117<br>BRALLO DI PREGOLA<br>PV<br>B118<br>BRANCALEONE<br>RC<br>B120<br>BRANDICO<br>BS<br>B121<br>BRANDIZZO<br>TO<br>B123<br>BRANZI<br>BG|B124<br>BRAONE<br>BS<br>B126<br>BREBBIA<br>VA<br>B128<br>BREDA DI PIAVE<br>TV<br>B129<br>CASTELVERDE<br>CR<br>B131<br>BREGANO<br>VA<br>B132<br>BREGANZE<br>VI<br>B134<br>BREGNANO<br>CO<br>B137<br>BREMBATE<br>BG<br>B138<br>BREMBATE DI SOPRA<br>BG<br>B141<br>BREMBIO<br>LO<br>B142<br>BREME<br>PV<br>B143<br>BRENDOLA<br>VI<br>B144<br>BRENNA<br>CO<br>B145<br>BRENNERO .BRENNER.<br>BZ<br>B149<br>BRENO<br>BS<br>B150<br>BRENTA<br>VA<br>B152<br>BRENTINO BELLUNO<br>VR<br>B153<br>BRENTONICO<br>TN<br>B154<br>BRENZONE SUL GARDA<br>VR<br>B156<br>BRESCELLO<br>RE<br>B157<br>BRESCIA<br>BS<br>B158<br>BRESIMO<br>TN<br>B159<br>BRESSANA BOTTARONE<br>PV<br>B160<br>BRESSANONE .BRIXEN.<br>BZ<br>B161<br>BRESSANVIDO<br>VI<br>B162<br>BRESSO<br>MI<br>B166<br>BREZZO DI BEDERO<br>VA<br>B167<br>BRIAGLIA<br>CN<br>B169<br>BRIATICO<br>VV<br>B171<br>BRICHERASIO<br>TO<br>B172<br>BRIENNO<br>CO<br>B173<br>BRIENZA<br>PZ<br>B175<br>BRIGA ALTA<br>CN<br>B176<br>BRIGA NOVARESE<br>NO<br>B178<br>BRIGNANO GERA D'ADDA<br>BG<br>B179<br>BRIGNANO-FRASCATA<br>AL<br>B180<br>BRINDISI<br>BR<br>B181<br>BRINDISI MONTAGNA<br>PZ<br>B182<br>BRINZIO<br>VA<br>B183<br>BRIONA<br>NO<br>B184<br>BRIONE<br>BS<br>B187<br>BRIOSCO<br>MB<br>B188<br>BRISIGHELLA<br>RA<br>B191<br>BRISSAGO-VALTRAVAGLIA<br>VA<br>B192<br>BRISSOGNE<br>AO<br>B193<br>BRITTOLI<br>PE<br>B194<br>BRIVIO<br>LC<br>B195<br>BROCCOSTELLA<br>FR<br>B196<br>BROGLIANO<br>VI<br>B197<br>BROGNATURO<br>VV<br>B198<br>BROLO<br>ME<br>B200<br>BRONDELLO<br>CN<br>B201<br>BRONI<br>PV<br>B202<br>BRONTE<br>CT<br>B203<br>BRONZOLO .BRANZOLL.<br>BZ<br>B204<br>BROSSASCO<br>CN<br>B205<br>BROSSO<br>TO<br>B207<br>BROVELLO-CARPUGNINO<br>VB<br>B209<br>BROZOLO<br>TO<br>B212<br>BRUGHERIO<br>MB<br>B213<br>BRUGINE<br>PD<br>B214<br>BRUGNATO<br>SP<br>B215<br>BRUGNERA<br>PN<br>B216<br>BRUINO<br>TO<br>B217<br>BRUMANO<br>BG<br>B218<br>BRUNATE<br>CO<br>B219<br>BRUNELLO<br>VA<br>B220<br>BRUNICO .BRUNECK.<br>BZ<br>B221<br>BRUNO<br>AT<br>B223<br>BRUSAPORTO<br>BG<br>B225<br>BRUSASCO<br>TO<br>B227<br>BRUSCIANO<br>NA<br>B228<br>BRUSIMPIANO<br>VA<br>B229<br>BRUSNENGO<br>BI<br>B230<br>BRUSSON<br>AO<br>B232<br>BRUZOLO<br>TO<br>B234<br>BRUZZANO ZEFFIRIO<br>RC<br>B235<br>BUBBIANO<br>MI<br>B236<br>BUBBIO<br>AT<br>B237<br>BUCCHERI<br>SR<br>B238<br>BUCCHIANICO<br>CH<br>B239<br>BUCCIANO<br>BN<br>B240<br>BUCCINASCO<br>MI<br>B242<br>BUCCINO<br>SA<br>B243<br>BUCINE<br>AR<br>B246<br>BUDDUSO'<br>SS<br>B247<br>BUDOIA<br>PN<br>B248<br>BUDONI<br>SS<br>B249<br>BUDRIO<br>BO<br>B250<br>BUGGERRU<br>SU<br>B251<br>BUGGIANO<br>PT<br>B255<br>BUGLIO IN MONTE<br>SO<br>B256<br>BUGNARA<br>AQ<br>B258<br>BUGUGGIATE<br>VA<br>B259<br>BUJA<br>UD<br>B261<br>BULCIAGO<br>LC<br>B262<br>BULGAROGRASSO<br>CO<br>B264<br>BULTEI<br>SS<br>B265<br>BULZI<br>SS<br>B266<br>BUONABITACOLO<br>SA<br>B267<br>BUONALBERGO<br>BN<br>B268<br>MONTEBELLO SUL SANGRO<br>CH<br>B269<br>BUONCONVENTO<br>SI<br>B270<br>BUONVICINO<br>CS<br>B272<br>BURAGO DI MOLGORA<br>MB<br>B274<br>BURCEI<br>SU<br>B275<br>BURGIO<br>AG<br>B276<br>BURGOS<br>SS<br>B278<br>BURIASCO<br>TO<br>B279<br>BUROLO<br>TO|B280<br>BURONZO<br>VC<br>B281<br>BUSACHI<br>OR<br>B282<br>BUSALLA<br>GE<br>B284<br>BUSANO<br>TO<br>B285<br>BUSCA<br>CN<br>B286<br>BUSCATE<br>MI<br>B287<br>BUSCEMI<br>SR<br>B288<br>BUSETO PALIZZOLO<br>TP<br>B289<br>BUSNAGO<br>MB<br>B292<br>BUSSERO<br>MI<br>B293<br>BUSSETO<br>PR<br>B294<br>BUSSI SUL TIRINO<br>PE<br>B295<br>BUSSO<br>CB<br>B296<br>BUSSOLENGO<br>VR<br>B297<br>BUSSOLENO<br>TO<br>B300<br>BUSTO ARSIZIO<br>VA<br>B301<br>BUSTO GAROLFO<br>MI<br>B302<br>BUTERA<br>CL<br>B303<br>BUTI<br>PI<br>B304<br>BUTTAPIETRA<br>VR<br>B305<br>BUTTIGLIERA ALTA<br>TO<br>B306<br>BUTTIGLIERA D'ASTI<br>AT<br>B309<br>BUTTRIO<br>UD<br>B310<br>SAN PAOLO D'ARGON<br>BG<br>B311<br>CABELLA LIGURE<br>AL<br>B312<br>CASTELLO CABIAGLIO<br>VA<br>B313<br>CABIATE<br>CO<br>B314<br>CABRAS<br>OR<br>B315<br>CACCAMO<br>PA<br>B317<br>POGGIO SANNITA<br>IS<br>B319<br>CACCURI<br>KR<br>B326<br>CADEGLIANO-VICONAGO<br>VA<br>B328<br>CADELBOSCO DI SOPRA<br>RE<br>B332<br>CADEO<br>PC<br>B335<br>CADERZONE TERME<br>TN<br>B345<br>CADONEGHE<br>PD<br>B346<br>CADORAGO<br>CO<br>B349<br>CAERANO DI SAN MARCO<br>TV<br>B350<br>CAFASSE<br>TO<br>B351<br>CAGGIANO<br>SA<br>B352<br>CAGLI<br>PU<br>B354<br>CAGLIARI<br>CA<br>B355<br>CAGLIO<br>CO<br>B357<br>CAGNANO VARANO<br>FG<br>B358<br>CAGNANO AMITERNO<br>AQ<br>B361<br>CAIANELLO<br>CE<br>B362<br>CAIAZZO<br>CE<br>B364<br>CAINES .KUENS.<br>BZ<br>B365<br>CAINO<br>BS<br>B366<br>CAIOLO<br>SO<br>B367<br>CAIRANO<br>AV<br>B368<br>CAIRATE<br>VA<br>B369<br>CAIRO MONTENOTTE<br>SV<br>B371<br>CAIVANO<br>NA<br>B374<br>CALABRITTO<br>AV<br>B375<br>CALALZO DI CADORE<br>BL<br>B376<br>CALAMANDRANA<br>AT<br>B377<br>CALAMONACI<br>AG<br>B378<br>CALANGIANUS<br>SS<br>B379<br>CALANNA<br>RC<br>B380<br>CALASCA-CASTIGLIONE<br>VB<br>B381<br>CALASCIBETTA<br>EN<br>B382<br>CALASCIO<br>AQ<br>B383<br>CALASETTA<br>SU<br>B384<br>CALATABIANO<br>CT<br>B385<br>CALATAFIMI SEGESTA<br>TP<br>B387<br>LUNGAVILLA<br>PV<br>B388<br>CALCATA<br>VT<br>B389<br>CALCERANICA AL LAGO<br>TN<br>B390<br>CALCI<br>PI<br>B391<br>CALCIANO<br>MT<br>B392<br>CALCINAIA<br>PI<br>B393<br>CALCINATE<br>BG<br>B394<br>CALCINATO<br>BS<br>B395<br>CALCIO<br>BG<br>B396<br>CALCO<br>LC<br>B397<br>CALDARO SULLA STRADA DEL VINO<br>.KALTERN AN DE.<br>BZ<br>B398<br>CALDAROLA<br>MC<br>B399<br>CALDERARA DI RENO<br>BO<br>B400<br>CALDES<br>TN<br>B402<br>CALDIERO<br>VR<br>B403<br>CALDOGNO<br>VI<br>B404<br>CALDONAZZO<br>TN<br>B405<br>CALENDASCO<br>PC<br>B406<br>CALENZANO<br>FI<br>B408<br>CALESTANO<br>PR<br>B409<br>CALICE LIGURE<br>SV<br>B410<br>CALICE AL CORNOVIGLIO<br>SP<br>B413<br>CALIMERA<br>LE<br>B415<br>CALITRI<br>AV<br>B416<br>CALIZZANO<br>SV<br>B417<br>CALLABIANA<br>BI<br>B418<br>CALLIANO<br>AT<br>B419<br>CALLIANO<br>TN<br>B423<br>CALOLZIOCORTE<br>LC<br>B424<br>CALOPEZZATI<br>CS<br>B425<br>CALOSSO<br>AT<br>B426<br>CALOVETO<br>CS<br>B427<br>CALTABELLOTTA<br>AG<br>B428<br>CALTAGIRONE<br>CT<br>B429<br>CALTANISSETTA<br>CL<br>B430<br>CALTAVUTURO<br>PA<br>B431<br>CALTIGNAGA<br>NO<br>B432<br>CALTO<br>RO<br>B433<br>CALTRANO<br>VI<br>B434<br>CALUSCO D'ADDA<br>BG<br>B435<br>CALUSO<br>TO<br>B436<br>CALVAGESE DELLA RIVIERA<br>BS<br>B437<br>CALVANICO<br>SA|
@@ -12707,6 +13399,8 @@ MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
            - II 
+
+
 
 
 
@@ -12724,6 +13418,8 @@ MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
 
+
+
 |C CO OD M. . COMUNE PROV.|C CO OD M. . COMUNE PROV.|C CO OD M. . COMUNE PROV.|C CO OD M. . COMUNE PROV.|C CO OD M. . COMUNE PROV.|
 |---|---|---|---|---|
 |C147<br>CASTELL'AZZARA<br>GR<br>C148<br>CASTELLAZZO BORMIDA<br>AL<br>C149<br>CASTELLAZZO NOVARESE<br>NO<br>C152<br>CASTELLEONE DI SUASA<br>AN<br>C153<br>CASTELLEONE<br>CR<br>C154<br>CASTELLERO<br>AT<br>C155<br>CASTELLETTO CERVO<br>BI<br>C156<br>CASTELLETTO D'ERRO<br>AL<br>C157<br>CASTELLETTO DI BRANDUZZO<br>PV<br>C158<br>CASTELLETTO D'ORBA<br>AL<br>C160<br>CASTELLETTO MERLI<br>AL<br>C161<br>CASTELLETTO MOLINA<br>AT<br>C162<br>CASTELLETTO MONFERRATO<br>AL<br>C165<br>CASTELLETTO STURA<br>CN<br>C166<br>CASTELLETTO SOPRA TICINO<br>NO<br>C167<br>CASTELLETTO UZZONE<br>CN<br>C169<br>CASTELLI<br>TE<br>C172<br>CASTELLINA IN CHIANTI<br>SI<br>C173<br>CASTELLINALDO D'ALBA<br>CN<br>C174<br>CASTELLINA MARITTIMA<br>PI<br>C175<br>CASTELLINO DEL BIFERNO<br>CB<br>C176<br>CASTELLINO TANARO<br>CN<br>C177<br>CASTELLIRI<br>FR<br>C178<br>CASTELLO DEL MATESE<br>CE<br>C181<br>CASTELVECCANA<br>VA<br>C183<br>CASTEL CONDINO<br>TN<br>C184<br>CASTELLO D'AGOGNA<br>PV<br>C185<br>CASTELLO D'ARGILE<br>BO<br>C186<br>CASTELLO DELL'ACQUA<br>SO<br>C187<br>CASTELLO DI BRIANZA<br>LC<br>C188<br>CASTELLO DI CISTERNA<br>NA<br>C189<br>CASTELLO-MOLINA DI FIEMME<br>TN<br>C190<br>CASTELLO DI GODEGO<br>TV<br>C194<br>CASTELLO TESINO<br>TN<br>C195<br>CASTELLUCCHIO<br>MN<br>C197<br>CASTELMAURO<br>CB<br>C198<br>CASTELLUCCIO DEI SAURI<br>FG<br>C199<br>CASTELLUCCIO INFERIORE<br>PZ<br>C200<br>CASTELVERRINO<br>IS<br>C201<br>CASTELLUCCIO SUPERIORE<br>PZ<br>C202<br>CASTELLUCCIO VALMAGGIORE<br>FG<br>C203<br>CASTEL MADAMA<br>RM<br>C204<br>CASTEL MAGGIORE<br>BO<br>C205<br>CASTELMAGNO<br>CN<br>C206<br>CASTELMARTE<br>CO<br>C207<br>CASTELMASSA<br>RO<br>C208<br>CASTEL MELLA<br>BS<br>C209<br>CASTELMEZZANO<br>PZ<br>C210<br>CASTELMOLA<br>ME<br>C211<br>CASTEL MORRONE<br>CE<br>C213<br>CASTELNOVETTO<br>PV<br>C214<br>CASTELNUOVO DI CEVA<br>CN<br>C215<br>CASTELNOVO BARIANO<br>RO<br>C216<br>CASTELNUOVO<br>TN<br>C217<br>CASTELNOVO DEL FRIULI<br>PN<br>C218<br>CASTELNOVO DI SOTTO<br>RE<br>C219<br>CASTELNOVO NE' MONTI<br>RE<br>C220<br>CASTELNUOVO BOZZENTE<br>CO<br>C222<br>CASTELNUOVO DELLA DAUNIA<br>FG<br>C223<br>CASTELNUOVO PARANO<br>FR<br>C224<br>CASTELNUOVO DI FARFA<br>RI<br>C225<br>CASTELNUOVO DEL GARDA<br>VR<br>C226<br>CASTELNUOVO BELBO<br>AT<br>C227<br>CASTELNUOVO BERARDENGA<br>SI<br>C228<br>CASTELNUOVO BOCCA D'ADDA<br>LO<br>C229<br>CASTELNUOVO BORMIDA<br>AL<br>C230<br>CASTELNUOVO CALCEA<br>AT<br>C231<br>CASTELNUOVO CILENTO<br>SA<br>C232<br>CASTELNUOVO DON BOSCO<br>AT<br>C235<br>CASTELNUOVO DI CONZA<br>SA<br>C236<br>CASTELNUOVO DI GARFAGNANA<br>LU<br>C237<br>CASTELNUOVO DI PORTO<br>RM<br>C240<br>CASTELNUOVO MAGRA<br>SP<br>C241<br>CASTELNUOVO NIGRA<br>TO<br>C242<br>CASTELNUOVO RANGONE<br>MO<br>C243<br>CASTELNUOVO SCRIVIA<br>AL<br>C244<br>CASTELNUOVO VAL DI CECINA<br>PI<br>C245<br>CASTELPAGANO<br>BN<br>C246<br>CASTELPETROSO<br>IS<br>C247<br>CASTELPIZZUTO<br>IS<br>C248<br>CASTELPLANIO<br>AN<br>C250<br>CASTELPOTO<br>BN<br>C251<br>CASTELRAIMONDO<br>MC<br>C252<br>CASTEL RITALDI<br>PG<br>C253<br>CASTEL ROCCHERO<br>AT<br>C254<br>CASTELROTTO .KASTELRUTH.<br>BZ<br>C255<br>CASTEL ROZZONE<br>BG<br>C259<br>CASTEL SAN GIORGIO<br>SA<br>C261<br>CASTEL SAN GIOVANNI<br>PC<br>C262<br>CASTEL SAN LORENZO<br>SA<br>C263<br>CASTEL SAN NICCOLO'<br>AR<br>C265<br>CASTEL SAN PIETRO TERME<br>BO<br>C266<br>CASTEL SAN PIETRO ROMANO<br>RM<br>C267<br>CASTELSANTANGELO SUL NERA<br>MC<br>C268<br>CASTEL SANT'ANGELO<br>RI<br>C269<br>CASTEL SANT'ELIA<br>VT<br>C270<br>CASTEL SAN VINCENZO<br>IS<br>C271<br>CASTELSARACENO<br>PZ<br>C272<br>CASTELSARDO<br>SS<br>C273<br>CASTELSEPRIO<br>VA<br>C274<br>CASTELSPINA<br>AL<br>C275<br>CASTELTERMINI<br>AG<br>C276<br>CASTELVECCHIO DI ROCCA BARBENA<br>SV<br>C278<br>CASTELVECCHIO CALVISIO<br>AQ<br>C279<br>CASTELVECCHIO SUBEQUO<br>AQ<br>C280<br>CASTELVENERE<br>BN<br>C282<br>VERRES<br>AO<br>C283<br>CASTELVETERE SUL CALORE<br>AV<br>C284<br>CASTELVETERE IN VAL FORTORE<br>BN|C285<br>CAULONIA<br>RC<br>C286<br>CASTELVETRANO<br>TP<br>C287<br>CASTELVETRO DI MODENA<br>MO<br>C288<br>CASTELVETRO PIACENTINO<br>PC<br>C289<br>CASTEL VISCARDO<br>TR<br>C290<br>CASTELVISCONTI<br>CR<br>C291<br>CASTEL VOLTURNO<br>CE<br>C292<br>CASTENASO<br>BO<br>C293<br>CASTENEDOLO<br>BS<br>C294<br>CHATILLON<br>AO<br>C296<br>CASTIGLIONE DEI PEPOLI<br>BO<br>C297<br>CASTIGLIONE DI SICILIA<br>CT<br>C298<br>CASTIGLIONE MESSER MARINO<br>CH<br>C300<br>CASTIGLIONE OLONA<br>VA<br>C301<br>CASTIGLIONE COSENTINO<br>CS<br>C302<br>CASTIGLIONE CHIAVARESE<br>GE<br>C303<br>CASTIGLIONE DI GARFAGNANA<br>LU<br>C304<br>CASTIGLIONE D'ADDA<br>LO<br>C306<br>CASTIGLIONE DEL GENOVESI<br>SA<br>C307<br>CASTIGLIONE TORINESE<br>TO<br>C308<br>CASTIGLIONE A CASAURIA<br>PE<br>C309<br>CASTIGLIONE DEL LAGO<br>PG<br>C310<br>CASTIGLIONE DELLA PESCAIA<br>GR<br>C311<br>COLLEDARA<br>TE<br>C312<br>CASTIGLIONE DELLE STIVIERE<br>MN<br>C313<br>CASTIGLIONE D'ORCIA<br>SI<br>C314<br>CASTIGLIONE FALLETTO<br>CN<br>C315<br>CASTIGLIONE IN TEVERINA<br>VT<br>C316<br>CASTIGLIONE MESSER RAIMONDO<br>TE<br>C317<br>CASTIGLIONE TINELLA<br>CN<br>C318<br>CASTIGLION FIBOCCHI<br>AR<br>C319<br>CASTIGLION FIORENTINO<br>AR<br>C321<br>CASTIGNANO<br>AP<br>C322<br>CASTILENTI<br>TE<br>C323<br>CASTINO<br>CN<br>C324<br>CASTIONE DELLA PRESOLANA<br>BG<br>C325<br>CASTIONE ANDEVENNO<br>SO<br>C327<br>CASTIONS DI STRADA<br>UD<br>C329<br>CASTIRAGA VIDARDO<br>LO<br>C330<br>CASTO<br>BS<br>C331<br>CASTORANO<br>AP<br>C332<br>CASTREZZATO<br>BS<br>C334<br>CASTRI DI LECCE<br>LE<br>C335<br>CASTRIGNANO DE' GRECI<br>LE<br>C336<br>CASTRIGNANO DEL CAPO<br>LE<br>C337<br>CASTRO<br>BG<br>C338<br>CASTRO DEI VOLSCI<br>FR<br>C339<br>CASTROCARO TERME E TERRA DEL SOLE FC<br>C340<br>CASTROCIELO<br>FR<br>C341<br>CASTROFILIPPO<br>AG<br>C342<br>ENNA<br>EN<br>C343<br>CASTRONNO<br>VA<br>C344<br>CASTRONOVO DI SICILIA<br>PA<br>C345<br>CASTRONUOVO DI SANT'ANDREA<br>PZ<br>C346<br>CASTROPIGNANO<br>CB<br>C347<br>CASTROREALE<br>ME<br>C348<br>CASTROREGIO<br>CS<br>C349<br>CASTROVILLARI<br>CS<br>C351<br>CATANIA<br>CT<br>C352<br>CATANZARO<br>CZ<br>C353<br>CATENANUOVA<br>EN<br>C354<br>CATIGNANO<br>PE<br>C356<br>CATTOLICA ERACLEA<br>AG<br>C357<br>CATTOLICA<br>RN<br>C359<br>CAUTANO<br>BN<br>C360<br>CAVA MANARA<br>PV<br>C361<br>CAVA DE' TIRRENI<br>SA<br>C363<br>CAVAGLIA'<br>BI<br>C364<br>CAVAGLIETTO<br>NO<br>C365<br>CAVAGLIO D'AGOGNA<br>NO<br>C369<br>CAVAGNOLO<br>TO<br>C370<br>CAVAION VERONESE<br>VR<br>C372<br>CAVALESE<br>TN<br>C375<br>CAVALLERLEONE<br>CN<br>C376<br>CAVALLERMAGGIORE<br>CN<br>C377<br>CAVALLINO<br>LE<br>C378<br>CAVALLIRIO<br>NO<br>C380<br>CAVARENO<br>TN<br>C381<br>CAVARGNA<br>CO<br>C382<br>CAVARIA CON PREMEZZO<br>VA<br>C383<br>CAVARZERE<br>VE<br>C384<br>CAVASO DEL TOMBA<br>TV<br>C385<br>CAVASSO NUOVO<br>PN<br>C387<br>CAVATORE<br>AL<br>C388<br>JESOLO<br>VE<br>C389<br>CAVAZZO CARNICO<br>UD<br>C390<br>CAVE<br>RM<br>C392<br>CAVEDAGO<br>TN<br>C393<br>CAVEDINE<br>TN<br>C394<br>CAVENAGO D'ADDA<br>LO<br>C395<br>CAVENAGO DI BRIANZA<br>MB<br>C396<br>CAVERNAGO<br>BG<br>C398<br>CAVEZZO<br>MO<br>C400<br>CAVIZZANA<br>TN<br>C404<br>CAVOUR<br>TO<br>C405<br>CAVRIAGO<br>RE<br>C406<br>CAVRIANA<br>MN<br>C407<br>CAVRIGLIA<br>AR<br>C408<br>CAZZAGO SAN MARTINO<br>BS<br>C409<br>CAZZAGO BRABBIA<br>VA<br>C410<br>CAZZANO SANT'ANDREA<br>BG<br>C412<br>CAZZANO DI TRAMIGNA<br>VR<br>C413<br>CECCANO<br>FR<br>C414<br>CECIMA<br>PV<br>C415<br>CECINA<br>LI<br>C417<br>CEDEGOLO<br>BS<br>C418<br>CEDRASCO<br>SO<br>C420<br>CEFALA' DIANA<br>PA<br>C421<br>CEFALU'<br>PA|C422<br>CEGGIA<br>VE<br>C424<br>CEGLIE MESSAPICA<br>BR<br>C426<br>CELANO<br>AQ<br>C428<br>CELENZA SUL TRIGNO<br>CH<br>C429<br>CELENZA VALFORTORE<br>FG<br>C430<br>CELICO<br>CS<br>C432<br>CELLA MONTE<br>AL<br>C435<br>CELLA DATI<br>CR<br>C436<br>CELLAMARE<br>BA<br>C437<br>CELLARA<br>CS<br>C438<br>CELLARENGO<br>AT<br>C439<br>CELLATICA<br>BS<br>C440<br>CELLE ENOMONDO<br>AT<br>C441<br>CELLE DI MACRA<br>CN<br>C442<br>CELLE DI SAN VITO<br>FG<br>C443<br>CELLE LIGURE<br>SV<br>C444<br>CELLE DI BULGHERIA<br>SA<br>C446<br>CELLENO<br>VT<br>C447<br>CELLERE<br>VT<br>C448<br>CELLINO SAN MARCO<br>BR<br>C449<br>CELLINO ATTANASIO<br>TE<br>C453<br>CENADI<br>CZ<br>C456<br>CENATE SOPRA<br>BG<br>C457<br>CENATE SOTTO<br>BG<br>C458<br>CENCENIGHE AGORDINO<br>BL<br>C459<br>CENE<br>BG<br>C461<br>CENESELLI<br>RO<br>C463<br>CENGIO<br>SV<br>C466<br>CENTALLO<br>CN<br>C469<br>CENTO<br>FE<br>C470<br>CENTOLA<br>SA<br>C471<br>CENTURIPE<br>EN<br>C472<br>CENTRACHE<br>CZ<br>C474<br>CEPAGATTI<br>PE<br>C476<br>CEPPALONI<br>BN<br>C478<br>CEPPO MORELLI<br>VB<br>C479<br>CEPRANO<br>FR<br>C480<br>CERAMI<br>EN<br>C481<br>CERANESI<br>GE<br>C482<br>CERANO D'INTELVI<br>CO<br>C483<br>CERANO<br>NO<br>C484<br>CERANOVA<br>PV<br>C485<br>CERASO<br>SA<br>C486<br>CERCEMAGGIORE<br>CB<br>C487<br>CERCENASCO<br>TO<br>C488<br>CERCEPICCOLA<br>CB<br>C489<br>CERCHIARA DI CALABRIA<br>CS<br>C492<br>CERCHIO<br>AQ<br>C493<br>CERCINO<br>SO<br>C494<br>CERCIVENTO<br>UD<br>C495<br>CERCOLA<br>NA<br>C496<br>CERDA<br>PA<br>C497<br>CERES<br>TO<br>C498<br>CEREA<br>VR<br>C500<br>CEREGNANO<br>RO<br>C501<br>CERENZIA<br>KR<br>C502<br>CERESARA<br>MN<br>C503<br>CERESETO<br>AL<br>C504<br>CERESOLE ALBA<br>CN<br>C505<br>CERESOLE REALE<br>TO<br>C506<br>CERETE<br>BG<br>C507<br>CERRETO GRUE<br>AL<br>C508<br>CERETTO LOMELLINA<br>PV<br>C509<br>CERGNAGO<br>PV<br>C510<br>CERIALE<br>SV<br>C511<br>CERIANA<br>IM<br>C512<br>CERIANO LAGHETTO<br>MB<br>C513<br>CERIGNALE<br>PC<br>C514<br>CERIGNOLA<br>FG<br>C515<br>CERISANO<br>CS<br>C516<br>CERMENATE<br>CO<br>C517<br>CERMIGNANO<br>TE<br>C518<br>CERRETO LAZIALE<br>RM<br>C520<br>CERNOBBIO<br>CO<br>C521<br>CERNUSCO LOMBARDONE<br>LC<br>C523<br>CERNUSCO SUL NAVIGLIO<br>MI<br>C524<br>CERRETO D'ESI<br>AN<br>C525<br>CERRETO SANNITA<br>BN<br>C527<br>CERRETO DI SPOLETO<br>PG<br>C528<br>CERRETO D'ASTI<br>AT<br>C529<br>CERRETO GUIDI<br>FI<br>C530<br>CERRETTO LANGHE<br>CN<br>C531<br>CERRINA MONFERRATO<br>AL<br>C532<br>CERRIONE<br>BI<br>C533<br>CERRO TANARO<br>AT<br>C534<br>CERRO AL VOLTURNO<br>IS<br>C536<br>CERRO AL LAMBRO<br>MI<br>C537<br>CERRO MAGGIORE<br>MI<br>C538<br>CERRO VERONESE<br>VR<br>C539<br>CERSOSIMO<br>PZ<br>C540<br>CERTALDO<br>FI<br>C541<br>CERTOSA DI PAVIA<br>PV<br>C542<br>CERVA<br>CZ<br>C543<br>CERVARA DI ROMA<br>RM<br>C544<br>CERVARESE SANTA CROCE<br>PD<br>C545<br>CERVARO<br>FR<br>C547<br>CERVASCA<br>CN<br>C548<br>CERVATTO<br>VC<br>C549<br>CERVENO<br>BS<br>C550<br>CERVERE<br>CN<br>C551<br>CERVESINA<br>PV<br>C552<br>CERVETERI<br>RM<br>C553<br>CERVIA<br>RA<br>C554<br>CERVICATI<br>CS<br>C555<br>CERVIGNANO D'ADDA<br>LO<br>C556<br>CERVIGNANO DEL FRIULI<br>UD<br>C557<br>CERVINARA<br>AV<br>C558<br>CERVINO<br>CE<br>C559<br>CERVO<br>IM|C560<br>CERZETO<br>CS<br>C561<br>CESA<br>CE<br>C563<br>CESANA BRIANZA<br>LC<br>C564<br>CESANA TORINESE<br>TO<br>C565<br>CESANO BOSCONE<br>MI<br>C566<br>CESANO MADERNO<br>MB<br>C567<br>CESARA<br>VB<br>C568<br>CESARO'<br>ME<br>C569<br>CESATE<br>MI<br>C573<br>CESENA<br>FC<br>C574<br>CESENATICO<br>FC<br>C576<br>CESINALI<br>AV<br>C577<br>CESIOMAGGIORE<br>BL<br>C578<br>CESIO<br>IM<br>C580<br>CESSALTO<br>TV<br>C581<br>CESSANITI<br>VV<br>C582<br>CESSAPALOMBO<br>MC<br>C583<br>CESSOLE<br>AT<br>C584<br>CETARA<br>SA<br>C585<br>CETO<br>BS<br>C587<br>CETONA<br>SI<br>C588<br>CETRARO<br>CS<br>C589<br>CEVA<br>CN<br>C591<br>CEVO<br>BS<br>C593<br>CHALLAND-SAINT-ANSELME<br>AO<br>C594<br>CHALLAND-SAINT-VICTOR<br>AO<br>C595<br>CHAMBAVE<br>AO<br>C596<br>CHAMPDEPRAZ<br>AO<br>C598<br>CHARVENSOD<br>AO<br>C599<br>CHERASCO<br>CN<br>C600<br>CHEREMULE<br>SS<br>C604<br>CHIALAMBERTO<br>TO<br>C605<br>CHIAMPO<br>VI<br>C606<br>CHIANCHE<br>AV<br>C608<br>CHIANCIANO TERME<br>SI<br>C609<br>CHIANNI<br>PI<br>C610<br>CHIANOCCO<br>TO<br>C612<br>CHIARAMONTE GULFI<br>RG<br>C613<br>CHIARAMONTI<br>SS<br>C614<br>CHIARANO<br>TV<br>C615<br>CHIARAVALLE<br>AN<br>C616<br>CHIARAVALLE CENTRALE<br>CZ<br>C618<br>CHIARI<br>BS<br>C619<br>CHIAROMONTE<br>PZ<br>C620<br>CHIAUCI<br>IS<br>C621<br>CHIAVARI<br>GE<br>C623<br>CHIAVENNA<br>SO<br>C624<br>CHIAVERANO<br>TO<br>C625<br>CHIENES .KIENS.<br>BZ<br>C627<br>CHIERI<br>TO<br>C628<br>CHIESA IN VALMALENCO<br>SO<br>C629<br>CHIESANUOVA<br>TO<br>C630<br>CHIES D'ALPAGO<br>BL<br>C631<br>CHIESINA UZZANESE<br>PT<br>C632<br>CHIETI<br>CH<br>C633<br>CHIEUTI<br>FG<br>C634<br>CHIEVE<br>CR<br>C635<br>CHIGNOLO D'ISOLA<br>BG<br>C637<br>CHIGNOLO PO<br>PV<br>C638<br>CHIOGGIA<br>VE<br>C639<br>CHIOMONTE<br>TO<br>C640<br>CHIONS<br>PN<br>C641<br>CHIOPRIS VISCONE<br>UD<br>C648<br>CHITIGNANO<br>AR<br>C649<br>CHIUDUNO<br>BG<br>C650<br>CHIUPPANO<br>VI<br>C651<br>CHIURO<br>SO<br>C652<br>CHIUSA .KLAUSEN.<br>BZ<br>C653<br>CHIUSA DI PESIO<br>CN<br>C654<br>CHIUSA SCLAFANI<br>PA<br>C655<br>CHIUSA DI SAN MICHELE<br>TO<br>C656<br>CHIUSAFORTE<br>UD<br>C657<br>CHIUSANICO<br>IM<br>C658<br>CHIUSANO D'ASTI<br>AT<br>C659<br>CHIUSANO DI SAN DOMENICO<br>AV<br>C660<br>CHIUSAVECCHIA<br>IM<br>C661<br>CHIUSDINO<br>SI<br>C662<br>CHIUSI<br>SI<br>C663<br>CHIUSI DELLA VERNA<br>AR<br>C665<br>CHIVASSO<br>TO<br>C668<br>CIANCIANA<br>AG<br>C669<br>CANOSSA<br>RE<br>C670<br>CROCETTA DEL MONTELLO<br>TV<br>C672<br>CIBIANA DI CADORE<br>BL<br>C673<br>CICAGNA<br>GE<br>C674<br>CICALA<br>CZ<br>C675<br>CICCIANO<br>NA<br>C676<br>CICERALE<br>SA<br>C677<br>CICILIANO<br>RM<br>C678<br>CICOGNOLO<br>CR<br>C679<br>CICONIO<br>TO<br>C680<br>CIGLIANO<br>VC<br>C681<br>CIGLIE'<br>CN<br>C684<br>CIGOGNOLA<br>PV<br>C685<br>CIGOLE<br>BS<br>C686<br>CILAVEGNA<br>PV<br>C689<br>CIMADOLMO<br>TV<br>C691<br>CIMBERGO<br>BS<br>C695<br>CIMINA'<br>RC<br>C696<br>CIMINNA<br>PA<br>C697<br>CIMITILE<br>NA<br>C698<br>TAVERNOLE SUL MELLA<br>BS<br>C699<br>CIMOLAIS<br>PN<br>C700<br>CIMONE<br>TN<br>C701<br>CINAGLIO<br>AT<br>C702<br>CINETO ROMANO<br>RM<br>C703<br>CINGIA DE' BOTTI<br>CR<br>C704<br>CINGOLI<br>MC<br>C705<br>CINIGIANO<br>GR|C707<br>CINISELLO BALSAMO<br>MI<br>C708<br>CINISI<br>PA<br>C709<br>CINO<br>SO<br>C710<br>CINQUEFRONDI<br>RC<br>C711<br>CINTANO<br>TO<br>C712<br>CINTE TESINO<br>TN<br>C713<br>CINTO EUGANEO<br>PD<br>C714<br>CINTO CAOMAGGIORE<br>VE<br>C715<br>CINZANO<br>TO<br>C716<br>CIORLANO<br>CE<br>C717<br>SANTA MARIA DEL CEDRO<br>CS<br>C718<br>CIPRESSA<br>IM<br>C719<br>CIRCELLO<br>BN<br>C722<br>CIRIE'<br>TO<br>C723<br>CIRIGLIANO<br>MT<br>C724<br>CIRIMIDO<br>CO<br>C725<br>CIRO'<br>KR<br>C726<br>CIRO' MARINA<br>KR<br>C727<br>CIS<br>TN<br>C728<br>CISANO BERGAMASCO<br>BG<br>C729<br>CISANO SUL NEVA<br>SV<br>C730<br>CISERANO<br>BG<br>C732<br>CISLAGO<br>VA<br>C733<br>CISLIANO<br>MI<br>C735<br>CISON DI VALMARINO<br>TV<br>C738<br>CISSONE<br>CN<br>C739<br>CISTERNA D'ASTI<br>AT<br>C740<br>CISTERNA DI LATINA<br>LT<br>C741<br>CISTERNINO<br>BR<br>C742<br>CITERNA<br>PG<br>C743<br>CITTADELLA<br>PD<br>C744<br>CITTA' DELLA PIEVE<br>PG<br>C745<br>CITTA' DI CASTELLO<br>PG<br>C746<br>CITTADUCALE<br>RI<br>C747<br>CITTANOVA<br>RC<br>C749<br>CITTAREALE<br>RI<br>C750<br>CITTA' SANT'ANGELO<br>PE<br>C751<br>CITTIGLIO<br>VA<br>C752<br>CIVATE<br>LC<br>C755<br>CIVEZZA<br>IM<br>C756<br>CIVEZZANO<br>TN<br>C757<br>CIVIASCO<br>VC<br>C758<br>CIVIDALE DEL FRIULI<br>UD<br>C759<br>CIVIDATE AL PIANO<br>BG<br>C760<br>CIVIDATE CAMUNO<br>BS<br>C763<br>CIVITA<br>CS<br>C764<br>CIVITACAMPOMARANO<br>CB<br>C765<br>CIVITA CASTELLANA<br>VT<br>C766<br>CIVITA D'ANTINO<br>AQ<br>C767<br>LANUVIO<br>RM<br>C768<br>CIVITALUPARELLA<br>CH<br>C769<br>CIVITANOVA DEL SANNIO<br>IS<br>C770<br>CIVITANOVA MARCHE<br>MC<br>C771<br>CIVITAQUANA<br>PE<br>C772<br>DURONIA<br>CB<br>C773<br>CIVITAVECCHIA<br>RM<br>C774<br>CIVITELLA IN VAL DI CHIANA<br>AR<br>C776<br>CIVITELLA MESSER RAIMONDO<br>CH<br>C777<br>CIVITELLA DI ROMAGNA<br>FC<br>C778<br>CIVITELLA ALFEDENA<br>AQ<br>C779<br>CIVITELLA CASANOVA<br>PE<br>C780<br>CIVITELLA D'AGLIANO<br>VT<br>C781<br>CIVITELLA DEL TRONTO<br>TE<br>C782<br>CIVITELLA PAGANICO<br>GR<br>C783<br>CIVITELLA ROVETO<br>AQ<br>C784<br>CIVITELLA SAN PAOLO<br>RM<br>C785<br>CIVO<br>SO<br>C787<br>CLAINO CON OSTENO<br>CO<br>C789<br>UBIALE CLANEZZO<br>BG<br>C790<br>CLAUT<br>PN<br>C791<br>CLAUZETTO<br>PN<br>C792<br>CLAVESANA<br>CN<br>C793<br>CLAVIERE<br>TO<br>C794<br>CLES<br>TN<br>C795<br>CLETO<br>CS<br>C796<br>CLIVIO<br>VA<br>C800<br>CLUSONE<br>BG<br>C801<br>COASSOLO TORINESE<br>TO<br>C803<br>COAZZE<br>TO<br>C804<br>COAZZOLO<br>AT<br>C806<br>COCCAGLIO<br>BS<br>C807<br>COCCONATO<br>AT<br>C810<br>COCQUIO-TREVISAGO<br>VA<br>C811<br>COCULLO<br>AQ<br>C812<br>CODEVIGO<br>PD<br>C813<br>CODEVILLA<br>PV<br>C814<br>CODIGORO<br>FE<br>C815<br>CODOGNE'<br>TV<br>C816<br>CODOGNO<br>LO<br>C817<br>CODROIPO<br>UD<br>C818<br>CODRONGIANOS<br>SS<br>C819<br>COGGIOLA<br>BI<br>C820<br>COGLIATE<br>MB<br>C821<br>COGNE<br>AO<br>C823<br>COGOLETO<br>GE<br>C824<br>COGOLLO DEL CENGIO<br>VI<br>C826<br>COGORNO<br>GE<br>C829<br>COLAZZA<br>NO<br>C835<br>COLERE<br>BG<br>C836<br>COLFELICE<br>FR<br>C838<br>COLI<br>PC<br>C839<br>COLICO<br>LC<br>C841<br>COLLALTO SABINO<br>RI<br>C844<br>COLLARMELE<br>AQ<br>C845<br>COLLAZZONE<br>PG<br>C846<br>COLLE SANNITA<br>BN<br>C847<br>COLLE DI VAL D'ELSA<br>SI<br>C848<br>COLLE UMBERTO<br>TV<br>C850<br>COLLEBEATO<br>BS|
@@ -12731,6 +13427,8 @@ MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
          - IV 
+
+
 
 
 
@@ -12748,6 +13446,8 @@ MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
 
+
+
 |C CO OD M. . COMUNE PROV.|C CO OD M. . COMUNE PROV.|C CO OD M. . COMUNE PROV.|C CO OD M. . COMUNE PROV.|C CO OD M. . COMUNE PROV.|
 |---|---|---|---|---|
 |D614<br>FIRMO<br>CS<br>D615<br>FISCIANO<br>SA<br>D617<br>FIUMALBO<br>MO<br>D619<br>FIUMARA<br>RC<br>D621<br>FIUME VENETO<br>PN<br>D622<br>FIUMEDINISI<br>ME<br>D623<br>FIUMEFREDDO DI SICILIA<br>CT<br>D624<br>FIUMEFREDDO BRUZIO<br>CS<br>D628<br>FIUMINATA<br>MC<br>D629<br>FIVIZZANO<br>MS<br>D630<br>FLAIBANO<br>UD<br>D634<br>FLERO<br>BS<br>D635<br>FLORESTA<br>ME<br>D636<br>FLORIDIA<br>SR<br>D637<br>FLORINAS<br>SS<br>D638<br>FLUMERI<br>AV<br>D639<br>FLUMINIMAGGIORE<br>SU<br>D640<br>FLUSSIO<br>OR<br>D641<br>FOBELLO<br>VC<br>D643<br>FOGGIA<br>FG<br>D644<br>FOGLIANISE<br>BN<br>D645<br>FOGLIANO REDIPUGLIA<br>GO<br>D646<br>FOGLIZZO<br>TO<br>D649<br>FOIANO DELLA CHIANA<br>AR<br>D650<br>FOIANO DI VAL FORTORE<br>BN<br>D651<br>FOLGARIA<br>TN<br>D652<br>FOLIGNANO<br>AP<br>D653<br>FOLIGNO<br>PG<br>D654<br>FOLLINA<br>TV<br>D655<br>FOLLO<br>SP<br>D656<br>FOLLONICA<br>GR<br>D660<br>FOMBIO<br>LO<br>D661<br>FONDACHELLI-FANTINA<br>ME<br>D662<br>FONDI<br>LT<br>D665<br>FONNI<br>NU<br>D666<br>FONTAINEMORE<br>AO<br>D667<br>FONTANA LIRI<br>FR<br>D668<br>FONTANELICE<br>BO<br>D670<br>FONTANAFREDDA<br>PN<br>D671<br>FONTANAROSA<br>AV<br>D672<br>FONTANELLA<br>BG<br>D673<br>FONTANELLATO<br>PR<br>D674<br>FONTANELLE<br>TV<br>D675<br>FONTANETO D'AGOGNA<br>NO<br>D676<br>FONTANETTO PO<br>VC<br>D677<br>FONTANIGORDA<br>GE<br>D678<br>FONTANILE<br>AT<br>D679<br>FONTANIVA<br>PD<br>D680<br>FONTE<br>TV<br>D681<br>FONTECCHIO<br>AQ<br>D682<br>FONTECHIARI<br>FR<br>D683<br>FONTEGRECA<br>CE<br>D684<br>FONTENO<br>BG<br>D685<br>FONTEVIVO<br>PR<br>D686<br>FONZASO<br>BL<br>D688<br>FOPPOLO<br>BG<br>D689<br>FORANO<br>RI<br>D690<br>SAN GIOVANNI TEATINO<br>CH<br>D691<br>FORCE<br>AP<br>D693<br>FORCHIA<br>BN<br>D694<br>FORCOLA<br>SO<br>D695<br>FORDONGIANUS<br>OR<br>D696<br>FORENZA<br>PZ<br>D697<br>FORESTO SPARSO<br>BG<br>D700<br>FORGARIA NEL FRIULI<br>UD<br>D701<br>FORINO<br>AV<br>D702<br>FORIO<br>NA<br>D703<br>FORLI' DEL SANNIO<br>IS<br>D704<br>FORLI'<br>FC<br>D705<br>FORLIMPOPOLI<br>FC<br>D706<br>FORMAZZA<br>VB<br>D707<br>FORMELLO<br>RM<br>D708<br>FORMIA<br>LT<br>D709<br>FORMICOLA<br>CE<br>D710<br>FORMIGARA<br>CR<br>D711<br>FORMIGINE<br>MO<br>D712<br>FORMIGLIANA<br>VC<br>D714<br>FORNACE<br>TN<br>D715<br>FORNELLI<br>IS<br>D717<br>TONEZZA DEL CIMONE<br>VI<br>D718<br>FORNI AVOLTRI<br>UD<br>D719<br>FORNI DI SOPRA<br>UD<br>D720<br>FORNI DI SOTTO<br>UD<br>D725<br>FORNO CANAVESE<br>TO<br>D727<br>FORNOVO SAN GIOVANNI<br>BG<br>D728<br>FORNOVO DI TARO<br>PR<br>D730<br>FORTE DEI MARMI<br>LU<br>D731<br>FORTEZZA .FRANZENSFESTE.<br>BZ<br>D732<br>FORTUNAGO<br>PV<br>D733<br>FORZA D'AGRO'<br>ME<br>D734<br>FOSCIANDORA<br>LU<br>D735<br>FOSDINOVO<br>MS<br>D736<br>FOSSA<br>AQ<br>D737<br>FOSSALTO<br>CB<br>D738<br>FOSSACESIA<br>CH<br>D740<br>FOSSALTA DI PIAVE<br>VE<br>D741<br>FOSSALTA DI PORTOGRUARO<br>VE<br>D742<br>FOSSANO<br>CN<br>D744<br>FOSSATO SERRALTA<br>CZ<br>D745<br>FOSSATO DI VICO<br>PG<br>D746<br>MONTEBELLO JONICO<br>RC<br>D748<br>FOSSO'<br>VE<br>D749<br>FOSSOMBRONE<br>PU<br>D750<br>FOZA<br>VI<br>D751<br>FRABOSA SOPRANA<br>CN<br>D752<br>FRABOSA SOTTANA<br>CN<br>D754<br>FRAGAGNANO<br>TA<br>D755<br>FRAGNETO L'ABATE<br>BN<br>D756<br>FRAGNETO MONFORTE<br>BN<br>D757<br>FRAINE<br>CH|D758<br>FRAMURA<br>SP<br>D759<br>FRANCAVILLA BISIO<br>AL<br>D760<br>FRANCAVILLA D'ETE<br>FM<br>D761<br>FRANCAVILLA FONTANA<br>BR<br>D762<br>FRANCAVILLA ANGITOLA<br>VV<br>D763<br>FRANCAVILLA AL MARE<br>CH<br>D764<br>FRANCAVILLA MARITTIMA<br>CS<br>D765<br>FRANCAVILLA DI SICILIA<br>ME<br>D766<br>FRANCAVILLA IN SINNI<br>PZ<br>D767<br>FRANCICA<br>VV<br>D768<br>FRANCOFONTE<br>SR<br>D769<br>FRANCOLISE<br>CE<br>D770<br>FRASCARO<br>AL<br>D771<br>FRASCAROLO<br>PV<br>D773<br>FRASCATI<br>RM<br>D774<br>FRASCINETO<br>CS<br>D775<br>FRASSILONGO<br>TN<br>D776<br>FRASSINELLE POLESINE<br>RO<br>D777<br>FRASSINELLO MONFERRATO<br>AL<br>D780<br>FRASSINETO PO<br>AL<br>D781<br>FRASSINETTO<br>TO<br>D782<br>FRASSINO<br>CN<br>D783<br>FRASSINORO<br>MO<br>D784<br>FRASSO TELESINO<br>BN<br>D785<br>FRASSO SABINO<br>RI<br>D786<br>UMBERTIDE<br>PG<br>D787<br>FRATTA TODINA<br>PG<br>D788<br>FRATTA POLESINE<br>RO<br>D789<br>FRATTAMAGGIORE<br>NA<br>D790<br>FRATTAMINORE<br>NA<br>D791<br>FRATTE ROSA<br>PU<br>D793<br>FRAZZANO'<br>ME<br>D794<br>FREGONA<br>TV<br>D796<br>FRESAGRANDINARIA<br>CH<br>D797<br>FRESONARA<br>AL<br>D798<br>FRIGENTO<br>AV<br>D799<br>FRIGNANO<br>CE<br>D801<br>VILLA DI BRIANO<br>CE<br>D802<br>FRINCO<br>AT<br>D803<br>FRISA<br>CH<br>D804<br>FRISANCO<br>PN<br>D805<br>FRONT<br>TO<br>D807<br>FRONTINO<br>PU<br>D808<br>FRONTONE<br>PU<br>D810<br>FROSINONE<br>FR<br>D811<br>FROSOLONE<br>IS<br>D812<br>FROSSASCO<br>TO<br>D813<br>FRUGAROLO<br>AL<br>D814<br>FUBINE MONFERRATO<br>AL<br>D815<br>FUCECCHIO<br>FI<br>D817<br>FUIPIANO VALLE IMAGNA<br>BG<br>D818<br>FUMANE<br>VR<br>D819<br>FUMONE<br>FR<br>D821<br>FUNES .VILLNOESS.<br>BZ<br>D823<br>FURCI<br>CH<br>D824<br>FURCI SICULO<br>ME<br>D825<br>FURNARI<br>ME<br>D826<br>FURORE<br>SA<br>D827<br>FURTEI<br>SU<br>D828<br>FUSCALDO<br>CS<br>D829<br>FUSIGNANO<br>RA<br>D830<br>FUSINE<br>SO<br>D832<br>FUTANI<br>SA<br>D834<br>GABBIONETA BINANUOVA<br>CR<br>D835<br>GABIANO<br>AL<br>D836<br>GABICCE MARE<br>PU<br>D839<br>GABY<br>AO<br>D841<br>GADESCO PIEVE DELMONA<br>CR<br>D842<br>GADONI<br>NU<br>D843<br>GAETA<br>LT<br>D844<br>GAGGI<br>ME<br>D845<br>GAGGIANO<br>MI<br>D847<br>GAGGIO MONTANO<br>BO<br>D848<br>GAGLIANICO<br>BI<br>D849<br>GAGLIANO CASTELFERRATO<br>EN<br>D850<br>GAGLIANO ATERNO<br>AQ<br>D851<br>GAGLIANO DEL CAPO<br>LE<br>D852<br>GAGLIATO<br>CZ<br>D853<br>GAGLIOLE<br>MC<br>D854<br>GAIARINE<br>TV<br>D855<br>GAIBA<br>RO<br>D856<br>GAIOLA<br>CN<br>D858<br>GAIOLE IN CHIANTI<br>SI<br>D859<br>GAIRO<br>NU<br>D860<br>GAIS .GAIS.<br>BZ<br>D861<br>GALATI MAMERTINO<br>ME<br>D862<br>GALATINA<br>LE<br>D863<br>GALATONE<br>LE<br>D864<br>GALATRO<br>RC<br>D865<br>GALBIATE<br>LC<br>D867<br>GALEATA<br>FC<br>D868<br>GALGAGNANO<br>LO<br>D869<br>GALLARATE<br>VA<br>D870<br>GALLESE<br>VT<br>D871<br>GALLIATE LOMBARDO<br>VA<br>D872<br>GALLIATE<br>NO<br>D873<br>GALLIAVOLA<br>PV<br>D874<br>GALLICANO<br>LU<br>D875<br>GALLICANO NEL LAZIO<br>RM<br>D876<br>GALLICCHIO<br>PZ<br>D878<br>GALLIERA<br>BO<br>D879<br>GALLIERA VENETA<br>PD<br>D881<br>GALLINARO<br>FR<br>D882<br>GALLIO<br>VI<br>D883<br>GALLIPOLI<br>LE<br>D884<br>GALLO MATESE<br>CE<br>D885<br>GALLODORO<br>ME<br>D886<br>GALLUCCIO<br>CE<br>D888<br>GALTELLI'<br>NU<br>D889<br>GALZIGNANO TERME<br>PD|D890<br>GAMALERO<br>AL<br>D891<br>GAMBARA<br>BS<br>D892<br>GAMBARANA<br>PV<br>D894<br>GAMBASCA<br>CN<br>D895<br>GAMBASSI TERME<br>FI<br>D896<br>GAMBATESA<br>CB<br>D897<br>GAMBELLARA<br>VI<br>D898<br>GAMBERALE<br>CH<br>D899<br>GAMBETTOLA<br>FC<br>D901<br>GAMBOLO'<br>PV<br>D903<br>GANDELLINO<br>BG<br>D905<br>GANDINO<br>BG<br>D906<br>GANDOSSO<br>BG<br>D907<br>GANGI<br>PA<br>D909<br>GARAGUSO<br>MT<br>D910<br>GARBAGNA<br>AL<br>D911<br>GARBAGNA NOVARESE<br>NO<br>D912<br>GARBAGNATE MILANESE<br>MI<br>D913<br>GARBAGNATE MONASTERO<br>LC<br>D915<br>GARDA<br>VR<br>D917<br>GARDONE RIVIERA<br>BS<br>D918<br>GARDONE VAL TROMPIA<br>BS<br>D920<br>GARESSIO<br>CN<br>D921<br>GARGALLO<br>NO<br>D923<br>GARGAZZONE .GARGAZON.<br>BZ<br>D924<br>GARGNANO<br>BS<br>D925<br>GARLASCO<br>PV<br>D926<br>GARLATE<br>LC<br>D927<br>GARLENDA<br>SV<br>D928<br>GARNIGA TERME<br>TN<br>D930<br>GARZENO<br>CO<br>D931<br>GARZIGLIANA<br>TO<br>D932<br>GASPERINA<br>CZ<br>D933<br>GASSINO TORINESE<br>TO<br>D934<br>GATTATICO<br>RE<br>D935<br>GATTEO<br>FC<br>D938<br>GATTINARA<br>VC<br>D940<br>GAVARDO<br>BS<br>D942<br>GAVELLO<br>RO<br>D943<br>GAVERINA TERME<br>BG<br>D944<br>GAVI<br>AL<br>D945<br>GAVIGNANO<br>RM<br>D946<br>GAVIRATE<br>VA<br>D947<br>GAVOI<br>NU<br>D948<br>GAVORRANO<br>GR<br>D949<br>GAZOLDO DEGLI IPPOLITI<br>MN<br>D951<br>GAZZADA SCHIANNO<br>VA<br>D952<br>GAZZANIGA<br>BG<br>D956<br>GAZZO<br>PD<br>D957<br>GAZZO VERONESE<br>VR<br>D958<br>GAZZOLA<br>PC<br>D959<br>GAZZUOLO<br>MN<br>D960<br>GELA<br>CL<br>D961<br>GEMMANO<br>RN<br>D962<br>GEMONA DEL FRIULI<br>UD<br>D963<br>GEMONIO<br>VA<br>D964<br>GENAZZANO<br>RM<br>D965<br>GENGA<br>AN<br>D966<br>GENIVOLTA<br>CR<br>D967<br>GENOLA<br>CN<br>D968<br>GENONI<br>SU<br>D969<br>GENOVA<br>GE<br>D970<br>GENURI<br>SU<br>D971<br>GENZANO DI LUCANIA<br>PZ<br>D972<br>GENZANO DI ROMA<br>RM<br>D974<br>GERA LARIO<br>CO<br>D975<br>GERACE<br>RC<br>D976<br>LOCRI<br>RC<br>D977<br>GERACI SICULO<br>PA<br>D978<br>GERANO<br>RM<br>D980<br>GERENZAGO<br>PV<br>D981<br>GERENZANO<br>VA<br>D982<br>GERGEI<br>SU<br>D983<br>GERMAGNANO<br>TO<br>D984<br>GERMAGNO<br>VB<br>D987<br>GERMIGNAGA<br>VA<br>D988<br>GEROCARNE<br>VV<br>D990<br>GEROLA ALTA<br>SO<br>D993<br>GERRE DE' CAPRIOLI<br>CR<br>D994<br>GESICO<br>SU<br>D995<br>GESSATE<br>MI<br>D996<br>GESSOPALENA<br>CH<br>D997<br>GESTURI<br>SU<br>D998<br>GESUALDO<br>AV<br>D999<br>GHEDI<br>BS<br>E001<br>GHEMME<br>NO<br>E003<br>GHIFFA<br>VB<br>E004<br>GHILARZA<br>OR<br>E006<br>GHISALBA<br>BG<br>E007<br>GHISLARENGO<br>VC<br>E008<br>GIACCIANO CON BARUCHELLA<br>RO<br>E009<br>GIAGLIONE<br>TO<br>E010<br>GIANICO<br>BS<br>E011<br>GIANO VETUSTO<br>CE<br>E012<br>GIANO DELL'UMBRIA<br>PG<br>E013<br>GIARDINELLO<br>PA<br>E014<br>GIARDINI-NAXOS<br>ME<br>E015<br>GIAROLE<br>AL<br>E016<br>GIARRATANA<br>RG<br>E017<br>GIARRE<br>CT<br>E019<br>GIAVE<br>SS<br>E020<br>GIAVENO<br>TO<br>E021<br>GIAVERA DEL MONTELLO<br>TV<br>E022<br>GIBA<br>SU<br>E023<br>GIBELLINA<br>TP<br>E024<br>GIFFLENGA<br>BI<br>E025<br>GIFFONE<br>RC<br>E026<br>GIFFONI SEI CASALI<br>SA<br>E027<br>GIFFONI VALLE PIANA<br>SA<br>E028<br>GIGNESE<br>VB|E029<br>GIGNOD<br>AO<br>E030<br>GILDONE<br>CB<br>E031<br>GIMIGLIANO<br>CZ<br>E033<br>GINESTRA<br>PZ<br>E034<br>GINESTRA DEGLI SCHIAVONI<br>BN<br>E036<br>GINOSA<br>TA<br>E037<br>GIOI<br>SA<br>E038<br>GIOIA DEL COLLE<br>BA<br>E039<br>GIOIA SANNITICA<br>CE<br>E040<br>GIOIA DEI MARSI<br>AQ<br>E041<br>GIOIA TAURO<br>RC<br>E043<br>GIOIOSA MAREA<br>ME<br>E044<br>GIOIOSA IONICA<br>RC<br>E045<br>GIOVE<br>TR<br>E047<br>GIOVINAZZO<br>BA<br>E048<br>GIOVO<br>TN<br>E049<br>GIRASOLE<br>NU<br>E050<br>GIRIFALCO<br>CZ<br>E052<br>GISSI<br>CH<br>E053<br>GIUGGIANELLO<br>LE<br>E054<br>GIUGLIANO IN CAMPANIA<br>NA<br>E055<br>GIULIANA<br>PA<br>E056<br>GIULIANO TEATINO<br>CH<br>E057<br>GIULIANO DI ROMA<br>FR<br>E058<br>GIULIANOVA<br>TE<br>E060<br>GIUNGANO<br>SA<br>E061<br>GIURDIGNANO<br>LE<br>E062<br>GIUSSAGO<br>PV<br>E063<br>GIUSSANO<br>MB<br>E064<br>GIUSTENICE<br>SV<br>E065<br>GIUSTINO<br>TN<br>E066<br>GIUSVALLA<br>SV<br>E067<br>GIVOLETTO<br>TO<br>E068<br>GIZZERIA<br>CZ<br>E069<br>GLORENZA .GLURNS.<br>BZ<br>E070<br>SESTA GODANO<br>SP<br>E071<br>GODEGA DI SANT'URBANO<br>TV<br>E072<br>GODIASCO SALICE TERME<br>PV<br>E074<br>GODRANO<br>PA<br>E078<br>GOITO<br>MN<br>E079<br>GOLASECCA<br>VA<br>E081<br>GOLFERENZO<br>PV<br>E082<br>GOMBITO<br>CR<br>E083<br>GONARS<br>UD<br>E084<br>GONI<br>SU<br>E085<br>GONNOSFANADIGA<br>SU<br>E086<br>GONNESA<br>SU<br>E087<br>GONNOSCODINA<br>OR<br>E088<br>GONNOSTRAMATZA<br>OR<br>E089<br>GONZAGA<br>MN<br>E090<br>GORDONA<br>SO<br>E091<br>GORGA<br>RM<br>E092<br>GORGO AL MONTICANO<br>TV<br>E093<br>GORGOGLIONE<br>MT<br>E094<br>GORGONZOLA<br>MI<br>E096<br>GORIANO SICOLI<br>AQ<br>E098<br>GORIZIA<br>GO<br>E100<br>GORLAGO<br>BG<br>E101<br>GORLA MAGGIORE<br>VA<br>E102<br>GORLA MINORE<br>VA<br>E103<br>GORLE<br>BG<br>E104<br>GORNATE-OLONA<br>VA<br>E106<br>GORNO<br>BG<br>E107<br>GORO<br>FE<br>E109<br>GORRETO<br>GE<br>E111<br>GORZEGNO<br>CN<br>E113<br>GOSALDO<br>BL<br>E114<br>GOSSOLENGO<br>PC<br>E115<br>GOTTASECCA<br>CN<br>E116<br>GOTTOLENGO<br>BS<br>E118<br>GOVONE<br>CN<br>E120<br>GOZZANO<br>NO<br>E122<br>GRADARA<br>PU<br>E124<br>GRADISCA D'ISONZO<br>GO<br>E125<br>GRADO<br>GO<br>E126<br>GRADOLI<br>VT<br>E127<br>GRAFFIGNANA<br>LO<br>E128<br>GRAFFIGNANO<br>VT<br>E130<br>GRAGLIA<br>BI<br>E131<br>GRAGNANO<br>NA<br>E132<br>GRAGNANO TREBBIENSE<br>PC<br>E133<br>GRAMMICHELE<br>CT<br>E134<br>GRANA<br>AT<br>E136<br>GRANAROLO DELL'EMILIA<br>BO<br>E139<br>GRANDATE<br>CO<br>E141<br>GRANDOLA ED UNITI<br>CO<br>E142<br>GRANITI<br>ME<br>E143<br>GRANOZZO CON MONTICELLO<br>NO<br>E144<br>GRANTOLA<br>VA<br>E145<br>GRANTORTO<br>PD<br>E146<br>GRANZE<br>PD<br>E147<br>GRASSANO<br>MT<br>E148<br>GRASSOBBIO<br>BG<br>E149<br>GRATTERI<br>PA<br>E152<br>GRAVELLONA LOMELLINA<br>PV<br>E153<br>GRAVELLONA TOCE<br>VB<br>E154<br>GRAVERE<br>TO<br>E155<br>GRAVINA IN PUGLIA<br>BA<br>E156<br>GRAVINA DI CATANIA<br>CT<br>E158<br>GRAZZANISE<br>CE<br>E159<br>GRAZZANO BADOGLIO<br>AT<br>E160<br>GRECCIO<br>RI<br>E161<br>GRECI<br>AV<br>E163<br>GREGGIO<br>VC<br>E164<br>GREMIASCO<br>AL<br>E165<br>GRESSAN<br>AO<br>E167<br>GRESSONEY-LA-TRINITE'<br>AO<br>E168<br>GRESSONEY-SAINT-JEAN<br>AO<br>E169<br>GREVE IN CHIANTI<br>FI<br>E170<br>GREZZAGO<br>MI|E171<br>GREZZANA<br>VR<br>E172<br>GRIANTE<br>CO<br>E173<br>GRICIGNANO DI AVERSA<br>CE<br>E177<br>GRIGNASCO<br>NO<br>E178<br>GRIGNO<br>TN<br>E179<br>GRIMACCO<br>UD<br>E180<br>GRIMALDI<br>CS<br>E182<br>GRINZANE CAVOUR<br>CN<br>E184<br>GRISIGNANO DI ZOCCO<br>VI<br>E185<br>GRISOLIA<br>CS<br>E187<br>GRIZZANA MORANDI<br>BO<br>E188<br>GROGNARDO<br>AL<br>E189<br>GROMO<br>BG<br>E191<br>GRONDONA<br>AL<br>E192<br>GRONE<br>BG<br>E193<br>GRONTARDO<br>CR<br>E195<br>GROPELLO CAIROLI<br>PV<br>E196<br>GROPPARELLO<br>PC<br>E199<br>GROSCAVALLO<br>TO<br>E200<br>GROSIO<br>SO<br>E201<br>GROSOTTO<br>SO<br>E202<br>GROSSETO<br>GR<br>E203<br>GROSSO<br>TO<br>E204<br>GROTTAFERRATA<br>RM<br>E205<br>GROTTAGLIE<br>TA<br>E206<br>GROTTAMINARDA<br>AV<br>E207<br>GROTTAMMARE<br>AP<br>E208<br>GROTTAZZOLINA<br>FM<br>E209<br>GROTTE<br>AG<br>E210<br>GROTTE DI CASTRO<br>VT<br>E212<br>GROTTERIA<br>RC<br>E213<br>GROTTOLE<br>MT<br>E214<br>GROTTOLELLA<br>AV<br>E215<br>GRUARO<br>VE<br>E216<br>GRUGLIASCO<br>TO<br>E217<br>GRUMELLO CREMONESE ED UNITI<br>CR<br>E219<br>GRUMELLO DEL MONTE<br>BG<br>E221<br>GRUMENTO NOVA<br>PZ<br>E223<br>GRUMO APPULA<br>BA<br>E224<br>GRUMO NEVANO<br>NA<br>E226<br>GRUMOLO DELLE ABBADESSE<br>VI<br>E227<br>GUAGNANO<br>LE<br>E228<br>GUALDO<br>MC<br>E229<br>GUALDO CATTANEO<br>PG<br>E230<br>GUALDO TADINO<br>PG<br>E232<br>GUALTIERI<br>RE<br>E233<br>GUALTIERI SICAMINO'<br>ME<br>E234<br>GUAMAGGIORE<br>SU<br>E235<br>GUANZATE<br>CO<br>E236<br>GUARCINO<br>FR<br>E237<br>GUARDABOSONE<br>VC<br>E238<br>GUARDAMIGLIO<br>LO<br>E239<br>GUARDAVALLE<br>CZ<br>E240<br>GUARDA VENETA<br>RO<br>E241<br>GUARDEA<br>TR<br>E242<br>GUARDIA PIEMONTESE<br>CS<br>E243<br>GUARDIAGRELE<br>CH<br>E244<br>GUARDIALFIERA<br>CB<br>E245<br>GUARDIA LOMBARDI<br>AV<br>E246<br>GUARDIA PERTICARA<br>PZ<br>E248<br>GUARDIAREGIA<br>CB<br>E249<br>GUARDIA SANFRAMONDI<br>BN<br>E250<br>GUARDISTALLO<br>PI<br>E251<br>GUARENE<br>CN<br>E252<br>GUASILA<br>SU<br>E253<br>GUASTALLA<br>RE<br>E255<br>GUAZZORA<br>AL<br>E256<br>GUBBIO<br>PG<br>E258<br>GUDO VISCONTI<br>MI<br>E259<br>GUGLIONESI<br>CB<br>E261<br>GUIDIZZOLO<br>MN<br>E263<br>GUIDONIA MONTECELIO<br>RM<br>E264<br>GUIGLIA<br>MO<br>E265<br>SIZIANO<br>PV<br>E266<br>GUILMI<br>CH<br>E269<br>GURRO<br>VB<br>E270<br>GUSPINI<br>SU<br>E271<br>GUSSAGO<br>BS<br>E272<br>GUSSOLA<br>CR<br>E273<br>HONE<br>AO<br>E274<br>JACURSO<br>CZ<br>E280<br>IDRO<br>BS<br>E281<br>IGLESIAS<br>SU<br>E282<br>IGLIANO<br>CN<br>E283<br>ILBONO<br>NU<br>E284<br>ILLASI<br>VR<br>E285<br>ILLORAI<br>SS<br>E287<br>IMBERSAGO<br>LC<br>E288<br>IMER<br>TN<br>E289<br>IMOLA<br>BO<br>E290<br>IMPERIA<br>IM<br>E291<br>IMPRUNETA<br>FI<br>E292<br>INARZO<br>VA<br>E295<br>INCISA SCAPACCINO<br>AT<br>E297<br>INCUDINE<br>BS<br>E299<br>INDUNO OLONA<br>VA<br>E301<br>INGRIA<br>TO<br>E304<br>INTRAGNA<br>VB<br>E305<br>INTROBIO<br>LC<br>E306<br>INTROD<br>AO<br>E307<br>INTRODACQUA<br>AQ<br>E309<br>INVERIGO<br>CO<br>E310<br>INVERNO E MONTELEONE<br>PV<br>E311<br>INVERSO PINASCA<br>TO<br>E313<br>INVERUNO<br>MI<br>E314<br>INVORIO<br>NO<br>E317<br>INZAGO<br>MI<br>E320<br>JOLANDA DI SAVOIA<br>FE<br>E321<br>IONADI<br>VV<br>E323<br>IRGOLI<br>NU|
@@ -12755,6 +13455,8 @@ MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
          - VI 
+
+
 
 
 
@@ -12772,6 +13474,8 @@ MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
 
+
+
 |C CO OD M. . COMUNE PROV.|C CO OD M. . COMUNE PROV.|C CO OD M. . COMUNE PROV.|C CO OD M. . COMUNE PROV.|C CO OD M. . COMUNE PROV.|
 |---|---|---|---|---|
 |F047<br>MASSINO VISCONTI<br>NO<br>F048<br>MASSIOLA<br>VB<br>F050<br>MASULLAS<br>OR<br>F051<br>MATELICA<br>MC<br>F052<br>MATERA<br>MT<br>F053<br>MATHI<br>TO<br>F054<br>MATINO<br>LE<br>F055<br>MATRICE<br>CB<br>F058<br>MATTIE<br>TO<br>F059<br>MATTINATA<br>FG<br>F061<br>MAZARA DEL VALLO<br>TP<br>F063<br>MAZZANO<br>BS<br>F064<br>MAZZANO ROMANO<br>RM<br>F065<br>MAZZARINO<br>CL<br>F066<br>MAZZARRA' SANT'ANDREA<br>ME<br>F067<br>MAZZE'<br>TO<br>F068<br>MAZZIN<br>TN<br>F070<br>MAZZO DI VALTELLINA<br>SO<br>F073<br>MEANA SARDO<br>NU<br>F074<br>MEANA DI SUSA<br>TO<br>F078<br>MEDA<br>MB<br>F080<br>MEDE<br>PV<br>F081<br>MEDEA<br>GO<br>F082<br>MEDESANO<br>PR<br>F083<br>MEDICINA<br>BO<br>F084<br>MEDIGLIA<br>MI<br>F085<br>MEDOLAGO<br>BG<br>F086<br>MEDOLE<br>MN<br>F087<br>MEDOLLA<br>MO<br>F088<br>MEDUNA DI LIVENZA<br>TV<br>F089<br>MEDUNO<br>PN<br>F092<br>MEGLIADINO SAN VITALE<br>PD<br>F093<br>MEINA<br>NO<br>F095<br>MELARA<br>RO<br>F096<br>MELAZZO<br>AL<br>F097<br>MELDOLA<br>FC<br>F098<br>MELE<br>GE<br>F100<br>MELEGNANO<br>MI<br>F101<br>MELENDUGNO<br>LE<br>F102<br>MELETI<br>LO<br>F104<br>MELFI<br>PZ<br>F105<br>MELICUCCA'<br>RC<br>F106<br>MELICUCCO<br>RC<br>F107<br>MELILLI<br>SR<br>F108<br>MELISSA<br>KR<br>F109<br>MELISSANO<br>LE<br>F110<br>MELITO IRPINO<br>AV<br>F111<br>MELITO DI NAPOLI<br>NA<br>F112<br>MELITO DI PORTO SALVO<br>RC<br>F113<br>MELIZZANO<br>BN<br>F114<br>MELLE<br>CN<br>F115<br>MELLO<br>SO<br>F116<br>SILEA<br>TV<br>F117<br>MELPIGNANO<br>LE<br>F118<br>MELTINA .MOELTEN.<br>BZ<br>F119<br>MELZO<br>MI<br>F120<br>MENAGGIO<br>CO<br>F122<br>MENCONICO<br>PV<br>F123<br>MENDATICA<br>IM<br>F125<br>MENDICINO<br>CS<br>F126<br>MENFI<br>AG<br>F127<br>MENTANA<br>RM<br>F130<br>MEOLO<br>VE<br>F131<br>MERANA<br>AL<br>F132<br>MERANO .MERAN.<br>BZ<br>F133<br>MERATE<br>LC<br>F134<br>MERCALLO<br>VA<br>F135<br>MERCATELLO SUL METAURO<br>PU<br>F136<br>MERCATINO CONCA<br>PU<br>F137<br>NOVAFELTRIA<br>RN<br>F138<br>MERCATO SAN SEVERINO<br>SA<br>F139<br>MERCATO SARACENO<br>FC<br>F140<br>MERCENASCO<br>TO<br>F141<br>MERCOGLIANO<br>AV<br>F144<br>MERETO DI TOMBA<br>UD<br>F145<br>MERGO<br>AN<br>F146<br>MERGOZZO<br>VB<br>F147<br>MERI'<br>ME<br>F148<br>MERLARA<br>PD<br>F149<br>MERLINO<br>LO<br>F151<br>MERONE<br>CO<br>F152<br>MESAGNE<br>BR<br>F153<br>MESE<br>SO<br>F154<br>MESENZANA<br>VA<br>F155<br>MESERO<br>MI<br>F156<br>MESOLA<br>FE<br>F157<br>MESORACA<br>KR<br>F158<br>MESSINA<br>ME<br>F161<br>MESTRINO<br>PD<br>F162<br>META<br>NA<br>F165<br>MEZZAGO<br>MB<br>F167<br>MEZZANA MORTIGLIENGO<br>BI<br>F168<br>MEZZANA<br>TN<br>F170<br>MEZZANA BIGLI<br>PV<br>F171<br>MEZZANA RABATTONE<br>PV<br>F172<br>MEZZANE DI SOTTO<br>VR<br>F173<br>MEZZANEGO<br>GE<br>F175<br>MEZZANINO<br>PV<br>F176<br>MEZZANO<br>TN<br>F182<br>MEZZENILE<br>TO<br>F183<br>MEZZOCORONA<br>TN<br>F184<br>MEZZOJUSO<br>PA<br>F186<br>MEZZOLDO<br>BG<br>F187<br>MEZZOLOMBARDO<br>TN<br>F188<br>MEZZOMERICO<br>NO<br>F189<br>MIAGLIANO<br>BI<br>F190<br>MIANE<br>TV<br>F191<br>MIASINO<br>NO<br>F192<br>MIAZZINA<br>VB<br>F193<br>MICIGLIANO<br>RI|F194<br>MIGGIANO<br>LE<br>F196<br>MIGLIANICO<br>CH<br>F200<br>MIGLIERINA<br>CZ<br>F201<br>MIGLIONICO<br>MT<br>F202<br>MIGNANEGO<br>GE<br>F203<br>MIGNANO MONTE LUNGO<br>CE<br>F205<br>MILANO<br>MI<br>F206<br>MILAZZO<br>ME<br>F207<br>MILETO<br>VV<br>F208<br>MILIS<br>OR<br>F209<br>MILITELLO IN VAL DI CATANIA<br>CT<br>F210<br>MILITELLO ROSMARINO<br>ME<br>F213<br>MILLESIMO<br>SV<br>F214<br>MILO<br>CT<br>F216<br>MILZANO<br>BS<br>F217<br>MINEO<br>CT<br>F218<br>MINERBE<br>VR<br>F219<br>MINERBIO<br>BO<br>F220<br>MINERVINO MURGE<br>BT<br>F221<br>MINERVINO DI LECCE<br>LE<br>F223<br>MINORI<br>SA<br>F224<br>MINTURNO<br>LT<br>F225<br>MINUCCIANO<br>LU<br>F226<br>MIOGLIA<br>SV<br>F229<br>MIRA<br>VE<br>F230<br>MIRABELLA ECLANO<br>AV<br>F231<br>MIRABELLA IMBACCARI<br>CT<br>F232<br>MIRABELLO MONFERRATO<br>AL<br>F233<br>MIRABELLO SANNITICO<br>CB<br>F238<br>MIRADOLO TERME<br>PV<br>F239<br>MIRANDA<br>IS<br>F240<br>MIRANDOLA<br>MO<br>F241<br>MIRANO<br>VE<br>F242<br>MIRTO<br>ME<br>F243<br>MISANO DI GERA D'ADDA<br>BG<br>F244<br>MISANO ADRIATICO<br>RN<br>F246<br>MISILMERI<br>PA<br>F247<br>MISINTO<br>MB<br>F248<br>MISSAGLIA<br>LC<br>F249<br>MISSANELLO<br>PZ<br>F250<br>MISTERBIANCO<br>CT<br>F251<br>MISTRETTA<br>ME<br>F254<br>MOASCA<br>AT<br>F256<br>MOCONESI<br>GE<br>F257<br>MODENA<br>MO<br>F258<br>MODICA<br>RG<br>F259<br>MODIGLIANA<br>FC<br>F260<br>TAVAZZANO CON VILLAVESCO<br>LO<br>F261<br>MODOLO<br>OR<br>F262<br>MODUGNO<br>BA<br>F263<br>MOENA<br>TN<br>F265<br>MOGGIO<br>LC<br>F266<br>MOGGIO UDINESE<br>UD<br>F267<br>MOGLIA<br>MN<br>F268<br>MOGLIANO<br>MC<br>F269<br>MOGLIANO VENETO<br>TV<br>F270<br>MOGORELLA<br>OR<br>F271<br>RUINAS<br>OR<br>F272<br>MOGORO<br>OR<br>F274<br>MOIANO<br>BN<br>F275<br>MOIMACCO<br>UD<br>F276<br>MOIO DE' CALVI<br>BG<br>F277<br>MOIO ALCANTARA<br>ME<br>F278<br>MOIO DELLA CIVITELLA<br>SA<br>F279<br>MOIOLA<br>CN<br>F280<br>MOLA DI BARI<br>BA<br>F281<br>MOLARE<br>AL<br>F283<br>MOLAZZANA<br>LU<br>F284<br>MOLFETTA<br>BA<br>F287<br>MOLINARA<br>BN<br>F288<br>MOLINELLA<br>BO<br>F290<br>MOLINI DI TRIORA<br>IM<br>F293<br>MOLINO DEI TORTI<br>AL<br>F294<br>MOLISE<br>CB<br>F295<br>MOLITERNO<br>PZ<br>F297<br>MOLLIA<br>VC<br>F299<br>PORTO EMPEDOCLE<br>AG<br>F301<br>MOLOCHIO<br>RC<br>F304<br>MOLTENO<br>LC<br>F305<br>MOLTRASIO<br>CO<br>F307<br>MOLVENO<br>TN<br>F308<br>MOMBALDONE<br>AT<br>F309<br>MOMBARCARO<br>CN<br>F310<br>MOMBAROCCIO<br>PU<br>F311<br>MOMBARUZZO<br>AT<br>F312<br>MOMBASIGLIO<br>CN<br>F313<br>MOMBELLO MONFERRATO<br>AL<br>F315<br>MOMBELLO DI TORINO<br>TO<br>F316<br>MOMBERCELLI<br>AT<br>F317<br>MOMO<br>NO<br>F318<br>MOMPANTERO<br>TO<br>F319<br>MOMPEO<br>RI<br>F320<br>MOMPERONE<br>AL<br>F322<br>MONACILIONI<br>CB<br>F323<br>MONALE<br>AT<br>F324<br>MONASTERACE<br>RC<br>F325<br>MONASTERO BORMIDA<br>AT<br>F326<br>MONASTERO DI VASCO<br>CN<br>F327<br>MONASTERO DI LANZO<br>TO<br>F328<br>MONASTEROLO DEL CASTELLO<br>BG<br>F329<br>MONASTEROLO CASOTTO<br>CN<br>F330<br>MONASTEROLO DI SAVIGLIANO<br>CN<br>F332<br>MONASTIER DI TREVISO<br>TV<br>F333<br>MONASTIR<br>SU<br>F335<br>MONCALIERI<br>TO<br>F336<br>MONCALVO<br>AT<br>F337<br>MONCESTINO<br>AL<br>F338<br>MONCHIERO<br>CN<br>F340<br>MONCHIO DELLE CORTI<br>PR<br>F342<br>MONCRIVELLO<br>VC|F343<br>MONCUCCO TORINESE<br>AT<br>F346<br>MONDAINO<br>RN<br>F347<br>MONDAVIO<br>PU<br>F348<br>MONDOLFO<br>PU<br>F351<br>MONDOVI'<br>CN<br>F352<br>MONDRAGONE<br>CE<br>F354<br>MONEGLIA<br>GE<br>F355<br>MONESIGLIO<br>CN<br>F356<br>MONFALCONE<br>GO<br>F357<br>SERRAMAZZONI<br>MO<br>F358<br>MONFORTE D'ALBA<br>CN<br>F359<br>MONFORTE SAN GIORGIO<br>ME<br>F360<br>MONFUMO<br>TV<br>F361<br>MONGARDINO<br>AT<br>F363<br>MONGHIDORO<br>BO<br>F364<br>MONGIANA<br>VV<br>F365<br>MONGIARDINO LIGURE<br>AL<br>F367<br>MONTJOVET<br>AO<br>F368<br>MONGIUFFI MELIA<br>ME<br>F369<br>MONGRANDO<br>BI<br>F370<br>MONGRASSANO<br>CS<br>F371<br>MONGUELFO-TESIDO .WELSBERG-<br>TAISTEN.<br>BZ<br>F372<br>MONGUZZO<br>CO<br>F373<br>MONIGA DEL GARDA<br>BS<br>F374<br>MONLEALE<br>AL<br>F375<br>MONNO<br>BS<br>F376<br>MONOPOLI<br>BA<br>F377<br>MONREALE<br>PA<br>F378<br>MONRUPINO<br>TS<br>F379<br>MONSAMPIETRO MORICO<br>FM<br>F380<br>MONSAMPOLO DEL TRONTO<br>AP<br>F381<br>MONSANO<br>AN<br>F382<br>MONSELICE<br>PD<br>F383<br>MONSERRATO<br>CA<br>F384<br>MONSUMMANO TERME<br>PT<br>F385<br>MONTA'<br>CN<br>F386<br>MONTABONE<br>AT<br>F387<br>MONTACUTO<br>AL<br>F390<br>MONTAFIA<br>AT<br>F391<br>MONTAGANO<br>CB<br>F392<br>MONTAGNA .MONTAN.<br>BZ<br>F393<br>MONTAGNA IN VALTELLINA<br>SO<br>F394<br>MONTAGNANA<br>PD<br>F395<br>MONTAGNAREALE<br>ME<br>F397<br>MONTAGUTO<br>AV<br>F398<br>MONTAIONE<br>FI<br>F399<br>MONTALBANO JONICO<br>MT<br>F400<br>MONTALBANO ELICONA<br>ME<br>F401<br>OSTRA<br>AN<br>F403<br>MONTALDEO<br>AL<br>F404<br>MONTALDO BORMIDA<br>AL<br>F405<br>MONTALDO DI MONDOVI'<br>CN<br>F407<br>MONTALDO TORINESE<br>TO<br>F408<br>MONTALDO ROERO<br>CN<br>F409<br>MONTALDO SCARAMPI<br>AT<br>F410<br>MONTALE<br>PT<br>F411<br>MONTALENGHE<br>TO<br>F414<br>MONTALLEGRO<br>AG<br>F415<br>MONTALTO DELLE MARCHE<br>AP<br>F416<br>MONTALTO UFFUGO<br>CS<br>F417<br>MONTALTO PAVESE<br>PV<br>F419<br>MONTALTO DI CASTRO<br>VT<br>F420<br>MONTALTO DORA<br>TO<br>F422<br>MONTANARO<br>TO<br>F423<br>MONTANASO LOMBARDO<br>LO<br>F424<br>MONTANERA<br>CN<br>F426<br>MONTANO ANTILIA<br>SA<br>F427<br>MONTANO LUCINO<br>CO<br>F428<br>MONTAPPONE<br>FM<br>F429<br>MONTAQUILA<br>IS<br>F430<br>MONTASOLA<br>RI<br>F432<br>MONTAURO<br>CZ<br>F433<br>MONTAZZOLI<br>CH<br>F434<br>MONTE CREMASCO<br>CR<br>F437<br>MONTE ARGENTARIO<br>GR<br>F440<br>MONTEBELLO DELLA BATTAGLIA<br>PV<br>F441<br>MONTEBELLO DI BERTONA<br>PE<br>F442<br>MONTEBELLO VICENTINO<br>VI<br>F443<br>MONTEBELLUNA<br>TV<br>F445<br>MONTEBRUNO<br>GE<br>F446<br>MONTEBUONO<br>RI<br>F448<br>MONTECALVO IRPINO<br>AV<br>F449<br>MONTECALVO VERSIGGIA<br>PV<br>F450<br>MONTECALVO IN FOGLIA<br>PU<br>F452<br>MONTECARLO<br>LU<br>F453<br>MONTECAROTTO<br>AN<br>F454<br>MONTECASSIANO<br>MC<br>F455<br>MONTECASTELLO<br>AL<br>F456<br>MONTE CASTELLO DI VIBIO<br>PG<br>F457<br>MONTECASTRILLI<br>TR<br>F458<br>MONTECATINI VAL DI CECINA<br>PI<br>F460<br>MONTE CAVALLO<br>MC<br>F461<br>MONTECCHIA DI CROSARA<br>VR<br>F462<br>MONTECCHIO<br>TR<br>F463<br>MONTECCHIO EMILIA<br>RE<br>F464<br>MONTECCHIO MAGGIORE<br>VI<br>F465<br>MONTECCHIO PRECALCINO<br>VI<br>F467<br>MONTE CERIGNONE<br>PU<br>F468<br>MONTECHIARO D'ASTI<br>AT<br>F469<br>MONTECHIARO D'ACQUI<br>AL<br>F471<br>MONTICHIARI<br>BS<br>F473<br>MONTECHIARUGOLO<br>PR<br>F475<br>MONTECILFONE<br>CB<br>F477<br>MONTE COMPATRI<br>RM<br>F478<br>MONTECOPIOLO<br>PU<br>F479<br>MONTECORICE<br>SA<br>F480<br>MONTECORVINO PUGLIANO<br>SA<br>F481<br>MONTECORVINO ROVELLA<br>SA<br>F482<br>MONTECOSARO<br>MC|F483<br>MONTECRESTESE<br>VB<br>F484<br>MONTECRETO<br>MO<br>F486<br>MONTE DI MALO<br>VI<br>F487<br>MONTEDINOVE<br>AP<br>F488<br>MONTE DI PROCIDA<br>NA<br>F489<br>MONTEDORO<br>CL<br>F491<br>MONTEFALCIONE<br>AV<br>F492<br>MONTEFALCO<br>PG<br>F493<br>MONTEFALCONE APPENNINO<br>FM<br>F494<br>MONTEFALCONE DI VAL FORTORE<br>BN<br>F495<br>MONTEFALCONE NEL SANNIO<br>CB<br>F496<br>MONTEFANO<br>MC<br>F497<br>MONTEFELCINO<br>PU<br>F498<br>MONTEFERRANTE<br>CH<br>F499<br>MONTEFIASCONE<br>VT<br>F500<br>MONTEFINO<br>TE<br>F501<br>MONTEFIORE DELL'ASO<br>AP<br>F502<br>MONTEFIORE CONCA<br>RN<br>F503<br>MONTEFIORINO<br>MO<br>F504<br>MONTEFLAVIO<br>RM<br>F506<br>MONTEFORTE IRPINO<br>AV<br>F507<br>MONTEFORTE CILENTO<br>SA<br>F508<br>MONTEFORTE D'ALPONE<br>VR<br>F509<br>MONTEFORTINO<br>FM<br>F510<br>MONTEFRANCO<br>TR<br>F511<br>MONTEFREDANE<br>AV<br>F512<br>MONTEFUSCO<br>AV<br>F513<br>MONTEGABBIONE<br>TR<br>F514<br>MONTEGALDA<br>VI<br>F515<br>MONTEGALDELLA<br>VI<br>F516<br>MONTEGALLO<br>AP<br>F517<br>MONTE GIBERTO<br>FM<br>F518<br>MONTEGIOCO<br>AL<br>F519<br>MONTEGIORDANO<br>CS<br>F520<br>MONTEGIORGIO<br>FM<br>F522<br>MONTEGRANARO<br>FM<br>F523<br>MONTEGRIDOLFO<br>RN<br>F524<br>MONTE GRIMANO TERME<br>PU<br>F526<br>MONTEGRINO VALTRAVAGLIA<br>VA<br>F527<br>MONTEGROSSO D'ASTI<br>AT<br>F528<br>MONTEGROSSO PIAN LATTE<br>IM<br>F529<br>MONTEGROTTO TERME<br>PD<br>F531<br>MONTEIASI<br>TA<br>F532<br>MONTE ISOLA<br>BS<br>F533<br>MONTELABBATE<br>PU<br>F534<br>MONTELANICO<br>RM<br>F535<br>MONTELAPIANO<br>CH<br>F536<br>MONTELEONE DI FERMO<br>FM<br>F537<br>VIBO VALENTIA<br>VV<br>F538<br>MONTELEONE DI PUGLIA<br>FG<br>F540<br>MONTELEONE DI SPOLETO<br>PG<br>F541<br>MONTELEONE SABINO<br>RI<br>F542<br>MONTELEONE ROCCA DORIA<br>SS<br>F543<br>MONTELEONE D'ORVIETO<br>TR<br>F544<br>MONTELEPRE<br>PA<br>F545<br>MONTELIBRETTI<br>RM<br>F546<br>MONTELLA<br>AV<br>F547<br>MONTELLO<br>BG<br>F548<br>MONTELONGO<br>CB<br>F549<br>MONTELPARO<br>FM<br>F550<br>MONTELUPO ALBESE<br>CN<br>F551<br>MONTELUPO FIORENTINO<br>FI<br>F552<br>MONTELUPONE<br>MC<br>F553<br>MONTEMAGGIORE BELSITO<br>PA<br>F556<br>MONTEMAGNO<br>AT<br>F557<br>SANT'ARCANGELO TRIMONTE<br>BN<br>F558<br>MONTEMALE DI CUNEO<br>CN<br>F559<br>MONTEMARANO<br>AV<br>F560<br>MONTEMARCIANO<br>AN<br>F561<br>MONTE MARENZO<br>LC<br>F562<br>MONTEMARZINO<br>AL<br>F563<br>MONTEMESOLA<br>TA<br>F564<br>MONTEMEZZO<br>CO<br>F565<br>MONTEMIGNAIO<br>AR<br>F566<br>MONTEMILETTO<br>AV<br>F567<br>POLLENZA<br>MC<br>F568<br>MONTEMILONE<br>PZ<br>F569<br>MONTEMITRO<br>CB<br>F570<br>MONTEMONACO<br>AP<br>F572<br>MONTEMURLO<br>PO<br>F573<br>MONTEMURRO<br>PZ<br>F574<br>MONTENARS<br>UD<br>F576<br>MONTENERO DI BISACCIA<br>CB<br>F578<br>MONTENERODOMO<br>CH<br>F579<br>MONTENERO SABINO<br>RI<br>F580<br>MONTENERO VAL COCCHIARA<br>IS<br>F581<br>OSTRA VETERE<br>AN<br>F582<br>MONTEODORISIO<br>CH<br>F585<br>ROSETO DEGLI ABRUZZI<br>TE<br>F586<br>MONTEPAONE<br>CZ<br>F587<br>MONTEPARANO<br>TA<br>F589<br>MONTE PORZIO<br>PU<br>F590<br>MONTE PORZIO CATONE<br>RM<br>F591<br>MONTEPRANDONE<br>AP<br>F592<br>MONTEPULCIANO<br>SI<br>F594<br>MONTERCHI<br>AR<br>F595<br>MONTEREALE<br>AQ<br>F596<br>MONTEREALE VALCELLINA<br>PN<br>F597<br>MONTERENZIO<br>BO<br>F598<br>MONTERIGGIONI<br>SI<br>F599<br>MONTE RINALDO<br>FM<br>F600<br>MONTE ROBERTO<br>AN<br>F601<br>MONTERODUNI<br>IS<br>F603<br>MONTE ROMANO<br>VT<br>F604<br>MONTERONI DI LECCE<br>LE<br>F605<br>MONTERONI D'ARBIA<br>SI<br>F606<br>MONTEROSI<br>VT<br>F607<br>MONTEROSSO CALABRO<br>VV<br>F608<br>MONTEROSSO GRANA<br>CN<br>F609<br>MONTEROSSO AL MARE<br>SP|F610<br>MONTEROSSO ALMO<br>RG<br>F611<br>MONTEROTONDO<br>RM<br>F612<br>MONTEROTONDO MARITTIMO<br>GR<br>F614<br>MONTERUBBIANO<br>FM<br>F616<br>MONTE SAN BIAGIO<br>LT<br>F618<br>MONTE SAN GIACOMO<br>SA<br>F619<br>MONTE SAN GIOVANNI IN SABINA<br>RI<br>F620<br>MONTE SAN GIOVANNI CAMPANO<br>FR<br>F621<br>MONTE SAN GIUSTO<br>MC<br>F622<br>MONTE SAN MARTINO<br>MC<br>F623<br>MONTESANO SALENTINO<br>LE<br>F625<br>MONTESANO SULLA MARCELLANA<br>SA<br>F626<br>MONTE SAN PIETRANGELI<br>FM<br>F627<br>MONTE SAN PIETRO<br>BO<br>F628<br>MONTE SAN SAVINO<br>AR<br>F629<br>MONTE SANTA MARIA TIBERINA<br>PG<br>F631<br>MONTE SANT'ANGELO<br>FG<br>F632<br>POTENZA PICENA<br>MC<br>F634<br>MONTE SAN VITO<br>AN<br>F636<br>MONTESARCHIO<br>BN<br>F637<br>MONTESCAGLIOSO<br>MT<br>F638<br>MONTESCANO<br>PV<br>F639<br>MONTESCHENO<br>VB<br>F640<br>MONTESCUDAIO<br>PI<br>F642<br>MONTESE<br>MO<br>F644<br>MONTESEGALE<br>PV<br>F646<br>MONTESILVANO<br>PE<br>F648<br>MONTESPERTOLI<br>FI<br>F651<br>MONTEU DA PO<br>TO<br>F653<br>MONTE URANO<br>FM<br>F654<br>MONTEU ROERO<br>CN<br>F655<br>MONTEVAGO<br>AG<br>F656<br>MONTEVARCHI<br>AR<br>F657<br>MONTEVECCHIA<br>LC<br>F660<br>MONTEVERDE<br>AV<br>F661<br>MONTEVERDI MARITTIMO<br>PI<br>F662<br>MONTEVIALE<br>VI<br>F664<br>MONTE VIDON COMBATTE<br>FM<br>F665<br>MONTE VIDON CORRADO<br>FM<br>F666<br>MONTEZEMOLO<br>CN<br>F667<br>MONTI<br>SS<br>F668<br>MONTIANO<br>FC<br>F669<br>MONTICELLO D'ALBA<br>CN<br>F670<br>MONTICELLI PAVESE<br>PV<br>F671<br>MONTICELLI D'ONGINA<br>PC<br>F672<br>MONTICELLI BRUSATI<br>BS<br>F674<br>MONTICELLO BRIANZA<br>LC<br>F675<br>MONTICELLO CONTE OTTO<br>VI<br>F676<br>MONTICIANO<br>SI<br>F677<br>MONTIERI<br>GR<br>F679<br>MONTIGNOSO<br>MS<br>F680<br>MONTIRONE<br>BS<br>F681<br>MONTODINE<br>CR<br>F682<br>MONTOGGIO<br>GE<br>F685<br>MONTONE<br>PG<br>F686<br>MONTOPOLI IN VAL D'ARNO<br>PI<br>F687<br>MONTOPOLI DI SABINA<br>RI<br>F688<br>MONTORFANO<br>CO<br>F689<br>MONTORIO NEI FRENTANI<br>CB<br>F690<br>MONTORIO AL VOMANO<br>TE<br>F692<br>MONTORIO ROMANO<br>RM<br>F696<br>MONTORSO VICENTINO<br>VI<br>F697<br>MONTOTTONE<br>FM<br>F698<br>MONTRESTA<br>OR<br>F701<br>MONTU' BECCARIA<br>PV<br>F703<br>MONVALLE<br>VA<br>F704<br>MONZA<br>MB<br>F705<br>MONZAMBANO<br>MN<br>F706<br>MONZUNO<br>BO<br>F707<br>MORANO SUL PO<br>AL<br>F708<br>MORANO CALABRO<br>CS<br>F709<br>MORANSENGO<br>AT<br>F710<br>MORARO<br>GO<br>F711<br>MORAZZONE<br>VA<br>F712<br>MORBEGNO<br>SO<br>F713<br>MORBELLO<br>AL<br>F715<br>MORCIANO DI ROMAGNA<br>RN<br>F716<br>MORCIANO DI LEUCA<br>LE<br>F717<br>MORCONE<br>BN<br>F718<br>MORDANO<br>BO<br>F720<br>MORENGO<br>BG<br>F721<br>MORES<br>SS<br>F722<br>MORESCO<br>FM<br>F723<br>MORETTA<br>CN<br>F724<br>MORFASSO<br>PC<br>F725<br>MORGANO<br>TV<br>F726<br>MORGEX<br>AO<br>F727<br>MORGONGIORI<br>OR<br>F728<br>MORI<br>TN<br>F729<br>MORIAGO DELLA BATTAGLIA<br>TV<br>F730<br>MORICONE<br>RM<br>F731<br>MORIGERATI<br>SA<br>F732<br>MORINO<br>AQ<br>F733<br>MORIONDO TORINESE<br>TO<br>F734<br>MORLUPO<br>RM<br>F735<br>MORMANNO<br>CS<br>F736<br>MORNAGO<br>VA<br>F737<br>MORNESE<br>AL<br>F738<br>MORNICO AL SERIO<br>BG<br>F739<br>MORNICO LOSANA<br>PV<br>F740<br>MOROLO<br>FR<br>F743<br>MOROZZO<br>CN<br>F744<br>MORRA DE SANCTIS<br>AV<br>F745<br>MORRO D'ALBA<br>AN<br>F746<br>MORRO REATINO<br>RI<br>F747<br>MORRO D'ORO<br>TE<br>F748<br>MORRONE DEL SANNIO<br>CB<br>F749<br>MORROVALLE<br>MC<br>F750<br>MORSANO AL TAGLIAMENTO<br>PN<br>F751<br>MORSASCO<br>AL|
@@ -12779,6 +13483,8 @@ MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
          - VIII 
+
+
 
 
 
@@ -12796,6 +13502,8 @@ MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
 
+
+
 |C CO OD M. . COMUNE PROV.|C CO OD M. . COMUNE PROV.|C CO OD M. . COMUNE PROV.|C CO OD M. . COMUNE PROV.|C CO OD M. . COMUNE PROV.|
 |---|---|---|---|---|
 |G459<br>PERLOZ<br>AO<br>G461<br>PERNUMIA<br>PD<br>G462<br>PEROSA CANAVESE<br>TO<br>G463<br>PEROSA ARGENTINA<br>TO<br>G465<br>PERRERO<br>TO<br>G467<br>SAN GIOVANNI IN PERSICETO<br>BO<br>G469<br>PERSICO DOSIMO<br>CR<br>G471<br>PERTENGO<br>VC<br>G474<br>PERTICA ALTA<br>BS<br>G475<br>PERTICA BASSA<br>BS<br>G476<br>PERTOSA<br>SA<br>G477<br>PERTUSIO<br>TO<br>G478<br>PERUGIA<br>PG<br>G479<br>PESARO<br>PU<br>G480<br>PESCAGLIA<br>LU<br>G481<br>PESCANTINA<br>VR<br>G482<br>PESCARA<br>PE<br>G483<br>PESCAROLO ED UNITI<br>CR<br>G484<br>PESCASSEROLI<br>AQ<br>G485<br>PESCATE<br>LC<br>G486<br>PESCHE<br>IS<br>G487<br>PESCHICI<br>FG<br>G488<br>PESCHIERA BORROMEO<br>MI<br>G489<br>PESCHIERA DEL GARDA<br>VR<br>G491<br>PESCIA<br>PT<br>G492<br>PESCINA<br>AQ<br>G493<br>PESCOCOSTANZO<br>AQ<br>G494<br>PESCO SANNITA<br>BN<br>G495<br>PESCOLANCIANO<br>IS<br>G496<br>PESCOPAGANO<br>PZ<br>G497<br>PESCOPENNATARO<br>IS<br>G498<br>PESCOROCCHIANO<br>RI<br>G499<br>PESCOSANSONESCO<br>PE<br>G500<br>PESCOSOLIDO<br>FR<br>G502<br>PESSANO CON BORNAGO<br>MI<br>G504<br>PESSINA CREMONESE<br>CR<br>G505<br>PESSINETTO<br>TO<br>G506<br>PETACCIATO<br>CB<br>G507<br>TURANIA<br>RI<br>G508<br>PETILIA POLICASTRO<br>KR<br>G509<br>PETINA<br>SA<br>G510<br>PETRALIA SOPRANA<br>PA<br>G511<br>PETRALIA SOTTANA<br>PA<br>G512<br>PETRELLA TIFERNINA<br>CB<br>G513<br>PETRELLA SALTO<br>RI<br>G514<br>PETRIANO<br>PU<br>G515<br>PETRIOLO<br>MC<br>G516<br>PETRITOLI<br>FM<br>G517<br>PETRIZZI<br>CZ<br>G518<br>PETRONA'<br>CZ<br>G519<br>PETRURO IRPINO<br>AV<br>G520<br>PETTENASCO<br>NO<br>G521<br>PETTINENGO<br>BI<br>G522<br>PETTINEO<br>ME<br>G523<br>PETTORANELLO DEL MOLISE<br>IS<br>G524<br>PETTORANO SUL GIZIO<br>AQ<br>G525<br>PETTORAZZA GRIMANI<br>RO<br>G526<br>PEVERAGNO<br>CN<br>G528<br>PEZZANA<br>VC<br>G529<br>PEZZAZE<br>BS<br>G532<br>PEZZOLO VALLE UZZONE<br>CN<br>G534<br>PIACENZA D'ADIGE<br>PD<br>G535<br>PIACENZA<br>PC<br>G538<br>PIAGGINE<br>SA<br>G540<br>VALLE DELL'ANGELO<br>SA<br>G541<br>PIANA DI MONTE VERNA<br>CE<br>G542<br>PIANA CRIXIA<br>SV<br>G543<br>PIANA DEGLI ALBANESI<br>PA<br>G545<br>PONTBOSET<br>AO<br>G546<br>PIAN CAMUNO<br>BS<br>G547<br>PIANCASTAGNAIO<br>SI<br>G549<br>PIANCOGNO<br>BS<br>G551<br>PIANDIMELETO<br>PU<br>G553<br>PIANE CRATI<br>CS<br>G555<br>PIANELLA<br>PE<br>G556<br>PIANELLO DEL LARIO<br>CO<br>G557<br>PIANELLO VAL TIDONE<br>PC<br>G558<br>PIANENGO<br>CR<br>G559<br>PIANEZZA<br>TO<br>G560<br>PIANEZZE<br>VI<br>G561<br>PIANFEI<br>CN<br>G564<br>PIANICO<br>BG<br>G565<br>PIANIGA<br>VE<br>G566<br>SAN BENEDETTO VAL DI SAMBRO<br>BO<br>G568<br>PIANO DI SORRENTO<br>NA<br>G570<br>PIANORO<br>BO<br>G571<br>PIANSANO<br>VT<br>G572<br>PIANTEDO<br>SO<br>G574<br>PIARIO<br>BG<br>G575<br>PIASCO<br>CN<br>G576<br>PIATEDA<br>SO<br>G577<br>PIATTO<br>BI<br>G579<br>PIAZZA BREMBANA<br>BG<br>G580<br>PIAZZA ARMERINA<br>EN<br>G582<br>PIAZZA AL SERCHIO<br>LU<br>G583<br>PIAZZATORRE<br>BG<br>G587<br>PIAZZOLA SUL BRENTA<br>PD<br>G588<br>PIAZZOLO<br>BG<br>G589<br>PICCIANO<br>PE<br>G590<br>PICERNO<br>PZ<br>G591<br>PICINISCO<br>FR<br>G592<br>PICO<br>FR<br>G593<br>PIEA<br>AT<br>G594<br>PIEDICAVALLO<br>BI<br>G596<br>PIEDIMONTE MATESE<br>CE<br>G597<br>PIEDIMONTE ETNEO<br>CT<br>G598<br>PIEDIMONTE SAN GERMANO<br>FR<br>G600<br>PIEDIMULERA<br>VB<br>G601<br>PIEGARO<br>PG<br>G602<br>PIENZA<br>SI|G603<br>PIERANICA<br>CR<br>G604<br>PIETRAMONTECORVINO<br>FG<br>G605<br>PIETRA LIGURE<br>SV<br>G606<br>PIETRABBONDANTE<br>IS<br>G607<br>PIETRABRUNA<br>IM<br>G608<br>PIETRACAMELA<br>TE<br>G609<br>PIETRACATELLA<br>CB<br>G610<br>PIETRACUPA<br>CB<br>G611<br>PIETRADEFUSI<br>AV<br>G612<br>PIETRA DE' GIORGI<br>PV<br>G613<br>PIETRAFERRAZZANA<br>CH<br>G614<br>SATRIANO DI LUCANIA<br>PZ<br>G615<br>PIETRAFITTA<br>CS<br>G616<br>PIETRAGALLA<br>PZ<br>G618<br>PIETRALUNGA<br>PG<br>G619<br>PIETRA MARAZZI<br>AL<br>G620<br>PIETRAMELARA<br>CE<br>G621<br>PIETRANICO<br>PE<br>G622<br>PIETRAPAOLA<br>CS<br>G623<br>PIETRAPERTOSA<br>PZ<br>G624<br>PIETRAPERZIA<br>EN<br>G625<br>PIETRAPORZIO<br>CN<br>G626<br>PIETRAROJA<br>BN<br>G627<br>PIETRARUBBIA<br>PU<br>G628<br>PIETRASANTA<br>LU<br>G629<br>PIETRASTORNINA<br>AV<br>G630<br>PIETRAVAIRANO<br>CE<br>G631<br>PIETRELCINA<br>BN<br>G632<br>PIEVE DI TECO<br>IM<br>G634<br>PIEVE EMANUELE<br>MI<br>G635<br>PIEVE ALBIGNOLA<br>PV<br>G636<br>PIEVE A NIEVOLE<br>PT<br>G639<br>PIEVE DEL CAIRO<br>PV<br>G642<br>PIEVE DI CADORE<br>BL<br>G643<br>PIEVE DI CENTO<br>BO<br>G645<br>PIEVE DI SOLIGO<br>TV<br>G646<br>PIEVE LIGURE<br>GE<br>G647<br>PIEVE D'OLMI<br>CR<br>G648<br>PIEVE FOSCIANA<br>LU<br>G649<br>PIEVEPELAGO<br>MO<br>G650<br>PIEVE PORTO MORONE<br>PV<br>G651<br>PIEVE SAN GIACOMO<br>CR<br>G653<br>PIEVE SANTO STEFANO<br>AR<br>G656<br>PIEVE TESINO<br>TN<br>G657<br>PIEVE TORINA<br>MC<br>G658<br>PIEVE VERGONTE<br>VB<br>G659<br>PIGLIO<br>FR<br>G660<br>PIGNA<br>IM<br>G661<br>PIGNATARO MAGGIORE<br>CE<br>G662<br>PIGNATARO INTERAMNA<br>FR<br>G663<br>PIGNOLA<br>PZ<br>G664<br>PIGNONE<br>SP<br>G665<br>PIGRA<br>CO<br>G666<br>PILA<br>VC<br>G669<br>PIMENTEL<br>SU<br>G670<br>PIMONTE<br>NA<br>G671<br>PINAROLO PO<br>PV<br>G672<br>PINASCA<br>TO<br>G673<br>PINCARA<br>RO<br>G674<br>PINEROLO<br>TO<br>G676<br>PINO D'ASTI<br>AT<br>G678<br>PINO TORINESE<br>TO<br>G680<br>PINZANO AL TAGLIAMENTO<br>PN<br>G681<br>PINZOLO<br>TN<br>G682<br>PIOBBICO<br>PU<br>G683<br>PIOBESI D'ALBA<br>CN<br>G684<br>PIOBESI TORINESE<br>TO<br>G685<br>PIODE<br>VC<br>G686<br>PIOLTELLO<br>MI<br>G687<br>PIOMBINO<br>LI<br>G688<br>PIOMBINO DESE<br>PD<br>G690<br>PIORACO<br>MC<br>G691<br>PIOSSASCO<br>TO<br>G692<br>PIOVA' MASSAIA<br>AT<br>G693<br>PIOVE DI SACCO<br>PD<br>G694<br>PIOVENE ROCCHETTE<br>VI<br>G696<br>PIOZZANO<br>PC<br>G697<br>PIOZZO<br>CN<br>G698<br>PRIVERNO<br>LT<br>G699<br>PIRAINO<br>ME<br>G702<br>PISA<br>PI<br>G703<br>PISANO<br>NO<br>G704<br>PISONIANO<br>RM<br>G705<br>PISCINA<br>TO<br>G707<br>PISCIOTTA<br>SA<br>G710<br>PISOGNE<br>BS<br>G712<br>PISTICCI<br>MT<br>G713<br>PISTOIA<br>PT<br>G716<br>PITIGLIANO<br>GR<br>G717<br>PIUBEGA<br>MN<br>G718<br>PIURO<br>SO<br>G719<br>PIVERONE<br>TO<br>G720<br>PIZZALE<br>PV<br>G721<br>PIZZIGHETTONE<br>CR<br>G722<br>PIZZO<br>VV<br>G724<br>PIZZOFERRATO<br>CH<br>G726<br>PIZZOLI<br>AQ<br>G727<br>PIZZONE<br>IS<br>G728<br>PIZZONI<br>VV<br>G729<br>PLACANICA<br>RC<br>G733<br>PLATACI<br>CS<br>G734<br>PLATANIA<br>CZ<br>G735<br>PLATI'<br>RC<br>G736<br>TAIPANA<br>UD<br>G737<br>PLESIO<br>CO<br>G740<br>PLOAGHE<br>SS<br>G741<br>PLODIO<br>SV<br>G742<br>POCAPAGLIA<br>CN<br>G743<br>POCENIA<br>UD<br>G746<br>PODENZANA<br>MS|G747<br>PODENZANO<br>PC<br>G749<br>POFI<br>FR<br>G751<br>POGGIARDO<br>LE<br>G752<br>POGGIBONSI<br>SI<br>G753<br>POGGIO RUSCO<br>MN<br>G754<br>POGGIO A CAIANO<br>PO<br>G756<br>POGGIO BUSTONE<br>RI<br>G757<br>POGGIO CATINO<br>RI<br>G758<br>POGGIODOMO<br>PG<br>G760<br>POGGIOFIORITO<br>CH<br>G761<br>POGGIO IMPERIALE<br>FG<br>G762<br>POGGIOMARINO<br>NA<br>G763<br>POGGIO MIRTETO<br>RI<br>G764<br>POGGIO MOIANO<br>RI<br>G765<br>POGGIO NATIVO<br>RI<br>G766<br>POGGIO PICENZE<br>AQ<br>G767<br>POGGIOREALE<br>TP<br>G768<br>POGGIO RENATICO<br>FE<br>G769<br>POGGIORSINI<br>BA<br>G770<br>POGGIO SAN LORENZO<br>RI<br>G771<br>POGGIO SAN MARCELLO<br>AN<br>G772<br>POGLIANO MILANESE<br>MI<br>G773<br>POGNANA LARIO<br>CO<br>G774<br>POGNANO<br>BG<br>G775<br>POGNO<br>NO<br>G776<br>POJANA MAGGIORE<br>VI<br>G777<br>POIRINO<br>TO<br>G779<br>POLAVENO<br>BS<br>G780<br>POLCENIGO<br>PN<br>G782<br>POLESELLA<br>RO<br>G784<br>POLI<br>RM<br>G785<br>POLIA<br>VV<br>G786<br>POLICORO<br>MT<br>G787<br>POLIGNANO A MARE<br>BA<br>G788<br>SAN PIETRO IN CERRO<br>PC<br>G789<br>POLINAGO<br>MO<br>G790<br>POLINO<br>TR<br>G791<br>POLISTENA<br>RC<br>G792<br>POLIZZI GENEROSA<br>PA<br>G793<br>POLLA<br>SA<br>G794<br>POLLEIN<br>AO<br>G795<br>POLLENA TROCCHIA<br>NA<br>G796<br>POLLICA<br>SA<br>G797<br>POLLINA<br>PA<br>G798<br>POLLONE<br>BI<br>G799<br>POLLUTRI<br>CH<br>G800<br>POLONGHERA<br>CN<br>G801<br>POLPENAZZE DEL GARDA<br>BS<br>G802<br>POLVERARA<br>PD<br>G803<br>POLVERIGI<br>AN<br>G804<br>POMARANCE<br>PI<br>G805<br>POMARETTO<br>TO<br>G806<br>POMARICO<br>MT<br>G807<br>POMARO MONFERRATO<br>AL<br>G808<br>POMAROLO<br>TN<br>G809<br>POMBIA<br>NO<br>G811<br>POMEZIA<br>RM<br>G812<br>POMIGLIANO D'ARCO<br>NA<br>G813<br>POMPEI<br>NA<br>G814<br>POMPEIANA<br>IM<br>G815<br>POMPIANO<br>BS<br>G816<br>POMPONESCO<br>MN<br>G817<br>POMPU<br>OR<br>G818<br>PONCARALE<br>BS<br>G820<br>PONDERANO<br>BI<br>G821<br>PONNA<br>CO<br>G822<br>PONSACCO<br>PI<br>G823<br>PONSO<br>PD<br>G825<br>PONTASSIEVE<br>FI<br>G826<br>PONT CANAVESE<br>TO<br>G827<br>PONTE<br>BN<br>G829<br>PONTE IN VALTELLINA<br>SO<br>G830<br>PONTE GARDENA .WAIDBRUCK.<br>BZ<br>G831<br>PONTEBBA<br>UD<br>G833<br>PONTE BUGGIANESE<br>PT<br>G834<br>PONTECAGNANO FAIANO<br>SA<br>G836<br>PONTECCHIO POLESINE<br>RO<br>G837<br>PONTECHIANALE<br>CN<br>G838<br>PONTECORVO<br>FR<br>G839<br>PONTECURONE<br>AL<br>G840<br>PONTEDASSIO<br>IM<br>G842<br>PONTE DELL'OLIO<br>PC<br>G843<br>PONTEDERA<br>PI<br>G844<br>PONTE DI LEGNO<br>BS<br>G846<br>PONTE DI PIAVE<br>TV<br>G847<br>PONTE LAMBRO<br>CO<br>G848<br>PONTELANDOLFO<br>BN<br>G849<br>PONTELATONE<br>CE<br>G850<br>PONTELONGO<br>PD<br>G851<br>PONTE NIZZA<br>PV<br>G852<br>PONTENURE<br>PC<br>G853<br>PONTERANICA<br>BG<br>G854<br>PONT-SAINT-MARTIN<br>AO<br>G855<br>PONTE SAN NICOLO'<br>PD<br>G856<br>PONTE SAN PIETRO<br>BG<br>G858<br>PONTESTURA<br>AL<br>G859<br>PONTEVICO<br>BS<br>G860<br>PONTEY<br>AO<br>G861<br>PONTI<br>AL<br>G862<br>PONTI SUL MINCIO<br>MN<br>G864<br>PONTIDA<br>BG<br>G865<br>PONTINIA<br>LT<br>G866<br>PONTINVREA<br>SV<br>G867<br>PONTIROLO NUOVO<br>BG<br>G869<br>PONTOGLIO<br>BS<br>G870<br>PONTREMOLI<br>MS<br>G871<br>PONZA<br>LT<br>G872<br>PONZANO MONFERRATO<br>AL<br>G873<br>PONZANO DI FERMO<br>FM<br>G874<br>PONZANO ROMANO<br>RM|G875<br>PONZANO VENETO<br>TV<br>G877<br>PONZONE<br>AL<br>G878<br>POPOLI<br>PE<br>G879<br>POPPI<br>AR<br>G881<br>PORANO<br>TR<br>G882<br>PORCARI<br>LU<br>G886<br>PORCIA<br>PN<br>G887<br>STELLA CILENTO<br>SA<br>G888<br>PORDENONE<br>PN<br>G889<br>PORLEZZA<br>CO<br>G890<br>PORNASSIO<br>IM<br>G891<br>PORPETTO<br>UD<br>G894<br>PORTACOMARO<br>AT<br>G895<br>PORTALBERA<br>PV<br>G900<br>PORTE<br>TO<br>G902<br>PORTICI<br>NA<br>G903<br>PORTICO DI CASERTA<br>CE<br>G904<br>PORTICO E SAN BENEDETTO<br>FC<br>G905<br>PORTIGLIOLA<br>RC<br>G906<br>PORTO CERESIO<br>VA<br>G907<br>PORTO VALTRAVAGLIA<br>VA<br>G909<br>PORTOBUFFOLE'<br>TV<br>G910<br>PORTOCANNONE<br>CB<br>G912<br>PORTOFERRAIO<br>LI<br>G913<br>PORTOFINO<br>GE<br>G914<br>PORTOGRUARO<br>VE<br>G916<br>PORTOMAGGIORE<br>FE<br>G917<br>PORTO MANTOVANO<br>MN<br>G919<br>PORTO RECANATI<br>MC<br>G920<br>PORTO SAN GIORGIO<br>FM<br>G921<br>PORTO SANT'ELPIDIO<br>FM<br>G922<br>PORTOSCUSO<br>SU<br>G923<br>PORTO TOLLE<br>RO<br>G924<br>PORTO TORRES<br>SS<br>G925<br>PORTOVENERE<br>SP<br>G926<br>PORTO VIRO<br>RO<br>G927<br>PORTULA<br>BI<br>G929<br>POSADA<br>NU<br>G931<br>POSINA<br>VI<br>G932<br>POSITANO<br>SA<br>G933<br>POSSAGNO<br>TV<br>G934<br>POSTA<br>RI<br>G935<br>POSTA FIBRENO<br>FR<br>G936<br>POSTAL .BURGSTALL.<br>BZ<br>G937<br>POSTALESIO<br>SO<br>G939<br>POSTIGLIONE<br>SA<br>G940<br>POSTUA<br>VC<br>G942<br>POTENZA<br>PZ<br>G943<br>POVE DEL GRAPPA<br>VI<br>G944<br>POVEGLIANO<br>TV<br>G945<br>POVEGLIANO VERONESE<br>VR<br>G947<br>POVIGLIO<br>RE<br>G949<br>POVOLETTO<br>UD<br>G951<br>POZZAGLIA SABINA<br>RI<br>G953<br>POZZALLO<br>RG<br>G954<br>POZZILLI<br>IS<br>G955<br>POZZO D'ADDA<br>MI<br>G957<br>POZZOLEONE<br>VI<br>G959<br>POZZOLENGO<br>BS<br>G960<br>POZZOL GROPPO<br>AL<br>G961<br>POZZOLO FORMIGARO<br>AL<br>G962<br>POZZOMAGGIORE<br>SS<br>G963<br>POZZONOVO<br>PD<br>G964<br>POZZUOLI<br>NA<br>G965<br>POZZUOLO MARTESANA<br>MI<br>G966<br>POZZUOLO DEL FRIULI<br>UD<br>G968<br>PRADALUNGA<br>BG<br>G969<br>PRADAMANO<br>UD<br>G970<br>PRADLEVES<br>CN<br>G972<br>SASSO MARCONI<br>BO<br>G973<br>PRAGELATO<br>TO<br>G974<br>PRAY<br>BI<br>G975<br>PRAIA A MARE<br>CS<br>G976<br>PRAIANO<br>SA<br>G977<br>PRALBOINO<br>BS<br>G978<br>PRALI<br>TO<br>G979<br>PRALORMO<br>TO<br>G980<br>PRALUNGO<br>BI<br>G981<br>PRAMAGGIORE<br>VE<br>G982<br>PRAMOLLO<br>TO<br>G985<br>PRAROLO<br>VC<br>G986<br>PRAROSTINO<br>TO<br>G987<br>PRASCO<br>AL<br>G988<br>PRASCORSANO<br>TO<br>G990<br>PRATA DI PRINCIPATO ULTRA<br>AV<br>G991<br>PRATA SANNITA<br>CE<br>G992<br>PRATA D'ANSIDONIA<br>AQ<br>G993<br>PRATA CAMPORTACCIO<br>SO<br>G994<br>PRATA DI PORDENONE<br>PN<br>G995<br>PRATELLA<br>CE<br>G997<br>PRATIGLIONE<br>TO<br>G999<br>PRATO<br>PO<br>H001<br>PRATO SESIA<br>NO<br>H002<br>PRATO CARNICO<br>UD<br>H004<br>PRATO ALLO STELVIO .PRAD AM STILFSER-<br>JOCH. BZ<br>H006<br>PRATOLA SERRA<br>AV<br>H007<br>PRATOLA PELIGNA<br>AQ<br>H010<br>PRAVISDOMINI<br>PN<br>H011<br>PRAZZO<br>CN<br>H013<br>SAMO<br>RC<br>H014<br>PRECENICCO<br>UD<br>H015<br>PRECI<br>PG<br>H017<br>PREDAPPIO<br>FC<br>H018<br>PREDAZZO<br>TN<br>H019<br>PREDOI .PRETTAU.<br>BZ<br>H020<br>PREDORE<br>BG<br>H021<br>PREDOSA<br>AL<br>H022<br>PREGANZIOL<br>TV<br>H026<br>PREGNANA MILANESE<br>MI|H027<br>PRELA'<br>IM<br>H028<br>PREMANA<br>LC<br>H029<br>PREMARIACCO<br>UD<br>H030<br>PREMENO<br>VB<br>H033<br>PREMIA<br>VB<br>H034<br>PREMILCUORE<br>FC<br>H036<br>PREMOLO<br>BG<br>H037<br>PREMOSELLO-CHIOVENDA<br>VB<br>H038<br>PREONE<br>UD<br>H040<br>PREPOTTO<br>UD<br>H042<br>PRE'-SAINT-DIDIER<br>AO<br>H043<br>PRESEGLIE<br>BS<br>H045<br>PRESENZANO<br>CE<br>H046<br>PRESEZZO<br>BG<br>H048<br>PRESSANA<br>VR<br>H052<br>PRETORO<br>CH<br>H055<br>PREVALLE<br>BS<br>H056<br>PREZZA<br>AQ<br>H059<br>PRIERO<br>CN<br>H061<br>PRIGNANO SULLA SECCHIA<br>MO<br>H062<br>PRIGNANO CILENTO<br>SA<br>H063<br>PRIMALUNA<br>LC<br>H068<br>PRIOCCA<br>CN<br>H069<br>PRIOLA<br>CN<br>H070<br>PRIZZI<br>PA<br>H071<br>PROCENO<br>VT<br>H072<br>PROCIDA<br>NA<br>H073<br>PROPATA<br>GE<br>H074<br>PROSERPIO<br>CO<br>H076<br>PROSSEDI<br>LT<br>H077<br>PROVAGLIO VAL SABBIA<br>BS<br>H078<br>PROVAGLIO D'ISEO<br>BS<br>H081<br>PROVES .PROVEIS.<br>BZ<br>H083<br>PROVVIDENTI<br>CB<br>H085<br>PRUNETTO<br>CN<br>H086<br>PUEGNAGO DEL GARDA<br>BS<br>H087<br>PUGLIANELLO<br>BN<br>H088<br>PULA<br>CA<br>H089<br>PULFERO<br>UD<br>H090<br>PULSANO<br>TA<br>H091<br>PUMENENGO<br>BG<br>H094<br>PUSIANO<br>CO<br>H095<br>PUTIFIGARI<br>SS<br>H096<br>PUTIGNANO<br>BA<br>H097<br>QUADRELLE<br>AV<br>H098<br>QUADRI<br>CH<br>H100<br>QUAGLIUZZO<br>TO<br>H101<br>QUALIANO<br>NA<br>H102<br>QUARANTI<br>AT<br>H104<br>QUARGNENTO<br>AL<br>H106<br>QUARNA SOPRA<br>VB<br>H107<br>QUARNA SOTTO<br>VB<br>H108<br>QUARONA<br>VC<br>H109<br>QUARRATA<br>PT<br>H110<br>QUART<br>AO<br>H114<br>QUARTO<br>NA<br>H117<br>QUARTO D'ALTINO<br>VE<br>H118<br>QUARTU SANT'ELENA<br>CA<br>H119<br>QUARTUCCIU<br>CA<br>H120<br>QUASSOLO<br>TO<br>H121<br>QUATTORDIO<br>AL<br>H122<br>QUATTRO CASTELLA<br>RE<br>H126<br>QUILIANO<br>SV<br>H127<br>QUINCINETTO<br>TO<br>H128<br>QUINDICI<br>AV<br>H129<br>QUINGENTOLE<br>MN<br>H130<br>QUINTANO<br>CR<br>H131<br>QUINTO DI TREVISO<br>TV<br>H132<br>QUINTO VERCELLESE<br>VC<br>H134<br>QUINTO VICENTINO<br>VI<br>H140<br>QUINZANO D'OGLIO<br>BS<br>H143<br>QUISTELLO<br>MN<br>H146<br>RABBI<br>TN<br>H147<br>RACALE<br>LE<br>H148<br>RACALMUTO<br>AG<br>H150<br>RACCONIGI<br>CN<br>H151<br>RACCUJA<br>ME<br>H152<br>RACINES .RATSCHINGS.<br>BZ<br>H153<br>RADDA IN CHIANTI<br>SI<br>H154<br>RADDUSA<br>CT<br>H156<br>RADICOFANI<br>SI<br>H157<br>RADICONDOLI<br>SI<br>H159<br>RAFFADALI<br>AG<br>H161<br>RAGOGNA<br>UD<br>H163<br>RAGUSA<br>RG<br>H165<br>RUVIANO<br>CE<br>H166<br>RAIANO<br>AQ<br>H168<br>RAMACCA<br>CT<br>H173<br>RANCIO VALCUVIA<br>VA<br>H174<br>RANCO<br>VA<br>H175<br>RANDAZZO<br>CT<br>H176<br>RANICA<br>BG<br>H177<br>RANZANICO<br>BG<br>H180<br>RANZO<br>IM<br>H182<br>RAPAGNANO<br>FM<br>H183<br>RAPALLO<br>GE<br>H184<br>RAPINO<br>CH<br>H185<br>RAPOLANO TERME<br>SI<br>H186<br>RAPOLLA<br>PZ<br>H187<br>RAPONE<br>PZ<br>H188<br>RASSA<br>VC<br>H189<br>RASUN ANTERSELVA .RASEN ANTHOLZ. BZ<br>H192<br>RASURA<br>SO<br>H194<br>RAVANUSA<br>AG<br>H195<br>RAVARINO<br>MO<br>H196<br>RAVASCLETTO<br>UD<br>H198<br>RAVELLO<br>SA<br>H199<br>RAVENNA<br>RA<br>H200<br>RAVEO<br>UD<br>H202<br>RAVISCANINA<br>CE|
@@ -12803,6 +13511,8 @@ MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
          - X 
+
+
 
 
 
@@ -12820,6 +13530,8 @@ MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
 
+
+
 |C CO OD M. . COMUNE PROV.|C CO OD M. . COMUNE PROV.|C CO OD M. . COMUNE PROV.|C CO OD M. . COMUNE PROV.|C CO OD M. . COMUNE PROV.|
 |---|---|---|---|---|
 |H917<br>SAN GIOVANNI INCARICO<br>FR<br>H918<br>SAN GIOVANNI IN CROCE<br>CR<br>H919<br>SAN GIOVANNI IN FIORE<br>CS<br>H920<br>SAN GIOVANNI IN GALDO<br>CB<br>H921<br>SAN GIOVANNI IN MARIGNANO<br>RN<br>H922<br>SAN GIOVANNI LA PUNTA<br>CT<br>H923<br>SAN GIOVANNI LIPIONI<br>CH<br>H924<br>SAN GIOVANNI LUPATOTO<br>VR<br>H926<br>SAN GIOVANNI ROTONDO<br>FG<br>H928<br>SAN GIULIANO DEL SANNIO<br>CB<br>H929<br>SAN GIULIANO DI PUGLIA<br>CB<br>H930<br>SAN GIULIANO MILANESE<br>MI<br>H931<br>SAN GIUSEPPE VESUVIANO<br>NA<br>H933<br>SAN GIUSEPPE JATO<br>PA<br>H935<br>SAN GIUSTINO<br>PG<br>H936<br>SAN GIUSTO CANAVESE<br>TO<br>H937<br>SAN GODENZO<br>FI<br>H938<br>SAN GREGORIO NELLE ALPI<br>BL<br>H939<br>SAN GREGORIO MATESE<br>CE<br>H940<br>SAN GREGORIO DI CATANIA<br>CT<br>H941<br>SAN GREGORIO D'IPPONA<br>VV<br>H942<br>SAN GREGORIO DA SASSOLA<br>RM<br>H943<br>SAN GREGORIO MAGNO<br>SA<br>H944<br>SANGUINETTO<br>VR<br>H945<br>SAN LAZZARO DI SAVENA<br>BO<br>H949<br>SAN LEO<br>RN<br>H951<br>SAN LEONARDO<br>UD<br>H952<br>SAN LEONARDO IN PASSIRIA<br>.ST LEONHARD IN PAS.<br>BZ<br>H953<br>SAN LEUCIO DEL SANNIO<br>BN<br>H955<br>SAN LORENZELLO<br>BN<br>H956<br>SAN LORENZO DI SEBATO<br>.ST LORENZEN.<br>BZ<br>H957<br>SAN LORENZO AL MARE<br>IM<br>H958<br>SAN LORENZO IN CAMPO<br>PU<br>H959<br>SAN LORENZO<br>RC<br>H961<br>SAN LORENZO BELLIZZI<br>CS<br>H962<br>SAN LORENZO DEL VALLO<br>CS<br>H964<br>SAN LORENZO ISONTINO<br>GO<br>H967<br>SAN LORENZO MAGGIORE<br>BN<br>H969<br>SAN LORENZO NUOVO<br>VT<br>H970<br>SAN LUCA<br>RC<br>H971<br>SAN LUCIDO<br>CS<br>H973<br>SAN LUPO<br>BN<br>H974<br>SANLURI<br>SU<br>H975<br>SAN MANGO SUL CALORE<br>AV<br>H976<br>SAN MANGO D'AQUINO<br>CZ<br>H977<br>SAN MANGO PIEMONTE<br>SA<br>H978<br>SAN MARCELLINO<br>CE<br>H979<br>SAN MARCELLO<br>AN<br>H981<br>SAN MARCO ARGENTANO<br>CS<br>H982<br>SAN MARCO D'ALUNZIO<br>ME<br>H984<br>SAN MARCO DEI CAVOTI<br>BN<br>H985<br>SAN MARCO IN LAMIS<br>FG<br>H986<br>SAN MARCO LA CATOLA<br>FG<br>H987<br>SAN MARTINO ALFIERI<br>AT<br>H988<br>SAN MARTINO IN BADIA<br>.ST MARTIN IN THURN.<br>BZ<br>H989<br>SAN MARTINO IN PASSIRIA<br>.ST MARTIN IN PASSEI.<br>BZ<br>H990<br>SAN MARTINO IN PENSILIS<br>CB<br>H991<br>SAN MARTINO SULLA MARRUCINA<br>CH<br>H992<br>SAN MARTINO DI FINITA<br>CS<br>H994<br>SAN MARTINO D'AGRI<br>PZ<br>H996<br>SAN MARTINO DI VENEZZE<br>RO<br>H997<br>SAN MARTINO CANAVESE<br>TO<br>H999<br>SAN MARTINO AL TAGLIAMENTO<br>PN<br>I002<br>SAN MARTINO SANNITA<br>BN<br>I003<br>SAN MARTINO BUON ALBERGO<br>VR<br>I005<br>SAN MARTINO DALL'ARGINE<br>MN<br>I007<br>SAN MARTINO DEL LAGO<br>CR<br>I008<br>SAN MARTINO DI LUPARI<br>PD<br>I011<br>SAN MARTINO IN RIO<br>RE<br>I012<br>SAN MARTINO IN STRADA<br>LO<br>I014<br>SAN MARTINO SICCOMARIO<br>PV<br>I016<br>SAN MARTINO VALLE CAUDINA<br>AV<br>I017<br>SAN MARZANO OLIVETO<br>AT<br>I018<br>SAN MARZANO DI SAN GIUSEPPE<br>TA<br>I019<br>SAN MARZANO SUL SARNO<br>SA<br>I023<br>SAN MASSIMO<br>CB<br>I024<br>SAN MAURIZIO CANAVESE<br>TO<br>I025<br>SAN MAURIZIO D'OPAGLIO<br>NO<br>I026<br>SAN MAURO MARCHESATO<br>KR<br>I027<br>SAN MAURO PASCOLI<br>FC<br>I028<br>SAN MAURO CASTELVERDE<br>PA<br>I029<br>SAN MAURO FORTE<br>MT<br>I030<br>SAN MAURO TORINESE<br>TO<br>I031<br>SAN MAURO CILENTO<br>SA<br>I032<br>SAN MAURO LA BRUCA<br>SA<br>I034<br>SAN MICHELE DI SERINO<br>AV<br>I035<br>SAN MICHELE DI GANZARIA<br>CT<br>I037<br>SAN MICHELE MONDOVI'<br>CN<br>I040<br>SAN MICHELE AL TAGLIAMENTO<br>VE<br>I042<br>SAN MICHELE ALL'ADIGE<br>TN<br>I045<br>SAN MICHELE SALENTINO<br>BR<br>I046<br>SAN MINIATO<br>PI<br>I048<br>SANNAZZARO DE' BURGONDI<br>PV<br>I049<br>SAN NAZZARO<br>BN<br>I051<br>SAN NAZZARO VAL CAVARGNA<br>CO<br>I052<br>SAN NAZZARO SESIA<br>NO<br>I053<br>SANNICANDRO DI BARI<br>BA<br>I054<br>SAN NICANDRO GARGANICO<br>FG<br>I056<br>SAN NICOLA LA STRADA<br>CE<br>I057<br>SAN NICOLA DELL'ALTO<br>KR<br>I058<br>SAN NICOLA DA CRISSA<br>VV<br>I059<br>SANNICOLA<br>LE<br>I060<br>SAN NICOLA ARCELLA<br>CS<br>I061<br>SAN NICOLA BARONIA<br>AV<br>I062<br>SAN NICOLA MANFREDI<br>BN<br>I063<br>SAN NICOLO' DI COMELICO<br>BL|I065<br>SAN PANCRAZIO .ST PANKRAZ.<br>BZ<br>I066<br>SAN PANCRAZIO SALENTINO<br>BR<br>I071<br>SAN PAOLO DI JESI<br>AN<br>I072<br>SAN PAOLO DI CIVITATE<br>FG<br>I073<br>SAN PAOLO BEL SITO<br>NA<br>I076<br>SAN PAOLO SOLBRITO<br>AT<br>I079<br>SAN PELLEGRINO TERME<br>BG<br>I082<br>SAN PIER D'ISONZO<br>GO<br>I084<br>SAN PIER NICETO<br>ME<br>I086<br>SAN PIERO PATTI<br>ME<br>I088<br>SAN PIETRO DI CADORE<br>BL<br>I089<br>SAN PIETRO AL TANAGRO<br>SA<br>I090<br>SAN PIETRO VAL LEMINA<br>TO<br>I092<br>SAN PIETRO AL NATISONE<br>UD<br>I093<br>SAN PIETRO A MAIDA<br>CZ<br>I095<br>SAN PIETRO APOSTOLO<br>CZ<br>I096<br>SAN PIETRO AVELLANA<br>IS<br>I098<br>SAN PIETRO CLARENZA<br>CT<br>I102<br>SAN PIETRO DI CARIDA'<br>RC<br>I103<br>SAN PIETRO DI FELETTO<br>TV<br>I105<br>SAN PIETRO DI MORUBIO<br>VR<br>I107<br>SAN PIETRO IN GU<br>PD<br>I108<br>SAN PIETRO IN AMANTEA<br>CS<br>I109<br>SAN PIETRO IN CARIANO<br>VR<br>I110<br>SAN PIETRO IN CASALE<br>BO<br>I113<br>SAN PIETRO INFINE<br>CE<br>I114<br>SAN PIETRO IN GUARANO<br>CS<br>I115<br>SAN PIETRO IN LAMA<br>LE<br>I116<br>SAN PIETRO MOSEZZO<br>NO<br>I117<br>SAN PIETRO MUSSOLINO<br>VI<br>I118<br>VILLA SAN PIETRO<br>CA<br>I119<br>SAN PIETRO VERNOTICO<br>BR<br>I120<br>SAN PIETRO VIMINARIO<br>PD<br>I121<br>SAN PIO DELLE CAMERE<br>AQ<br>I122<br>SAN POLO MATESE<br>CB<br>I123<br>SAN POLO D'ENZA<br>RE<br>I124<br>SAN POLO DI PIAVE<br>TV<br>I125<br>SAN POLO DEI CAVALIERI<br>RM<br>I126<br>SAN PONSO<br>TO<br>I128<br>SAN POSSIDONIO<br>MO<br>I129<br>SAN POTITO ULTRA<br>AV<br>I130<br>SAN POTITO SANNITICO<br>CE<br>I131<br>SAN PRISCO<br>CE<br>I132<br>SAN PROCOPIO<br>RC<br>I133<br>SAN PROSPERO<br>MO<br>I135<br>SAN QUIRICO D'ORCIA<br>SI<br>I136<br>SAN QUIRINO<br>PN<br>I137<br>SAN RAFFAELE CIMENA<br>TO<br>I138<br>SANREMO<br>IM<br>I139<br>SAN ROBERTO<br>RC<br>I140<br>SAN ROCCO AL PORTO<br>LO<br>I142<br>SAN ROMANO IN GARFAGNANA<br>LU<br>I143<br>SAN RUFO<br>SA<br>I144<br>SAN SALVATORE MONFERRATO<br>AL<br>I145<br>SAN SALVATORE TELESINO<br>BN<br>I147<br>SAN SALVATORE DI FITALIA<br>ME<br>I148<br>SAN SALVO<br>CH<br>I150<br>SAN SEBASTIANO CURONE<br>AL<br>I151<br>SAN SEBASTIANO AL VESUVIO<br>NA<br>I152<br>SAN SEBASTIANO DA PO<br>TO<br>I153<br>SAN SECONDO PARMENSE<br>PR<br>I154<br>SAN SECONDO DI PINEROLO<br>TO<br>I155<br>SANSEPOLCRO<br>AR<br>I156<br>SAN SEVERINO MARCHE<br>MC<br>I157<br>SAN SEVERINO LUCANO<br>PZ<br>I158<br>SAN SEVERO<br>FG<br>I162<br>SAN SIRO<br>CO<br>I163<br>SAN SOSSIO BARONIA<br>AV<br>I164<br>SAN SOSTENE<br>CZ<br>I165<br>SAN SOSTI<br>CS<br>I166<br>SAN SPERATE<br>SU<br>I168<br>SANTA BRIGIDA<br>BG<br>I169<br>SANTA CATERINA VILLARMOSA<br>CL<br>I170<br>SANTA CATERINA DELLO IONIO<br>CZ<br>I171<br>SANTA CATERINA ALBANESE<br>CS<br>I172<br>SANTA CESAREA TERME<br>LE<br>I173<br>SANTA CRISTINA VALGARDENA<br>.ST CHRISTINA IN G.<br>BZ<br>I174<br>SANTA CRISTINA GELA<br>PA<br>I175<br>SANTA CRISTINA E BISSONE<br>PV<br>I176<br>SANTA CRISTINA D'ASPROMONTE<br>RC<br>I177<br>SANTA CROCE SULL'ARNO<br>PI<br>I178<br>SANTA CROCE CAMERINA<br>RG<br>I179<br>SANTA CROCE DEL SANNIO<br>BN<br>I181<br>SANTA CROCE DI MAGLIANO<br>CB<br>I182<br>SANTADI<br>SU<br>I183<br>SANTA DOMENICA TALAO<br>CS<br>I184<br>SANTA DOMENICA VITTORIA<br>ME<br>I185<br>SANTA ELISABETTA<br>AG<br>I187<br>SANTA FIORA<br>GR<br>I188<br>SANTA FLAVIA<br>PA<br>I189<br>SANT'AGAPITO<br>IS<br>I190<br>SANT'AGATA FOSSILI<br>AL<br>I191<br>SANT'AGATA BOLOGNESE<br>BO<br>I192<br>SANT'AGATA DI ESARO<br>CS<br>I193<br>SANT'AGATA DI PUGLIA<br>FG<br>I196<br>SANT'AGATA SUL SANTERNO<br>RA<br>I197<br>SANT'AGATA DE' GOTI<br>BN<br>I198<br>SANT'AGATA DEL BIANCO<br>RC<br>I199<br>SANT'AGATA DI MILITELLO<br>ME<br>I201<br>SANT'AGATA FELTRIA<br>RN<br>I202<br>SANT'AGATA LI BATTIATI<br>CT<br>I203<br>SANTA GIULETTA<br>PV<br>I205<br>SANTA GIUSTA<br>OR<br>I206<br>SANTA GIUSTINA<br>BL<br>I207<br>SANTA GIUSTINA IN COLLE<br>PD<br>I208<br>SANT'AGNELLO<br>NA<br>I210<br>SANT'ALBANO STURA<br>CN<br>I213<br>SANT'ALESSIO CON VIALONE<br>PV<br>I214<br>SANT'ALESSIO IN ASPROMONTE<br>RC|I215<br>SANT'ALESSIO SICULO<br>ME<br>I216<br>SANT'ALFIO<br>CT<br>I217<br>SANTA LUCE<br>PI<br>I219<br>SANTA LUCIA DI SERINO<br>AV<br>I220<br>SANTA LUCIA DEL MELA<br>ME<br>I221<br>SANTA LUCIA DI PIAVE<br>TV<br>I224<br>SANTA MARGHERITA DI BELICE<br>AG<br>I225<br>SANTA MARGHERITA LIGURE<br>GE<br>I230<br>SANTA MARGHERITA DI STAFFORA<br>PV<br>I232<br>SANTA MARIA A MONTE<br>PI<br>I233<br>SANTA MARIA A VICO<br>CE<br>I234<br>SANTA MARIA CAPUA VETERE<br>CE<br>I236<br>TRAVACO' SICCOMARIO<br>PV<br>I237<br>SANTA MARIA DELLA VERSA<br>PV<br>I238<br>SANTA MARIA DEL MOLISE<br>IS<br>I240<br>SANTA MARIA DI LICODIA<br>CT<br>I242<br>SANTA MARIA DI SALA<br>VE<br>I243<br>SANTA MARIA HOE'<br>LC<br>I244<br>SANTA MARIA IMBARO<br>CH<br>I247<br>SANTA MARIA LA FOSSA<br>CE<br>I248<br>SANTA MARIA LA LONGA<br>UD<br>I249<br>SANTA MARIA MAGGIORE<br>VB<br>I251<br>SANTA MARIA NUOVA<br>AN<br>I253<br>SANTA MARINA<br>SA<br>I254<br>SANTA MARINA SALINA<br>ME<br>I255<br>SANTA MARINELLA<br>RM<br>I256<br>SANT'AMBROGIO SUL GARIGLIANO<br>FR<br>I258<br>SANT'AMBROGIO DI TORINO<br>TO<br>I259<br>SANT'AMBROGIO DI VALPOLICELLA<br>VR<br>I260<br>SANTOMENNA<br>SA<br>I261<br>SAN TAMMARO<br>CE<br>I262<br>SANT'ANASTASIA<br>NA<br>I263<br>SANT'ANATOLIA DI NARCO<br>PG<br>I264<br>SANT'ANDREA DI CONZA<br>AV<br>I265<br>SANT'ANDREA DEL GARIGLIANO<br>FR<br>I266<br>SANT'ANDREA APOSTOLO DELLO IONIO CZ<br>I271<br>SANT'ANDREA FRIUS<br>SU<br>I273<br>SANT'ANGELO D'ALIFE<br>CE<br>I274<br>SANT'ANGELO LODIGIANO<br>LO<br>I275<br>SANT'ANGELO DI PIOVE DI SACCO<br>PD<br>I276<br>SANT'ANGELO LOMELLINA<br>PV<br>I277<br>SANT'ANGELO A CUPOLO<br>BN<br>I278<br>SANT'ANGELO A FASANELLA<br>SA<br>I279<br>SANT'ANGELO ALL'ESCA<br>AV<br>I280<br>SANT'ANGELO A SCALA<br>AV<br>I281<br>SANT'ANGELO DEI LOMBARDI<br>AV<br>I282<br>SANT'ANGELO DEL PESCO<br>IS<br>I283<br>SANT'ANGELO DI BROLO<br>ME<br>I284<br>SANT'ANGELO ROMANO<br>RM<br>I286<br>SANT'ANGELO IN PONTANO<br>MC<br>I287<br>SANT'ANGELO IN VADO<br>PU<br>I288<br>SANT'ANGELO LE FRATTE<br>PZ<br>I289<br>SANT'ANGELO LIMOSANO<br>CB<br>I290<br>SANT'ANGELO MUXARO<br>AG<br>I291<br>SANTA NINFA<br>TP<br>I292<br>SANT'ANNA D'ALFAEDO<br>VR<br>I293<br>SANT'ANTIMO<br>NA<br>I294<br>SANT'ANTIOCO<br>SU<br>I296<br>SANT'ANTONINO DI SUSA<br>TO<br>I298<br>VILLA SANT'ANTONIO<br>OR<br>I300<br>SANT'ANTONIO ABATE<br>NA<br>I301<br>SANTA PAOLINA<br>AV<br>I302<br>SANT'APOLLINARE<br>FR<br>I304<br>SANTARCANGELO DI ROMAGNA<br>RN<br>I305<br>SANT'ARCANGELO<br>PZ<br>I306<br>SANT'ARPINO<br>CE<br>I307<br>SANT'ARSENIO<br>SA<br>I308<br>SANTA SEVERINA<br>KR<br>I309<br>SANTA SOFIA D'EPIRO<br>CS<br>I310<br>SANTA SOFIA<br>FC<br>I311<br>SANTA TERESA DI RIVA<br>ME<br>I312<br>SANTA TERESA GALLURA<br>SS<br>I314<br>SANTA VENERINA<br>CT<br>I315<br>SANTA VITTORIA IN MATENANO<br>FM<br>I316<br>SANTA VITTORIA D'ALBA<br>CN<br>I317<br>SANT'EGIDIO DEL MONTE ALBINO<br>SA<br>I318<br>SANT'EGIDIO ALLA VIBRATA<br>TE<br>I319<br>SANT'ELENA<br>PD<br>I320<br>SANT'ELIA A PIANISI<br>CB<br>I321<br>SANT'ELIA FIUMERAPIDO<br>FR<br>I322<br>VALLEFIORITA<br>CZ<br>I324<br>SANT'ELPIDIO A MARE<br>FM<br>I326<br>SANTE MARIE<br>AQ<br>I327<br>SANTENA<br>TO<br>I328<br>SAN TEODORO<br>ME<br>I329<br>SAN TEODORO<br>SS<br>I330<br>SANTERAMO IN COLLE<br>BA<br>I332<br>SANT'EUFEMIA A MAIELLA<br>PE<br>I333<br>SANT'EUFEMIA D'ASPROMONTE<br>RC<br>I335<br>SANT'EUSANIO DEL SANGRO<br>CH<br>I336<br>SANT'EUSANIO FORCONESE<br>AQ<br>I337<br>SANTHIA'<br>VC<br>I339<br>SANTI COSMA E DAMIANO<br>LT<br>I341<br>SANT'ILARIO DELLO IONIO<br>RC<br>I342<br>SANT'ILARIO D'ENZA<br>RE<br>I344<br>SANT'IPPOLITO<br>PU<br>I346<br>SANT'OLCESE<br>GE<br>I347<br>SAN TOMASO AGORDINO<br>BL<br>I348<br>SANT'OMERO<br>TE<br>I350<br>SANT'ONOFRIO<br>VV<br>I351<br>SANTOPADRE<br>FR<br>I352<br>SANT'ORESTE<br>RM<br>I353<br>SANTORSO<br>VI<br>I354<br>SANT'ORSOLA TERME<br>TN<br>I356<br>SANTO STEFANO QUISQUINA<br>AG<br>I357<br>SANTO STEFANO DEL SOLE<br>AV<br>I359<br>SANTO STEFANO DI ROGLIANO<br>CS<br>I360<br>SANTO STEFANO DI SESSANIO<br>AQ<br>I361<br>SANTO STEFANO TICINO<br>MI<br>I362<br>SANTO STEFANO LODIGIANO<br>LO|I363<br>SANTO STEFANO DI MAGRA<br>SP<br>I364<br>VILLA SANTO STEFANO<br>FR<br>I365<br>SANTO STEFANO AL MARE<br>IM<br>I367<br>SANTO STEFANO BELBO<br>CN<br>I368<br>SANTO STEFANO D'AVETO<br>GE<br>I370<br>SANTO STEFANO DI CAMASTRA<br>ME<br>I371<br>SANTO STEFANO IN ASPROMONTE<br>RC<br>I372<br>SANTO STEFANO ROERO<br>CN<br>I373<br>SAN STINO DI LIVENZA<br>VE<br>I374<br>SANTU LUSSURGIU<br>OR<br>I375<br>SANT'URBANO<br>PD<br>I376<br>SAN VALENTINO IN ABRUZZO CITERIOREPE<br>I377<br>SAN VALENTINO TORIO<br>SA<br>I381<br>SAN VENANZO<br>TR<br>I382<br>SAN VENDEMIANO<br>TV<br>I384<br>SAN VERO MILIS<br>OR<br>I388<br>SAN VINCENZO LA COSTA<br>CS<br>I389<br>SAN VINCENZO VALLE ROVETO<br>AQ<br>I390<br>SAN VINCENZO<br>LI<br>I391<br>SAN VITALIANO<br>NA<br>I392<br>SAN VITO DI CADORE<br>BL<br>I393<br>SAN VITO SULLO IONIO<br>CZ<br>I394<br>SAN VITO CHIETINO<br>CH<br>I396<br>SAN VITO DEI NORMANNI<br>BR<br>I400<br>SAN VITO ROMANO<br>RM<br>I401<br>SAN VITO DI LEGUZZANO<br>VI<br>I402<br>SAN VITO<br>SU<br>I403<br>SAN VITO AL TAGLIAMENTO<br>PN<br>I404<br>SAN VITO AL TORRE<br>UD<br>I405<br>SAN VITO DI FAGAGNA<br>UD<br>I407<br>SAN VITO LO CAPO<br>TP<br>I408<br>SAN VITTORE DEL LAZIO<br>FR<br>I409<br>SAN VITTORE OLONA<br>MI<br>I410<br>SANZA<br>SA<br>I411<br>SANZENO<br>TN<br>I412<br>SAN ZENO NAVIGLIO<br>BS<br>I414<br>SAN ZENO DI MONTAGNA<br>VR<br>I415<br>SAN ZENONE AL LAMBRO<br>MI<br>I416<br>SAN ZENONE AL PO<br>PV<br>I417<br>SAN ZENONE DEGLI EZZELINI<br>TV<br>I418<br>SAONARA<br>PD<br>I420<br>SAPONARA<br>ME<br>I421<br>SAPPADA<br>UD<br>I422<br>SAPRI<br>SA<br>I423<br>SARACENA<br>CS<br>I424<br>SARACINESCO<br>RM<br>I425<br>SARCEDO<br>VI<br>I426<br>SARCONI<br>PZ<br>I428<br>SARDARA<br>SU<br>I429<br>SARDIGLIANO<br>AL<br>I430<br>SAREGO<br>VI<br>I431<br>SARENTINO .SARNTAL.<br>BZ<br>I432<br>SAREZZANO<br>AL<br>I433<br>SAREZZO<br>BS<br>I434<br>SARMATO<br>PC<br>I435<br>SARMEDE<br>TV<br>I436<br>SARNANO<br>MC<br>I437<br>SARNICO<br>BG<br>I438<br>SARNO<br>SA<br>I439<br>SARNONICO<br>TN<br>I441<br>SARONNO<br>VA<br>I442<br>SARRE<br>AO<br>I443<br>SARROCH<br>CA<br>I444<br>SARSINA<br>FC<br>I445<br>SARTEANO<br>SI<br>I447<br>SARTIRANA LOMELLINA<br>PV<br>I448<br>SARULE<br>NU<br>I449<br>SARZANA<br>SP<br>I451<br>SASSANO<br>SA<br>I452<br>SASSARI<br>SS<br>I453<br>SASSELLO<br>SV<br>I454<br>SASSETTA<br>LI<br>I455<br>SASSINORO<br>BN<br>I457<br>SASSO DI CASTALDA<br>PZ<br>I460<br>SASSOFELTRIO<br>PU<br>I461<br>SASSOFERRATO<br>AN<br>I462<br>SASSUOLO<br>MO<br>I463<br>SATRIANO<br>CZ<br>I464<br>SAURIS<br>UD<br>I465<br>SAUZE DI CESANA<br>TO<br>I466<br>SAUZE D'OULX<br>TO<br>I467<br>SAVA<br>TA<br>I468<br>SAVELLI<br>KR<br>I469<br>SAVIANO<br>NA<br>I470<br>SAVIGLIANO<br>CN<br>I471<br>SAVIGNANO IRPINO<br>AV<br>I472<br>SAVIGNANO SUL RUBICONE<br>FC<br>I473<br>SAVIGNANO SUL PANARO<br>MO<br>I475<br>SAVIGNONE<br>GE<br>I476<br>SAVIORE DELL'ADAMELLO<br>BS<br>I477<br>SAVOCA<br>ME<br>I478<br>SAVOGNA<br>UD<br>I479<br>SAVOGNA D'ISONZO<br>GO<br>I480<br>SAVONA<br>SV<br>I482<br>SCAFA<br>PE<br>I483<br>SCAFATI<br>SA<br>I484<br>SCAGNELLO<br>CN<br>I485<br>SCALA COELI<br>CS<br>I486<br>SCALA<br>SA<br>I487<br>SCALDASOLE<br>PV<br>I489<br>SCALEA<br>CS<br>I490<br>SCALENGHE<br>TO<br>I492<br>SCALETTA ZANCLEA<br>ME<br>I493<br>SCAMPITELLA<br>AV<br>I494<br>SCANDALE<br>KR<br>I496<br>SCANDIANO<br>RE<br>I497<br>SCANDOLARA RAVARA<br>CR<br>I498<br>SCANDOLARA RIPA D'OGLIO<br>CR<br>I499<br>SCANDRIGLIA<br>RI<br>I501<br>SCANNO<br>AQ|I503<br>SCANO DI MONTIFERRO<br>OR<br>I504<br>SCANSANO<br>GR<br>I506<br>SCANZOROSCIATE<br>BG<br>I507<br>SCAPOLI<br>IS<br>I510<br>SCARLINO<br>GR<br>I511<br>SCARMAGNO<br>TO<br>I512<br>SCARNAFIGI<br>CN<br>I519<br>SCENA .SCHENNA.<br>BZ<br>I520<br>SCERNI<br>CH<br>I522<br>SCHEGGIA E PASCELUPO<br>PG<br>I523<br>SCHEGGINO<br>PG<br>I526<br>SCHIAVI DI ABRUZZO<br>CH<br>I527<br>SCHIAVON<br>VI<br>I529<br>SCHIGNANO<br>CO<br>I530<br>SCHILPARIO<br>BG<br>I531<br>SCHIO<br>VI<br>I532<br>SCHIVENOGLIA<br>MN<br>I533<br>SCIACCA<br>AG<br>I534<br>SCIARA<br>PA<br>I535<br>SCICLI<br>RG<br>I536<br>SCIDO<br>RC<br>I537<br>SCILLA<br>RC<br>I538<br>SCILLATO<br>PA<br>I539<br>SCIOLZE<br>TO<br>I540<br>SCISCIANO<br>NA<br>I541<br>SCLAFANI BAGNI<br>PA<br>I543<br>SCONTRONE<br>AQ<br>I544<br>SCOPA<br>VC<br>I545<br>SCOPELLO<br>VC<br>I546<br>SCOPPITO<br>AQ<br>I548<br>SCORDIA<br>CT<br>I549<br>SCORRANO<br>LE<br>I551<br>SCORZE'<br>VE<br>I553<br>SCURCOLA MARSICANA<br>AQ<br>I554<br>SCURELLE<br>TN<br>I555<br>SCURZOLENGO<br>AT<br>I556<br>SEBORGA<br>IM<br>I558<br>SECINARO<br>AQ<br>I559<br>SECLI'<br>LE<br>I561<br>SECUGNAGO<br>LO<br>I562<br>SEDEGLIANO<br>UD<br>I563<br>SEDICO<br>BL<br>I564<br>SEDILO<br>OR<br>I565<br>SEDINI<br>SS<br>I566<br>SEDRIANO<br>MI<br>I567<br>SEDRINA<br>BG<br>I569<br>SEFRO<br>MC<br>I570<br>SEGARIU<br>SU<br>I571<br>SEGGIANO<br>GR<br>I573<br>SEGNI<br>RM<br>I576<br>SEGONZANO<br>TN<br>I577<br>SEGRATE<br>MI<br>I578<br>SEGUSINO<br>TV<br>I580<br>SELARGIUS<br>CA<br>I581<br>SELCI<br>RI<br>I582<br>SELEGAS<br>SU<br>I585<br>SELLANO<br>PG<br>I588<br>SELLERO<br>BS<br>I589<br>SELLIA<br>CZ<br>I590<br>SELLIA MARINA<br>CZ<br>I591<br>SELVA DI VAL GARDENA<br>.WOLKENSTEIN IN GROEDEN.<br>BZ<br>I592<br>SELVA DI CADORE<br>BL<br>I593<br>SELVA DEI MOLINI .MUEHLWALD.<br>BZ<br>I594<br>SELVA DI PROGNO<br>VR<br>I595<br>SELVAZZANO DENTRO<br>PD<br>I597<br>SELVINO<br>BG<br>I598<br>SEMESTENE<br>SS<br>I599<br>SEMIANA<br>PV<br>I600<br>SEMINARA<br>RC<br>I601<br>SEMPRONIANO<br>GR<br>I602<br>SENAGO<br>MI<br>I603<br>SENALE-SAN FELICE<br>.UNSERE LIEBE FRAU IM WALD.<br>BZ<br>I604<br>SENALES .SCHNALS.<br>BZ<br>I605<br>SENEGHE<br>OR<br>I606<br>SENERCHIA<br>AV<br>I607<br>SENIGA<br>BS<br>I608<br>SENIGALLIA<br>AN<br>I609<br>SENIS<br>OR<br>I610<br>SENISE<br>PZ<br>I611<br>SENNA COMASCO<br>CO<br>I612<br>SENNA LODIGIANA<br>LO<br>I613<br>SENNARIOLO<br>OR<br>I614<br>SENNORI<br>SS<br>I615<br>SENORBI'<br>SU<br>I618<br>SEPINO<br>CB<br>I621<br>SEQUALS<br>PN<br>I622<br>SERAVEZZA<br>LU<br>I624<br>SERDIANA<br>SU<br>I625<br>SEREGNO<br>MB<br>I626<br>SEREN DEL GRAPPA<br>BL<br>I627<br>SERGNANO<br>CR<br>I628<br>SERIATE<br>BG<br>I629<br>SERINA<br>BG<br>I630<br>SERINO<br>AV<br>I631<br>SERLE<br>BS<br>I632<br>SERMIDE E FELONICA<br>MN<br>I633<br>SIRMIONE<br>BS<br>I634<br>SERMONETA<br>LT<br>I635<br>SERNAGLIA DELLA BATTAGLIA<br>TV<br>I636<br>SERNIO<br>SO<br>I637<br>SEROLE<br>AT<br>I639<br>SERRA SAN BRUNO<br>VV<br>I640<br>SERRA RICCO'<br>GE<br>I641<br>SERRACAPRIOLA<br>FG<br>I642<br>SERRA D'AIELLO<br>CS<br>I643<br>SERRA DE' CONTI<br>AN<br>I644<br>SERRADIFALCO<br>CL<br>I645<br>SERRALUNGA DI CREA<br>AL|
@@ -12827,6 +13539,8 @@ MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
          - XII 
+
+
 
 
 
@@ -12844,6 +13558,8 @@ MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
 
+
+
 |C CO OD M. . COMUNE PROV.|C CO OD M. . COMUNE PROV.|C CO OD M. . COMUNE PROV.|C CO OD M. . COMUNE PROV.|C CO OD M. . COMUNE PROV.|
 |---|---|---|---|---|
 |L380<br>TRENZANO<br>BS<br>L382<br>TREPPO GRANDE<br>UD<br>L383<br>TREPUZZI<br>LE<br>L384<br>TREQUANDA<br>SI<br>L386<br>TRESANA<br>MS<br>L388<br>TRESCORE BALNEARIO<br>BG<br>L389<br>TRESCORE CREMASCO<br>CR<br>L392<br>TRESIVIO<br>SO<br>L393<br>TRESNURAGHES<br>OR<br>L396<br>TREVENZUOLO<br>VR<br>L397<br>TREVI<br>PG<br>L398<br>TREVI NEL LAZIO<br>FR<br>L399<br>TREVICO<br>AV<br>L400<br>TREVIGLIO<br>BG<br>L401<br>TREVIGNANO ROMANO<br>RM<br>L402<br>TREVIGNANO<br>TV<br>L403<br>TREVILLE<br>AL<br>L404<br>TREVIOLO<br>BG<br>L406<br>TREVISO BRESCIANO<br>BS<br>L407<br>TREVISO<br>TV<br>L408<br>TREZZANO ROSA<br>MI<br>L409<br>TREZZANO SUL NAVIGLIO<br>MI<br>L410<br>TREZZO TINELLA<br>CN<br>L411<br>TREZZO SULL'ADDA<br>MI<br>L413<br>TREZZONE<br>CO<br>L414<br>TRIBANO<br>PD<br>L415<br>TRIBIANO<br>MI<br>L416<br>TRIBOGNA<br>GE<br>L418<br>TRICARICO<br>MT<br>L419<br>TRICASE<br>LE<br>L420<br>TRICERRO<br>VC<br>L421<br>TRICESIMO<br>UD<br>L423<br>TRIEI<br>NU<br>L424<br>TRIESTE<br>TS<br>L425<br>TRIGGIANO<br>BA<br>L426<br>TRIGOLO<br>CR<br>L427<br>TRINITA'<br>CN<br>L428<br>TRINITA' D'AGULTU E VIGNOLA<br>SS<br>L429<br>TRINO<br>VC<br>L430<br>TRIORA<br>IM<br>L431<br>TRIPI<br>ME<br>L432<br>TRISOBBIO<br>AL<br>L433<br>TRISSINO<br>VI<br>L434<br>TRIUGGIO<br>MB<br>L435<br>TRIVENTO<br>CB<br>L437<br>TRIVIGLIANO<br>FR<br>L438<br>TRIVIGNANO UDINESE<br>UD<br>L439<br>TRIVIGNO<br>PZ<br>L440<br>TRIVOLZIO<br>PV<br>L444<br>TRODENA NEL PARCO NATURALE<br>.TRUDEN IM NATURPA<br>BZ<br>L445<br>TROFARELLO<br>TO<br>L447<br>TROIA<br>FG<br>L448<br>TROINA<br>EN<br>L449<br>TROMELLO<br>PV<br>L450<br>TRONTANO<br>VB<br>L451<br>TRONZANO VERCELLESE<br>VC<br>L452<br>TROPEA<br>VV<br>L453<br>TROVO<br>PV<br>L454<br>TRUCCAZZANO<br>MI<br>L455<br>TUBRE .TAUFERS IM MUENSTERTAL.<br>BZ<br>L458<br>TUFARA<br>CB<br>L459<br>TUFILLO<br>CH<br>L460<br>TUFINO<br>NA<br>L461<br>TUFO<br>AV<br>L462<br>TUGLIE<br>LE<br>L463<br>TUILI<br>SU<br>L464<br>TULA<br>SS<br>L466<br>TUORO SUL TRASIMENO<br>PG<br>L468<br>VALVESTINO<br>BS<br>L469<br>TURANO LODIGIANO<br>LO<br>L470<br>TURATE<br>CO<br>L471<br>TURBIGO<br>MI<br>L472<br>TURI<br>BA<br>L473<br>TURRI<br>SU<br>L474<br>TURRIACO<br>GO<br>L475<br>TURRIVALIGNANI<br>PE<br>L477<br>TURSI<br>MT<br>L478<br>TUSA<br>ME<br>L480<br>UBOLDO<br>VA<br>L482<br>UCRIA<br>ME<br>L483<br>UDINE<br>UD<br>L484<br>UGENTO<br>LE<br>L485<br>UGGIANO LA CHIESA<br>LE<br>L487<br>UGGIATE-TREVANO<br>CO<br>L488<br>ULA' TIRSO<br>OR<br>L489<br>ULASSAI<br>NU<br>L490<br>ULTIMO .ULTEN.<br>BZ<br>L492<br>UMBRIATICO<br>KR<br>L494<br>URAGO D'OGLIO<br>BS<br>L496<br>URAS<br>OR<br>L497<br>URBANA<br>PD<br>L498<br>URBANIA<br>PU<br>L499<br>URBE<br>SV<br>L500<br>URBINO<br>PU<br>L501<br>URBISAGLIA<br>MC<br>L502<br>URGNANO<br>BG<br>L503<br>URI<br>SS<br>L505<br>URURI<br>CB<br>L506<br>URZULEI<br>NU<br>L507<br>USCIO<br>GE<br>L508<br>USELLUS<br>OR<br>L509<br>USINI<br>SS<br>L511<br>USMATE VELATE<br>MB<br>L512<br>USSANA<br>SU<br>L513<br>USSARAMANNA<br>SU<br>L514<br>USSASSAI<br>NU<br>L515<br>USSEAUX<br>TO<br>L516<br>USSEGLIO<br>TO<br>L517<br>USSITA<br>MC|L519<br>USTICA<br>PA<br>L521<br>UTA<br>CA<br>L522<br>UZZANO<br>PT<br>L524<br>VACCARIZZO ALBANESE<br>CS<br>L525<br>VACONE<br>RI<br>L526<br>VACRI<br>CH<br>L527<br>VADENA .PFATTEN.<br>BZ<br>L528<br>VADO LIGURE<br>SV<br>L529<br>VAGLIA<br>FI<br>L531<br>VAGLIO SERRA<br>AT<br>L532<br>VAGLIO BASILICATA<br>PZ<br>L533<br>VAGLI SOTTO<br>LU<br>L535<br>VAIANO CREMASCO<br>CR<br>L537<br>VAIANO<br>PO<br>L538<br>VAIE<br>TO<br>L539<br>VAILATE<br>CR<br>L540<br>VAIRANO PATENORA<br>CE<br>L544<br>VALBONDIONE<br>BG<br>L545<br>VALBREMBO<br>BG<br>L546<br>VALBREVENNA<br>GE<br>L547<br>VALBRONA<br>CO<br>L551<br>VALDAGNO<br>VI<br>L552<br>VALDAORA .OLANG.<br>BZ<br>L554<br>VALDASTICO<br>VI<br>L555<br>VAL DELLA TORRE<br>TO<br>L556<br>VALDENGO<br>BI<br>L557<br>VALDIDENTRO<br>SO<br>L558<br>VALDIERI<br>CN<br>L561<br>VALDINA<br>ME<br>L562<br>VAL DI NIZZA<br>PV<br>L563<br>VALDISOTTO<br>SO<br>L564<br>VAL DI VIZZE .PFITSCH.<br>BZ<br>L565<br>VALDOBBIADENE<br>TV<br>L566<br>VALDUGGIA<br>VC<br>L567<br>VALEGGIO SUL MINCIO<br>VR<br>L568<br>VALEGGIO<br>PV<br>L569<br>VALENTANO<br>VT<br>L570<br>VALENZA<br>AL<br>L571<br>VALENZANO<br>BA<br>L572<br>VALERA FRATTA<br>LO<br>L573<br>VALFABBRICA<br>PG<br>L574<br>VALFENERA<br>AT<br>L575<br>VALFLORIANA<br>TN<br>L576<br>VALFURVA<br>SO<br>L577<br>VALGANNA<br>VA<br>L578<br>VALGIOIE<br>TO<br>L579<br>VALGOGLIO<br>BG<br>L580<br>VALGRANA<br>CN<br>L581<br>VALGREGHENTINO<br>LC<br>L582<br>VALGRISENCHE<br>AO<br>L583<br>VALGUARNERA CAROPEPE<br>EN<br>L584<br>VALLADA AGORDINA<br>BL<br>L586<br>VALLANZENGO<br>BI<br>L588<br>VALLARSA<br>TN<br>L589<br>VALLATA<br>AV<br>L590<br>VALLE DI CADORE<br>BL<br>L591<br>VALLE DI MADDALONI<br>CE<br>L593<br>VALLE LOMELLINA<br>PV<br>L594<br>VALLE AGRICOLA<br>CE<br>L595<br>VALLE AURINA .AHRNTAL.<br>BZ<br>L596<br>VALLEBONA<br>IM<br>L597<br>VALLE CASTELLANA<br>TE<br>L598<br>VALLECORSA<br>FR<br>L599<br>VALLECROSIA<br>IM<br>L601<br>VALLE DI CASIES .GSIES.<br>BZ<br>L603<br>VALLEDOLMO<br>PA<br>L604<br>VALLEDORIA<br>SS<br>L605<br>VALLEMAIO<br>FR<br>L607<br>VALLELONGA<br>VV<br>L609<br>VALLELUNGA PRATAMENO<br>CL<br>L611<br>VALLEPIETRA<br>RM<br>L612<br>VALLERANO<br>VT<br>L613<br>VALLERMOSA<br>SU<br>L614<br>VALLEROTONDA<br>FR<br>L616<br>VALLESACCARDA<br>AV<br>L617<br>VALLE SALIMBENE<br>PV<br>L620<br>VALLE SAN NICOLAO<br>BI<br>L623<br>VALLEVE<br>BG<br>L624<br>VALLI DEL PASUBIO<br>VI<br>L625<br>VALLINFREDA<br>RM<br>L626<br>VALLIO TERME<br>BS<br>L627<br>VALLO DI NERA<br>PG<br>L628<br>VALLO DELLA LUCANIA<br>SA<br>L629<br>VALLO TORINESE<br>TO<br>L631<br>VALLORIATE<br>CN<br>L633<br>VALMACCA<br>AL<br>L634<br>VALMADRERA<br>LC<br>L638<br>VAL MASINO<br>SO<br>L639<br>VALMONTONE<br>RM<br>L640<br>VALMOREA<br>CO<br>L641<br>VALMOZZOLA<br>PR<br>L642<br>VALNEGRA<br>BG<br>L643<br>VALPELLINE<br>AO<br>L644<br>VALPERGA<br>TO<br>L647<br>VALSAVARENCHE<br>AO<br>L651<br>VALSTRONA<br>VB<br>L653<br>VALTOPINA<br>PG<br>L654<br>VALTOURNENCHE<br>AO<br>L655<br>VALTORTA<br>BG<br>L656<br>VALVA<br>SA<br>L658<br>VALVERDE<br>CT<br>L660<br>VANDOIES .VINTL.<br>BZ<br>L664<br>VANZAGHELLO<br>MI<br>L665<br>VANZAGO<br>MI<br>L666<br>VANZONE CON SAN CARLO<br>VB<br>L667<br>VAPRIO D'ADDA<br>MI<br>L668<br>VAPRIO D'AGOGNA<br>NO<br>L669<br>VARALLO<br>VC<br>L670<br>VARALLO POMBIA<br>NO<br>L671<br>VARANO BORGHI<br>VA|L672<br>VARANO DE' MELEGARI<br>PR<br>L673<br>VARAPODIO<br>RC<br>L675<br>VARAZZE<br>SV<br>L676<br>VARCO SABINO<br>RI<br>L677<br>VAREDO<br>MB<br>L680<br>VARENNA<br>LC<br>L681<br>VARESE LIGURE<br>SP<br>L682<br>VARESE<br>VA<br>L685<br>VARISELLA<br>TO<br>L686<br>VARMO<br>UD<br>L687<br>VARNA .VAHRN.<br>BZ<br>L689<br>VARSI<br>PR<br>L690<br>VARZI<br>PV<br>L691<br>VARZO<br>VB<br>L693<br>VASIA<br>IM<br>L696<br>VASTOGIRARDI<br>IS<br>L698<br>VAUDA CANAVESE<br>TO<br>L699<br>VAZZANO<br>VV<br>L700<br>VAZZOLA<br>TV<br>L702<br>VECCHIANO<br>PI<br>L703<br>VEDANO OLONA<br>VA<br>L704<br>VEDANO AL LAMBRO<br>MB<br>L706<br>VEDELAGO<br>TV<br>L707<br>VEDESETA<br>BG<br>L709<br>VEDUGGIO CON COLZANO<br>MB<br>L710<br>VEGGIANO<br>PD<br>L711<br>VEGLIE<br>LE<br>L712<br>VEGLIO<br>BI<br>L713<br>VEJANO<br>VT<br>L715<br>VELESO<br>CO<br>L716<br>VELEZZO LOMELLINA<br>PV<br>L719<br>VELLETRI<br>RM<br>L720<br>VELLEZZO BELLINI<br>PV<br>L722<br>VELO VERONESE<br>VR<br>L723<br>VELO D'ASTICO<br>VI<br>L724<br>VELTURNO .FELDTHURNS.<br>BZ<br>L725<br>VENAFRO<br>IS<br>L726<br>VENAUS<br>TO<br>L727<br>VENARIA REALE<br>TO<br>L728<br>VENAROTTA<br>AP<br>L729<br>VENASCA<br>CN<br>L730<br>VENDONE<br>SV<br>L733<br>VENEGONO INFERIORE<br>VA<br>L734<br>VENEGONO SUPERIORE<br>VA<br>L735<br>VENETICO<br>ME<br>L736<br>VENEZIA<br>VE<br>L737<br>VENIANO<br>CO<br>L738<br>VENOSA<br>PZ<br>L739<br>VENTICANO<br>AV<br>L740<br>VENTIMIGLIA DI SICILIA<br>PA<br>L741<br>VENTIMIGLIA<br>IM<br>L742<br>VENTOTENE<br>LT<br>L743<br>VENZONE<br>UD<br>L744<br>VERANO BRIANZA<br>MB<br>L745<br>VERANO .VOERAN.<br>BZ<br>L746<br>VERBANIA<br>VB<br>L747<br>VERBICARO<br>CS<br>L748<br>VERCANA<br>CO<br>L749<br>VERCEIA<br>SO<br>L750<br>VERCELLI<br>VC<br>L751<br>VERCURAGO<br>LC<br>L752<br>VERDELLINO<br>BG<br>L753<br>VERDELLO<br>BG<br>L758<br>VERDUNO<br>CN<br>L762<br>VERGATO<br>BO<br>L764<br>VERGHERETO<br>FC<br>L765<br>VERGIATE<br>VA<br>L769<br>VERMIGLIO<br>TN<br>L771<br>VERNANTE<br>CN<br>L772<br>VERNASCA<br>PC<br>L773<br>VERNATE<br>MI<br>L774<br>VERNAZZA<br>SP<br>L775<br>VERNIO<br>PO<br>L776<br>VERNOLE<br>LE<br>L777<br>VEROLANUOVA<br>BS<br>L778<br>VEROLAVECCHIA<br>BS<br>L779<br>VEROLENGO<br>TO<br>L780<br>VEROLI<br>FR<br>L781<br>VERONA<br>VR<br>L783<br>VERRAYES<br>AO<br>L784<br>VERRETTO<br>PV<br>L785<br>VERRONE<br>BI<br>L787<br>VERRUA SAVOIA<br>TO<br>L788<br>VERRUA PO<br>PV<br>L792<br>VERTEMATE CON MINOPRIO<br>CO<br>L795<br>VERTOVA<br>BG<br>L797<br>VERUCCHIO<br>RN<br>L799<br>VERVIO<br>SO<br>L801<br>VERZEGNIS<br>UD<br>L802<br>VERZINO<br>KR<br>L804<br>VERZUOLO<br>CN<br>L805<br>VESCOVANA<br>PD<br>L806<br>VESCOVATO<br>CR<br>L807<br>VESIME<br>AT<br>L808<br>VESPOLATE<br>NO<br>L809<br>VESSALICO<br>IM<br>L810<br>VESTENANOVA<br>VR<br>L811<br>VESTIGNE'<br>TO<br>L812<br>VESTONE<br>BS<br>L814<br>VETRALLA<br>VT<br>L815<br>VETTO<br>RE<br>L816<br>VEZZA D'OGLIO<br>BS<br>L817<br>VEZZA D'ALBA<br>CN<br>L819<br>VEZZANO LIGURE<br>SP<br>L820<br>VEZZANO SUL CROSTOLO<br>RE<br>L823<br>VEZZI PORTIO<br>SV<br>L826<br>VIADANA<br>MN<br>L827<br>VIADANICA<br>BG<br>L828<br>VIAGRANDE<br>CT<br>L829<br>VIALE<br>AT|L830<br>VIALFRE'<br>TO<br>L831<br>VIANO<br>RE<br>L833<br>VIAREGGIO<br>LU<br>L834<br>VIARIGI<br>AT<br>L835<br>VIBONATI<br>SA<br>L836<br>VICALVI<br>FR<br>L837<br>VICARI<br>PA<br>L838<br>VICCHIO<br>FI<br>L840<br>VICENZA<br>VI<br>L841<br>VICOFORTE<br>CN<br>L842<br>VICO DEL GARGANO<br>FG<br>L843<br>VICO NEL LAZIO<br>FR<br>L844<br>VILLA LITERNO<br>CE<br>L845<br>VICO EQUENSE<br>NA<br>L846<br>VICOLI<br>PE<br>L847<br>VICOLUNGO<br>NO<br>L848<br>ZIANO PIACENTINO<br>PC<br>L850<br>VICOPISANO<br>PI<br>L851<br>VICOVARO<br>RM<br>L854<br>VIDIGULFO<br>PV<br>L856<br>VIDOR<br>TV<br>L857<br>VIDRACCO<br>TO<br>L858<br>VIESTE<br>FG<br>L859<br>VIETRI DI POTENZA<br>PZ<br>L860<br>VIETRI SUL MARE<br>SA<br>L865<br>VIGANO SAN MARTINO<br>BG<br>L866<br>VIGANO'<br>LC<br>L868<br>VIGARANO MAINARDA<br>FE<br>L869<br>VIGASIO<br>VR<br>L872<br>VIGEVANO<br>PV<br>L873<br>VIGGIANELLO<br>PZ<br>L874<br>VIGGIANO<br>PZ<br>L876<br>VIGGIU'<br>VA<br>L879<br>VIGLIANO D'ASTI<br>AT<br>L880<br>VIGLIANO BIELLESE<br>BI<br>L881<br>VIGNALE MONFERRATO<br>AL<br>L882<br>VIGNANELLO<br>VT<br>L883<br>VIGNATE<br>MI<br>L885<br>VIGNOLA<br>MO<br>L886<br>VIGNOLA FALESINA<br>TN<br>L887<br>VIGNOLE BORBERA<br>AL<br>L888<br>VIGNOLO<br>CN<br>L889<br>VIGNONE<br>VB<br>L890<br>VIGO DI CADORE<br>BL<br>L892<br>VIGODARZERE<br>PD<br>L894<br>VIGOLO<br>BG<br>L897<br>VIGOLZONE<br>PC<br>L898<br>VIGONE<br>TO<br>L899<br>VIGONOVO<br>VE<br>L900<br>VIGONZA<br>PD<br>L904<br>VIGUZZOLO<br>AL<br>L905<br>VILLA SANTA LUCIA<br>FR<br>L906<br>VILLADOSSOLA<br>VB<br>L907<br>VILLA DI CHIAVENNA<br>SO<br>L908<br>VILLA DI TIRANO<br>SO<br>L909<br>VILLA SANTINA<br>UD<br>L912<br>VILLA BARTOLOMEA<br>VR<br>L913<br>VILLA BASILICA<br>LU<br>L915<br>VILLABASSA .NIEDERDORF.<br>BZ<br>L916<br>VILLABATE<br>PA<br>L917<br>VILLA BISCOSSI<br>PV<br>L919<br>VILLA CARCINA<br>BS<br>L920<br>VILLA CASTELLI<br>BR<br>L922<br>VILLA CELIERA<br>PE<br>L923<br>VILLACHIARA<br>BS<br>L924<br>VILLACIDRO<br>SU<br>L926<br>VILLA COLLEMANDINA<br>LU<br>L928<br>VILLA CORTESE<br>MI<br>L929<br>VILLA D'ADDA<br>BG<br>L931<br>VILLADEATI<br>AL<br>L933<br>VILLA DEL BOSCO<br>BI<br>L934<br>VILLA DEL CONTE<br>PD<br>L936<br>VILLA DI SERIO<br>BG<br>L937<br>VILLA ESTENSE<br>PD<br>L938<br>VILLA D'OGNA<br>BG<br>L939<br>VILLADOSE<br>RO<br>L942<br>VILLAFALLETTO<br>CN<br>L943<br>VILLA FARALDI<br>IM<br>L944<br>VILLAFRANCA SICULA<br>AG<br>L945<br>VILLAFRANCA D'ASTI<br>AT<br>L946<br>VILLAFRANCA IN LUNIGIANA<br>MS<br>L947<br>VILLAFRANCA PADOVANA<br>PD<br>L948<br>VILLAFRANCA PIEMONTE<br>TO<br>L949<br>VILLAFRANCA DI VERONA<br>VR<br>L950<br>VILLAFRANCA TIRRENA<br>ME<br>L951<br>VILLAFRATI<br>PA<br>L952<br>VILLAGA<br>VI<br>L953<br>VILLAGRANDE STRISAILI<br>NU<br>L956<br>VILLA GUARDIA<br>CO<br>L957<br>VILLA LAGARINA<br>TN<br>L958<br>VILLALAGO<br>AQ<br>L959<br>VILLALBA<br>CL<br>L961<br>VILLALFONSINA<br>CH<br>L963<br>VILLALVERNIA<br>AL<br>L964<br>VILLAMAGNA<br>CH<br>L965<br>VILLAMAINA<br>AV<br>L966<br>VILLAMAR<br>SU<br>L967<br>VILLAMARZANA<br>RO<br>L968<br>VILLAMASSARGIA<br>SU<br>L969<br>VILLA MINOZZO<br>RE<br>L970<br>VILLAMIROGLIO<br>AL<br>L971<br>VILLANDRO .VILLANDERS.<br>BZ<br>L972<br>VILLANOVA MONFERRATO<br>AL<br>L973<br>VILLANOVA DEL BATTISTA<br>AV<br>L974<br>VILLANOVA MONDOVI'<br>CN<br>L975<br>VILLANOVA D'ALBENGA<br>SV<br>L977<br>VILLANOVA DEL SILLARO<br>LO<br>L978<br>VILLANOVA BIELLESE<br>BI<br>L979<br>VILLANOVA DI CAMPOSAMPIERO<br>PD<br>L980<br>VILLANOVA SULL'ARDA<br>PC|L981<br>VILLENEUVE<br>AO<br>L982<br>VILLANOVA CANAVESE<br>TO<br>L983<br>VILLANOVA D'ARDENGHI<br>PV<br>L984<br>VILLANOVA D'ASTI<br>AT<br>L985<br>VILLANOVA DEL GHEBBO<br>RO<br>L986<br>VILLANOVAFORRU<br>SU<br>L987<br>VILLANOVAFRANCA<br>SU<br>L988<br>VILLANOVA MARCHESANA<br>RO<br>L989<br>VILLANOVA MONTELEONE<br>SS<br>L990<br>VILLANOVA SOLARO<br>CN<br>L991<br>VILLANOVA TRUSCHEDU<br>OR<br>L992<br>VILLANOVA TULO<br>SU<br>L994<br>VILLANTERIO<br>PV<br>L995<br>VILLANUOVA SUL CLISI<br>BS<br>L998<br>VILLAPUTZU<br>SU<br>L999<br>VILLAR DORA<br>TO<br>M002 VILLARBASSE<br>TO<br>M003 VILLARBOIT<br>VC<br>M004 VILLAREGGIA<br>TO<br>M007 VILLAR FOCCHIARDO<br>TO<br>M009 VILLAROMAGNANO<br>AL<br>M011<br>VILLAROSA<br>EN<br>M013 VILLAR PELLICE<br>TO<br>M014 VILLAR PEROSA<br>TO<br>M015 VILLAR SAN COSTANZO<br>CN<br>M016 VILLASALTO<br>SU<br>M017 VILLASANTA<br>MB<br>M018 VILLA SAN GIOVANNI<br>RC<br>M019 VILLA SAN SECONDO<br>AT<br>M021 VILLA SANTA LUCIA DEGLI ABRUZZI<br>AQ<br>M022 VILLA SANTA MARIA<br>CH<br>M023 VILLA SANT'ANGELO<br>AQ<br>M025 VILLASOR<br>SU<br>M026 VILLASPECIOSA<br>SU<br>M027 VILLASTELLONE<br>TO<br>M028 VILLATA<br>VC<br>M030 VILLAURBANA<br>OR<br>M031 VILLAVALLELONGA<br>AQ<br>M032 VILLAVERLA<br>VI<br>M041 VILLETTA BARREA<br>AQ<br>M042 VILLETTE<br>VB<br>M043 VILLESSE<br>GO<br>M044 VILLIMPENTA<br>MN<br>M045 VILLONGO<br>BG<br>M048 VILLORBA<br>TV<br>M050 VILMINORE DI SCALVE<br>BG<br>M052 VIMERCATE<br>MB<br>M053 VIMODRONE<br>MI<br>M055 VINADIO<br>CN<br>M057 VINCHIATURO<br>CB<br>M058 VINCHIO<br>AT<br>M059 VINCI<br>FI<br>M060 VINOVO<br>TO<br>M062 VINZAGLIO<br>NO<br>M063 VIOLA<br>CN<br>M065 VIONE<br>BS<br>M067 VIPITENO .STERZING.<br>BZ<br>M069 VIRLE PIEMONTE<br>TO<br>M070 VISANO<br>BS<br>M071 VISCHE<br>TO<br>M072 VISCIANO<br>NA<br>M073 VISCO<br>UD<br>M077 VISONE<br>AL<br>M078 VISSO<br>MC<br>M079 VISTARINO<br>PV<br>M080 VISTRORIO<br>TO<br>M081 VITA<br>TP<br>M082 VITERBO<br>VT<br>M083 VITICUSO<br>FR<br>M085 VITO D'ASIO<br>PN<br>M086 VITORCHIANO<br>VT<br>M088 VITTORIA<br>RG<br>M089 VITTORIO VENETO<br>TV<br>M090 VITTORITO<br>AQ<br>M091 VITTUONE<br>MI<br>M092 VITULAZIO<br>CE<br>M093 VITULANO<br>BN<br>M094 VIU'<br>TO<br>M095 VIVARO ROMANO<br>RM<br>M096 VIVARO<br>PN<br>M098 VIVERONE<br>BI<br>M100 VIZZINI<br>CT<br>M101 VIZZOLA TICINO<br>VA<br>M102 VIZZOLO PREDABISSI<br>MI<br>M103 VO'<br>PD<br>M104 VOBARNO<br>BS<br>M105 VOBBIA<br>GE<br>M106 VOCCA<br>VC<br>M108 VODO CADORE<br>BL<br>M109 VOGHERA<br>PV<br>M110<br>VOGHIERA<br>FE<br>M111<br>VOGOGNA<br>VB<br>M113<br>VOLANO<br>TN<br>M115<br>VOLLA<br>NA<br>M116<br>VOLONGO<br>CR<br>M118<br>VOLPAGO DEL MONTELLO<br>TV<br>M119<br>VOLPARA<br>PV<br>M120 VOLPEDO<br>AL<br>M121 VOLPEGLINO<br>AL<br>M122 VOLPIANO<br>TO<br>M123 VOLTAGGIO<br>AL<br>M124 VOLTAGO AGORDINO<br>BL<br>M125 VOLTA MANTOVANA<br>MN<br>M126 VOLTERRA<br>PI<br>M127 VOLTIDO<br>CR<br>M130 VOLTURARA IRPINA<br>AV<br>M131 VOLTURARA APPULA<br>FG<br>M132 VOLTURINO<br>FG<br>M133 VOLVERA<br>TO<br>M136 VOTTIGNASCO<br>CN|
@@ -12856,6 +13572,8 @@ MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
 
+
+
 |C CO OD M. . COMUNE PROV.|C CO OD M. . COMUNE PROV.|C CO OD M. . COMUNE PROV.|C CO OD M. . COMUNE PROV.|C CO OD M. . COMUNE PROV.|
 |---|---|---|---|---|
 |M138 ZACCANOPOLI<br>VV<br>M139 ZAFFERANA ETNEA<br>CT<br>M140 ZAGARISE<br>CZ<br>M141 ZAGAROLO<br>RM<br>M143 ZAMBRONE<br>VV<br>M144 ZANDOBBIO<br>BG<br>M145 ZANE'<br>VI<br>M147 ZANICA<br>BG<br>M150 ZAVATTARELLO<br>PV<br>M152 ZECCONE<br>PV<br>M153 ZEDDIANI<br>OR<br>M156 ZELBIO<br>CO<br>M158 ZELO BUON PERSICO<br>LO<br>M161 ZEME<br>PV<br>M162 ZENEVREDO<br>PV<br>M163 ZENSON DI PIAVE<br>TV<br>M165 ZERBA<br>PC<br>M166 ZERBO<br>PV<br>M167 ZERBOLO'<br>PV<br>M168 ZERFALIU<br>OR<br>M169 ZERI<br>MS<br>M170 ZERMEGHEDO<br>VI<br>M171 ZERO BRANCO<br>TV<br>M172 ZEVIO<br>VR<br>M173 ZIANO DI FIEMME<br>TN<br>M176 ZIBIDO SAN GIACOMO<br>MI<br>M177 ZIGNAGO<br>SP<br>M178 ZIMELLA<br>VR<br>M179 ZIMONE<br>BI<br>M180 ZINASCO<br>PV<br>M182 ZOAGLI<br>GE<br>M183 ZOCCA<br>MO<br>M184 ZOGNO<br>BG<br>M185 ZOLA PREDOSA<br>BO<br>M187 ZOLLINO<br>LE<br>M188 ZONE<br>BS<br>M189 ZOPPE' DI CADORE<br>BL<br>M190 ZOPPOLA<br>PN<br>M194 ZOVENCEDO<br>VI<br>M196 ZUBIENA<br>BI<br>M197 ZUCCARELLO<br>SV<br>M199 ZUGLIANO<br>VI<br>M200 ZUGLIO<br>UD<br>M201 ZUMAGLIA<br>BI<br>M202 ZUMPANO<br>CS<br>M203 ZUNGOLI<br>AV<br>M204 ZUNGRI<br>VV|M207 LARIANO<br>RM<br>M208 LAMEZIA TERME<br>CZ<br>M209 SANT'ANNA ARRESI<br>SU<br>M210 TERME VIGLIATORE<br>ME<br>M211<br>ACQUEDOLCI<br>ME<br>M212 LADISPOLI<br>RM<br>M213 ARDEA<br>RM<br>M214 BADESI<br>SS<br>M253 SICIGNANO DEGLI ALBURNI<br>SA<br>M255 MOLINA ATERNO<br>AQ<br>M256 SCANZANO JONICO<br>MT<br>M257 PORTOPALO DI CAPO PASSERO<br>SR<br>M258 AVIGLIANO UMBRO<br>TR<br>M259 VIDDALBA<br>SS<br>M260 CASAPESENNA<br>CE<br>M261 CASTRO<br>LE<br>M262 CELLOLE<br>CE<br>M263 PORTO CESAREO<br>LE<br>M264 SAN CASSIANO<br>LE<br>M265 VAJONT<br>PN<br>M266 ORDONA<br>FG<br>M267 ZAPPONETA<br>FG<br>M268 BLUFI<br>PA<br>M269 PATERNO<br>PZ<br>M270 MASAINAS<br>SU<br>M271 MAZZARRONE<br>CT<br>M272 CIAMPINO<br>RM<br>M273 SANTA MARIA LA CARITA'<br>NA<br>M274 GOLFO ARANCI<br>SS<br>M275 LOIRI PORTO SAN PAOLO<br>SS<br>M276 SANT'ANTONIO DI GALLURA<br>SS<br>M277 SAN FERDINANDO<br>RC<br>M278 VILLAPERUCCIO<br>SU<br>M279 PRIOLO GARGALLO<br>SR<br>M280 TRECASE<br>NA<br>M281 PETROSINO<br>TP<br>M282 TERGU<br>SS<br>M283 MANIACE<br>CT<br>M284 SANTA MARIA COGHINAS<br>SS<br>M285 CARDEDU<br>NU<br>M286 TORRENOVA<br>ME<br>M287 RAGALNA<br>CT<br>M288 CASTIADAS<br>SU<br>M289 MASSA DI SOMMA<br>NA<br>M290 STINTINO<br>SS<br>M291 PISCINAS<br>SU<br>M292 ERULA<br>SS|M294 BELLIZZI<br>SA<br>M295 SAN CESAREO<br>RM<br>M297 FIUMICINO<br>RM<br>M298 STATTE<br>TA<br>M300 DUE CARRARE<br>PD<br>M301 PADRU<br>SS<br>M302 MONTIGLIO MONFERRATO<br>AT<br>M303 RONZO-CHIENIS<br>TN<br>M308 CAVALLINO-TREPORTI<br>VE<br>M309 FONTE NUOVA<br>RM<br>M311<br>CAMPOLONGO TAPOGLIANO<br>UD<br>M312 LONATO DEL GARDA<br>BS<br>M313 LEDRO<br>TN<br>M314 COMANO TERME<br>TN<br>M315 GRAVEDONA ED UNITI<br>CO<br>M316 MAPPANO<br>TO<br>M317 RIVIGNANO TEOR<br>UD<br>M318 TRECASTELLI<br>AN<br>M319 FABBRICHE DI VERGEMOLI<br>LU<br>M320 VALSAMOGGIA<br>BO<br>M321 FIGLINE E INCISA VALDARNO<br>FI<br>M322 CASTELFRANCO PIANDISCO'<br>AR<br>M323 FISCAGLIA<br>FE<br>M324 POGGIO TORRIANA<br>RN<br>M325 SISSA TRECASALI<br>PR<br>M326 SCARPERIA E SAN PIERO<br>FI<br>M327 CASCIANA TERME LARI<br>PI<br>M328 CRESPINA LORENZANA<br>PI<br>M329 PRATOVECCHIO STIA<br>AR<br>M330 MONTORO<br>AV<br>M331 VALLEFOGLIA<br>PU<br>M333 SANT'OMOBONO TERME<br>BG<br>M334 VAL BREMBILLA<br>BG<br>M335 BELLAGIO<br>CO<br>M336 COLVERDE<br>CO<br>M337 VERDERIO<br>LC<br>M338 CORNALE E BASTIDA<br>PV<br>M339 MACCAGNO CON PINO E VEDDASCA<br>VA<br>M340 BORGO VIRGILIO<br>MN<br>M341 TREMEZZINA<br>CO<br>M342 LONGARONE<br>BL<br>M343 VALDAONE<br>TN<br>M344 PREDAIA<br>TN<br>M345 SAN LORENZO DORSINO<br>TN<br>M346 VALVASONE ARZENE<br>PN<br>M347 SILLANO GIUNCUGNANO<br>LU<br>M348 LA VALLETTA BRIANZA<br>LC|M349 ALTAVALLE<br>TN<br>M350 ALTOPIANO DELLA VIGOLANA<br>TN<br>M351 AMBLAR-DON<br>TN<br>M352 BORGO CHIESE<br>TN<br>M353 BORGO LARES<br>TN<br>M354 CASTEL IVANO<br>TN<br>M355 CEMBRA LISIGNAGO<br>TN<br>M356 CONTA'<br>TN<br>M357 MADRUZZO<br>TN<br>M358 PORTE DI RENDENA<br>TN<br>M359 PRIMIERO SAN MARTINO DI CASTROZZA TN<br>M360 SELLA GIUDICARIE<br>TN<br>M361 TRE VILLE<br>TN<br>M362 VALLELAGHI<br>TN<br>M363 VILLE D'ANAUNIA<br>TN<br>M364 VENTASSO<br>RE<br>M365 PIEVE DI BONO-PREZZO<br>TN<br>M366 DIMARO FOLGARIDA<br>TN<br>M367 POLESINE ZIBELLO<br>PR<br>M368 MONTESCUDO-MONTE COLOMBO<br>RN<br>M369 ALTO RENO TERME<br>BO<br>M370 BORGOMEZZAVALLE<br>VB<br>M371 LESSONA<br>BI<br>M372 CORTEOLONA E GENZONE<br>PV<br>M373 CAMPIGLIA CERVO<br>BI<br>M374 VAL DI ZOLDO<br>BL<br>M375 ALPAGO<br>BL<br>M376 ABETONE CUTIGLIANO<br>PT<br>M377 SAN MARCELLO PITEGLIO<br>PT<br>M378 MONTALCINO<br>SI<br>M379 TERRE ROVERESCHE<br>PU<br>M380 COLLI AL METAURO<br>PU<br>M381 TERRE DEL RENO<br>FE<br>M382 VALFORNACE<br>MC<br>M383 ALTA VALLE INTELVI<br>CO<br>M384 VAL LIONA<br>VI<br>M385 CASALI DEL MANCO<br>CS<br>M386 ALTA VAL TIDONE<br>PC<br>M387 MONTALTO CARPASIO<br>IM<br>M388 CASSANO SPINOLA<br>AL<br>M389 ALTO SERMENZA<br>VC<br>M390 SAN GIOVANNI DI FASSA-SEN JAN<br>TN<br>M391 RIO<br>LI<br>M392 LATERINA PERGINE VALDARNO<br>AR<br>M393 CASTELGERUNDO<br>LO<br>M394 CENTRO VALLE INTELVI<br>CO<br>M395 VALVARRONE<br>LC|M396 BORGO MANTOVANO<br>MN<br>M397 ALLUVIONI PIOVERA<br>AL<br>M398 CELLIO CON BREIA<br>VC<br>M399 TREPPO LIGOSULLO<br>UD<br>M400 FIUMICELLO VILLA VICENTINA<br>UD<br>M401 BARBARANO MOSSANO<br>VI<br>M402 BORGO VENETO<br>PD<br>M403 CORIGLIANO-ROSSANO<br>CS<br>M404 VALLE CANNOBINA<br>VB<br>M405 VAL DI CHY<br>TO<br>M406 BORGOCARBONARA<br>MN<br>M407 TERRE D'ADIGE<br>TN<br>M408 BARBERINO TAVARNELLE<br>FI<br>M409 TRESIGNANA<br>FE<br>M410 RIVA DEL PO<br>FE<br>M411<br>SORBOLO MEZZANI<br>PR<br>M412 SOLBIATE CON CAGNO<br>CO<br>M413 SASSOCORVARO AUDITORE<br>PU<br>M414 QUAREGNA CERRETO<br>BI<br>M415 VALCHIUSA<br>TO<br>M416 GATTICO-VERUNO<br>NO<br>M417 VALDILANA<br>BI<br>M418 PIADENA DRIZZONA<br>CR<br>M419 COLLI VERDI<br>PV<br>M420 LU E CUCCARO MONFERRATO<br>AL<br>M421 BORGO VALBELLUNA<br>BL<br>M422 PIEVE DEL GRAPPA<br>TV<br>M423 VALBRENTA<br>VI<br>M424 VERMEZZO CON ZELO<br>MI<br>M425 CADREZZATE CON OSMATE<br>VA<br>M426 COLCERESA<br>VI<br>M427 LUSIANA CONCO<br>VI<br>M428 PRESICCE-ACQUARICA<br>LE<br>M429 BORGO D'ANAUNIA<br>TN<br>M430 NOVELLA<br>TN<br>M431 VILLE DI FIEMME<br>TN<br>M432 MISILISCEMI<br>TP<br>M433 BARDELLO CON MALGESSO E BREGANO<br>VA<br>M434 MORANSENGO-TONENGO<br>AT<br>M435 UGGIATE CON RONAGO<br>CO<br>M436 SOVIZZO<br>VI<br>M437 SETTEVILLE<br>BL<br>M438 SANTA CATERINA D'ESTE<br>PD|
@@ -12863,6 +13581,8 @@ MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
        - XV 
+
+
 
 
 
@@ -12905,6 +13625,8 @@ MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 |Volt Italia|Y59|
 
 
+
+
 |SCADENZE*|SOSTITUTO DI IMPOSTA|
 |---|---|
 |**ENTRO IL 16 MARZO**|**Invia**all’Agenzia delle Entrate le CU rilasciate.<br>**Consegna**al contribuente la Certificazione Unica dei redditi percepiti e delle ritenute subite.|
@@ -12921,6 +13643,8 @@ MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 *** I termini che scadono di sabato o in un giorno festivo sono prorogati al primo giorno feriale successivo.**
 
 
+
+
 |SCADENZE*|CAF O PROFESSIONISTA|
 |---|---|
 |**ENTRO IL 15 GIUGNO**|**Rilascia** ricevuta dell’avvenuta presentazione della dichiarazione e della busta da parte del contribuente per le<br>dichiarazioni presentate dal contribuente** entro il 31 maggio**. <br>**Verifica la conformità** dei dati esposti nella dichiarazione, effettua il calcolo delle imposte.<br>**Trasmette telematicamente** all’Agenzia delle Entrate le dichiarazioni predisposte e il risultato finale delle dichiara-<br>zioni per le dichiarazioni presentate dal contribuente**entro il 31 maggio**. <br>**Consegna** al contribuente copia della dichiarazione Mod. 730 e il prospetto di liquidazione Mod. 730-3 per le dichia-<br>razioni presentate**entro il 31 maggio**.|
@@ -12934,6 +13658,8 @@ MODELLO 730 / 2026  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
 *** I termini che scadono di sabato o in un giorno festivo sono prorogati al primo giorno feriale successivo.**
+
+
 
 
 |SCADENZE*|CONTRIBUENTE|

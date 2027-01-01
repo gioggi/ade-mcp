@@ -35,6 +35,8 @@ a conservatori di musica, a istituzioni di alta formazione artistica, musicale e
 1
 
 
+
+
 ### **Spese per istruzione diverse da quelle universitarie (Rigo E8/E10, cod. 12)**
 
 _**Art. 15, comma 1, lett. e-bis), del TUIR**_
@@ -122,6 +124,8 @@ non rientrano tra quelli che costituiscono erogazioni liberali finalizzate all�
 
 
 2
+
+
 
 
 all’edilizia scolastica e all’ampliamento dell’offerta formativa che danno diritto alla detrazione ai
@@ -218,6 +222,8 @@ un’attestazione dalla quale risultino i dati di ciascun alunno o studente.
 3
 
 
+
+
 La detrazione non spetta per le spese relative all’acquisto di materiale di cancelleria e di testi scolastici
 
 
@@ -311,6 +317,8 @@ a 706) con il codice 12. La detrazione spetta comunque sulla parte di spesa non 
 4
 
 
+
+
 _**Documentazione da controllare e conservare**_
 
 
@@ -379,12 +387,16 @@ _**06.05.2016 n. 18/E, risposta 2.1**_ ).
 5
 
 
+
+
 |Tipologia|Documenti|
 |---|---|
 |Spese per gite scolastiche,<br>assicurazione della scuola e altri<br>contributi scolastici finalizzati<br>all’ampliamento dell’offerta<br>formativa (ad es. corsi di lingua e<br>teatro)|- _Ricevute o quietanze di pagamento recanti gli importi sostenuti a tale titolo_<br>_nel corso del 2025 e i dati dell’alunno o studente_<br>- _L’utilizzo di sistemi di pagamento “tracciabili” può essere attestato mediante_<br>_l’annotazione in fattura, ricevuta fiscale o documento commerciale, da parte_<br>_del percettore delle somme che effettua la prestazione di servizio_<br>- _In mancanza di tale documentazione: ricevuta del versamento bancario o_<br>_postale, ricevuta della carta di debito o credito, estratto conto, copia_<br>_bollettino postale o del MAV e dei pagamenti con PagoPA o con applicazioni_<br>_via smartphone tramite Istituti di moneta elettronica autorizzati_<br>- _Qualora il pagamento sia stato effettuato nei confronti di soggetti terzi,_<br>_attestazione dell’istituto scolastico dalla quale si rilevi la delibera di_<br>_approvazione e i dati dell’alunno o studente_<br>- _Se il pagamento riguarda più alunni o studenti, attestazione dell’istituto_<br>_scolastico dalla quale risultino i dati di ciascun alunno o studente e l’utilizzo_<br>_di sistemi di pagamento “tracciabili”_|
 
 
 6
+
+
 
 
 ### **Spese per istruzione universitaria (Rigo E8/E10, cod. 13)**
@@ -477,6 +489,8 @@ _10.02.2021, prot. n. 196)._
 7
 
 
+
+
 Non sono, invece, detraibili le spese di iscrizione presso istituti musicali privati ( _**Circolare 13.05.2011**_
 
 
@@ -567,6 +581,8 @@ per l’alloggio ai sensi della successiva lett. i- _sexies_ );
 8
 
 
+
+
 - le somme versate ad un’associazione riconosciuta dal MUR per il supporto tecnico-logistico
 
 
@@ -644,6 +660,8 @@ detrazione è indicato nella seguente tabella:
 
 
 9
+
+
 
 
 I medesimi limiti si applicano anche per le spese sostenute per la frequenza di corsi di
@@ -742,6 +760,8 @@ _**06.05.2016 n. 18/E, risposta 2.2**_ ).
 
 
 10
+
+
 
 
 Per le spese sostenute per la frequenza di corsi _post_ laurea all’estero, ai fini della detrazione, occorre,
@@ -843,6 +863,8 @@ predetto limite, la detrazione decresce fino ad azzerarsi al raggiungimento di u
 11
 
 
+
+
 pari a euro 240.000. Dall’anno d’imposta 2020 la detrazione per le spese di istruzione universitaria
 
 
@@ -892,6 +914,8 @@ a 706) con il codice 13. La detrazione spetta comunque sulla parte di spesa non 
 
 
 12
+
+
 
 
 # **RAGGRUPPAMENTI DEI CORSI DI STUDIO PER AREA DISCIPLINARE**
@@ -948,6 +972,8 @@ a 706) con il codice 13. La detrazione spetta comunque sulla parte di spesa non 
 13
 
 
+
+
 |CORSI DI LAUREA|Col2|Col3|
 |---|---|---|
 |**AREA**|**CLASSE**|**DENOMINAZIONE**|
@@ -1000,6 +1026,8 @@ a 706) con il codice 13. La detrazione spetta comunque sulla parte di spesa non 
 14
 
 
+
+
 |CORSI DI LAUREA MAGISTRALE|Col2|Col3|
 |---|---|---|
 |**AREA**|**CLASSE**|**DENOMINAZIONE**|
@@ -1045,6 +1073,8 @@ a 706) con il codice 13. La detrazione spetta comunque sulla parte di spesa non 
 
 
 15
+
+
 
 
 |CORSI DI LAUREA MAGISTRALE|Col2|Col3|
@@ -1094,6 +1124,8 @@ a 706) con il codice 13. La detrazione spetta comunque sulla parte di spesa non 
 
 
 16
+
+
 
 
 |CORSI DI LAUREA MAGISTRALE|Col2|Col3|
@@ -1147,6 +1179,8 @@ a 706) con il codice 13. La detrazione spetta comunque sulla parte di spesa non 
 
 
 17
+
+
 
 
 ### **Spese sostenute dai genitori per pagare le rette relative alla frequenza di asili nido (Rigo** **E8/E10, cod. 33)**
@@ -1242,6 +1276,8 @@ spese sostenute nel 2025 che nello stesso anno sono state rimborsate dal datore 
 18
 
 
+
+
 sostituzione delle retribuzioni premiali e indicate nella CU 2026 (punti da 701 a 706) con il codice
 
 
@@ -1314,6 +1350,8 @@ In particolare, il genitore che ha sostenuto la spesa può fruire della detrazio
 
 
 19
+
+
 
 
 ### **Spese sostenute in favore dei minori o di maggiorenni con disturbo specifico** **dell’apprendimento (DSA) (Rigo E8/E10, cod. 44)**
@@ -1405,6 +1443,8 @@ facilitano la prestazione richiesta nell’abilità deficitaria.
 
 
 20
+
+
 
 
 Tra gli strumenti compensativi essenziali sono ricompresi, in via esemplificativa, come indicato nelle
@@ -1506,6 +1546,8 @@ sul documento di spesa ai fini della detrazione.
 21
 
 
+
+
 Dall’anno d’imposta 2020, la detrazione per le spese sostenute in favore dei minori o di maggiorenni
 
 
@@ -1551,6 +1593,8 @@ _**Documentazione da controllare e conservare**_
 
 
 22
+
+
 
 
 ### **Spese sostenute per l’iscrizione annuale e l’abbonamento di ragazzi di età compresa tra** **5 e 18 anni a conservatori di musica, a istituzioni di alta formazione artistica, musicale** **e coreutica (AFAM) (Rigo E8/E10, cod. 45)**
@@ -1640,6 +1684,8 @@ del principio di unitarietà del periodo d’imposta ( _**Circolare 04.04.2008 n
 
 
 23
+
+
 
 
 Ad esempio, se il ragazzo ha compiuto 18 anni nel 2025, la detrazione spetta anche per le spese

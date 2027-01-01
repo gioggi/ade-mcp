@@ -81,6 +81,8 @@ Donazioni effettuate all’ente ospedaliero “Ospedali Galliera” di Genova (R
 1
 
 
+
+
 ## **Erogazioni liberali in denaro effettuate a favore delle società e associazioni sportive** **dilettantistiche (Rigo E8/E10, cod. 21)**
 
 _**Art. 15, comma 1, lett. i-ter), del TUIR**_
@@ -161,6 +163,8 @@ il codice 21.
 2
 
 
+
+
 _**Modalità di pagamento**_
 
 
@@ -224,6 +228,8 @@ le carte di credito, di debito o prepagate ovvero sia indicata nella ricevuta ri
 
 
 3
+
+
 
 
 ## **Contributi associativi alle società di mutuo soccorso (Rigo E8/E10, cod. 22)**
@@ -318,6 +324,8 @@ che gestisce la carta di credito, la carta di debito o la carta prepagata non si
 4
 
 
+
+
 società di mutuo soccorso, il contribuente deve essere in possesso della ricevuta rilasciata a suo favore
 
 
@@ -333,6 +341,8 @@ dal beneficiario dalla quale risulti, inoltre, la modalità di pagamento utilizz
 
 
 5
+
+
 
 
 ## **Erogazioni in denaro alla Fondazione La Biennale di Venezia (Rigo E8/E10, cod. 24)**
@@ -427,6 +437,8 @@ società che gestisce tali carte.
 6
 
 
+
+
 Nel caso di pagamento con assegno bancario o circolare ovvero nell’ipotesi in cui dalla ricevuta del
 
 
@@ -463,6 +475,8 @@ le carte di credito, di debito o prepagate ovvero sia indicata nella ricevuta ri
 
 
 7
+
+
 
 
 ## **Erogazioni liberali a favore delle attività culturali e artistiche (Rigo E8/E10, cod. 26)**
@@ -564,6 +578,8 @@ come sopra determinato (listini, tariffari o mercuriali, perizia, ecc.), anche u
 8
 
 
+
+
 donatario che contenga la descrizione analitica e dettagliata dei beni donati con l’indicazione dei
 
 
@@ -663,6 +679,8 @@ Devono essere comprese nell’importo da indicare nel Modello 730 anche le spese
 9
 
 
+
+
 _**Erogazione liberale e Art bonus**_
 
 
@@ -735,6 +753,8 @@ prepagate ovvero sia indicata dalla ricevuta rilasciata dal beneficiario.
 
 
 10
+
+
 
 
 ## **Erogazioni liberali a favore degli enti dello spettacolo (Rigo E8/E10, cod. 27)**
@@ -838,6 +858,8 @@ per intero ai titolari di reddito complessivo fino a euro 120.000; in caso di su
 11
 
 
+
+
 limite, la detrazione decresce fino ad azzerarsi al raggiungimento di un reddito complessivo pari a
 
 
@@ -919,6 +941,8 @@ le carte di credito, di debito o prepagate ovvero sia indicata dalla ricevuta ri
 
 
 12
+
+
 
 
 ## **Erogazioni liberali in denaro a favore di fondazioni operanti nel settore musicale (Rigo E8/E10,** **cod. 28)**
@@ -1012,6 +1036,8 @@ concernente “ _Oneri e spese per i quali spetta una detrazione dall’imposta 
 13
 
 
+
+
 Devono essere comprese nell’importo da indicare nel Modello 730 anche le spese indicate nella CU
 
 
@@ -1090,6 +1116,8 @@ le carte di credito, di debito o prepagate ovvero sia indicata dalla ricevuta ri
 
 
 14
+
+
 
 
 ## **Erogazioni liberali a favore degli istituti scolastici di ogni ordine e grado (Rigo E8/E10, cod. 31)**
@@ -1188,6 +1216,8 @@ liberali in esame.
 15
 
 
+
+
 Dall’anno d’imposta 2025, per i soggetti con reddito complessivo superiore a euro 75.000, la
 
 
@@ -1272,12 +1302,16 @@ le carte di credito, di debito o prepagate ovvero sia indicata dalla ricevuta ri
 16
 
 
+
+
 |Tipologia|Documenti|
 |---|---|
 |Erogazioni liberali<br>a favore degli istituti scolastici<br>di ogni ordine e grado|- _Ricevuta del versamento bancario o postale da cui risulti anche il_<br>_beneficiario_<br>- _In caso di pagamento con carta di credito, carta di debito o carta_<br>_prepagata, estratto conto della banca o della società che gestisce tali_<br>_carte da cui risulti anche il beneficiario_<br>- _Nel caso di pagamento con assegno bancario o circolare ovvero_<br>_nell’ipotesi in cui dalla ricevuta del pagamento effettuato con le_<br>_modalità in precedenza definite non sia possibile individuare uno_<br>_degli elementi richiesti, ricevuta rilasciata dal beneficiario dalla_<br>_quale risulti anche il donante e la modalità di pagamento utilizzata_<br>_Dalle ricevute deve risultare il carattere di liberalità del pagamento_|
 
 
 17
+
+
 
 
 ## **Erogazioni liberali in denaro al Fondo per l’ammortamento dei titoli di Stato (Rigo E8/E10,** **cod. 35)**
@@ -1363,6 +1397,8 @@ contanti.
 18
 
 
+
+
 _**Documentazione da controllare e conservare**_
 
 
@@ -1411,6 +1447,8 @@ le carte di credito, di debito o prepagate ovvero sia indicata dalla ricevuta ri
 
 
 19
+
+
 
 
 ## **Erogazioni liberali in denaro a favore delle ONLUS, delle iniziative umanitarie,** **religiose o laiche (Rigo E8/E10, cod. 61)**
@@ -1491,6 +1529,8 @@ stessa ONLUS che percepisce l’erogazione certifica la spettanza della detrazio
 
 
 20
+
+
 
 
 _**Limite di detraibilità**_
@@ -1586,6 +1626,8 @@ altre norme agevolative.
 21
 
 
+
+
 Pertanto, il contribuente che fruisce della detrazione da indicare con il codice 61 nel rigo E8/E10, non
 
 
@@ -1679,12 +1721,16 @@ le carte di credito, di debito o prepagate ovvero sia indicata dalla ricevuta ri
 22
 
 
+
+
 |Tipologia|Documenti|
 |---|---|
 |Erogazioni liberali alle ONLUS<br>e alle iniziative umanitarie, religiose o laiche|- _Ricevuta del versamento bancario o postale_<br>- _In caso di pagamento con carta di credito, carta di debito o_<br>_carta prepagata, estratto conto della banca o della società che_<br>_gestisce tali carte_<br>- _Nel caso di pagamento con assegno bancario o circolare_<br>_ovvero nell’ipotesi in cui dalla ricevuta del pagamento_<br>_effettuato con le modalità in precedenza definite non sia_<br>_possibile individuare uno degli elementi richiesti ricevuta_<br>_rilasciata dal beneficiario dalla quale risulti anche la modalità_<br>_di pagamento utilizzata_<br>- _Dalle ricevute deve risultare il carattere di liberalità del_<br>_pagamento_|
 
 
 23
+
+
 
 
 ## **Erogazioni liberali in denaro in favore dei partiti politici (Rigo E8/E10, cod. 62)**
@@ -1770,6 +1816,8 @@ regionali e provinciali dello stesso partito, dotate di autonomia amministrativa
 
 
 24
+
+
 
 
 _**Limiti di detraibilità**_
@@ -1862,12 +1910,16 @@ le carte di credito, di debito o prepagate ovvero sia indicata dalla ricevuta ri
 25
 
 
+
+
 |Tipologia|Documenti|
 |---|---|
 |Erogazioni liberali a favore dei partiti politici|**- **_Ricevuta del versamento bancario o postale da cui risulti_<br>_anche il beneficiario_<br>_- In caso di pagamento con carta di credito, carta di debito o_<br>_carta prepagata, estratto conto della banca o della società che_<br>_gestisce tali carte da cui risulti anche il beneficiario_<br>_- Nel caso di pagamento con assegno bancario o circolare_<br>_ovvero nell’ipotesi in cui dalla ricevuta del pagamento_<br>_effettuato con le modalità in precedenza definite non sia_<br>_possibile individuare uno degli elementi richiesti, ricevuta_<br>_rilasciata dal beneficiario dalla quale risulti anche il donante_<br>_e la modalità di pagamento utilizzata_<br>**- **_Dalle ricevute deve risultare il carattere di liberalità del_<br>_pagamento_|
 
 
 26
+
+
 
 
 ## **Erogazioni liberali in denaro o natura a favore delle ONLUS, delle associazioni di** **promozione sociale e degli altri ETS iscritti nel RUNTS (Rigo E8/E10, cod. 71)**
@@ -1960,6 +2012,8 @@ https://servizi.lavoro.gov.it/runts/it-it/Lista-enti.
 27
 
 
+
+
 L’elenco delle ONLUS è disponibile nel sito dell’Agenzia delle entrate
 
 
@@ -2049,6 +2103,8 @@ volontariato e delle associazioni di promozione sociale (rigo E36);
 28
 
 
+
+
 - le erogazioni liberali in favore delle ONG che hanno mantenuto la qualifica di ONLUS e iscritte
 
 
@@ -2136,6 +2192,8 @@ contanti.
 29
 
 
+
+
 _**Documentazione da controllare e conservare**_
 
 
@@ -2184,6 +2242,8 @@ le carte di credito, di debito o prepagate ovvero sia indicata dalla ricevuta ri
 
 
 30
+
+
 
 
 ## **Erogazioni liberali a favore delle organizzazioni del volontariato (Rigo E8/E10, cod. 76)**
@@ -2271,6 +2331,8 @@ https://servizi.lavoro.gov.it/runts/it-it/Lista-enti.
 
 
 31
+
+
 
 
 Pertanto, il contribuente che fruisce della detrazione da indicare con il codice 76 nel rigo E8/E10, non
@@ -2369,6 +2431,8 @@ volontariato spetta fino a un determinato ammontare, tenendo conto del reddito c
 32
 
 
+
+
 numero dei figli a carico, sulla base delle indicazioni fornite nel paragrafo “ _Aspetti generali_ ”
 
 
@@ -2453,12 +2517,16 @@ di stima laddove prevista.
 33
 
 
+
+
 |Tipologia|Documenti|
 |---|---|
 |Erogazioni liberali<br>a favore delle organizzazioni del volontariato|- _Ricevuta del versamento bancario o postale da cui risulti anche_<br>_il beneficiario_<br>- _In caso di pagamento con carta di credito, carta di debito o carta_<br>_prepagata, estratto conto della banca o della società che gestisce_<br>_tali carte da cui risulti anche il beneficiario_<br>- _Nel caso di pagamento con assegno bancario o circolare ovvero_<br>_nell’ipotesi in cui dalla ricevuta del pagamento effettuato con le_<br>_modalità in precedenza definite non sia possibile individuare uno_<br>_degli elementi richiesti, ricevuta rilasciata dal beneficiario dalla_<br>_quale risultino anche il donante e la modalità di pagamento_<br>_utilizzata_<br>- _Dalle ricevute deve risultare il carattere di liberalità del_<br>_pagamento_<br>- _Per i beni in natura, documentazione attestante il valore normale_<br>_del bene (listini, tariffari o mercuriali, perizia, ecc.) e ricevuta_<br>_del donatario che contenga la descrizione analitica e dettagliata_<br>_dei beni donati con l’indicazione dei relativi valori_|
 
 
 34
+
+
 
 
 ## **Contributi ed erogazioni a favore di istituzioni religiose (Rigo E24)**
@@ -2543,6 +2611,8 @@ saranno determinate con decreto del Ministro dell’economia e delle finanze.
 
 
 35
+
+
 
 
 _**Limiti di deducibilità**_
@@ -2635,6 +2705,8 @@ società che gestisce tali carte.
 36
 
 
+
+
 Nel caso di pagamento con assegno bancario o circolare ovvero nell’ipotesi in cui dalla ricevuta del
 
 
@@ -2683,6 +2755,8 @@ Ebraiche in Italia vedi specifiche indicazioni nel paragrafo “ _Modalità di p
 
 
 37
+
+
 
 
 ## **Contributi, donazioni e oblazioni erogate alle ONG riconosciute idonee che operano nel** **campo della cooperazione con i Paesi in via di sviluppo (Rigo E26, cod. 7)**
@@ -2775,6 +2849,8 @@ agevolazioni ivi previste non potranno fruire per analoghe erogazioni liberali, 
 
 
 38
+
+
 
 
 dei soggetti indicati nell’art. 83 del Codice del Terzo settore, delle detrazioni o deduzioni previste da
@@ -2870,6 +2946,8 @@ beneficiario dalla quale risulti, inoltre, la modalità di pagamento utilizzata.
 39
 
 
+
+
 Occorre, inoltre, che dalla documentazione attestante il versamento sia possibile individuare il
 
 
@@ -2891,6 +2969,8 @@ le carte di credito, di debito o prepagate ovvero sia indicata dalla ricevuta ri
 
 
 40
+
+
 
 
 ## **Erogazioni liberali in denaro o in natura a favore di alcune fondazioni e associazioni** **riconosciute (Rigo E26, cod. 8)**
@@ -2985,6 +3065,8 @@ contenga la descrizione analitica e dettagliata dei beni donati con l’indicazi
 41
 
 
+
+
 _**Cumulabilità con altre agevolazioni**_
 
 
@@ -3069,12 +3151,16 @@ le carte di credito, di debito o prepagate ovvero sia indicata dalla ricevuta ri
 42
 
 
+
+
 |Tipologia|Documenti|
 |---|---|
 |Erogazioni liberali in denaro o in natura<br>a favore di alcune fondazioni<br>e associazioni riconosciute|- _Ricevuta del versamento bancario o postale da cui risulti anche il_<br>_beneficiario_<br>- _In caso di pagamento con carta di credito, carta di debito o carta_<br>_prepagata, estratto conto della banca o della società che gestisce_<br>_tali carte da cui risulti anche il beneficiario_<br>- _Nel caso di pagamento con assegno bancario o circolare ovvero_<br>_nell’ipotesi in cui dalla ricevuta del pagamento effettuato con le_<br>_modalità in precedenza definite non sia possibile individuare uno_<br>_degli elementi richiesti, ricevuta rilasciata dal beneficiario dalla_<br>_quale risultino anche il donante e la modalità di pagamento_<br>_utilizzata_<br>- _Dalle ricevute deve risultare il carattere di liberalità del_<br>_pagamento_<br>- _Per i beni in natura, documentazione attestante il valore normale_<br>_del bene (listini, tariffari o mercuriali, perizia, ecc.), e ricevuta del_<br>_donatario che contenga la descrizione analitica e dettagliata dei_<br>_beni donati con l’indicazione dei relativi valori_|
 
 
 43
+
+
 
 
 ## **Erogazioni liberali in denaro a favore di enti universitari, di ricerca pubblica e vigilati,** **nonché degli enti parco regionali e nazionali (Rigo E26, cod. 9)**
@@ -3163,6 +3249,8 @@ contanti.
 44
 
 
+
+
 _**Documentazione da controllare e conservare**_
 
 
@@ -3211,6 +3299,8 @@ le carte di credito, di debito o prepagate ovvero sia indicata dalla ricevuta ri
 
 
 45
+
+
 
 
 ## **Erogazioni liberali, donazioni e altri atti a titolo gratuito a favore di trust o fondi speciali** **(Rigo E26, cod. 12)**
@@ -3298,6 +3388,8 @@ contanti.
 46
 
 
+
+
 _**Documentazione da controllare e conservare**_
 
 
@@ -3346,6 +3438,8 @@ le carte di credito, di debito o prepagate ovvero sia indicata dalla ricevuta ri
 
 
 47
+
+
 
 
 ## **Erogazioni liberali in denaro o in natura in favore delle ONLUS, delle organizzazioni** **di volontariato, delle APS e degli altri ETS iscritti nel RUNTS (Rigo E36)**
@@ -3432,6 +3526,8 @@ consultare il sito del Ministero del lavoro e delle politiche sociali al _link_ 
 
 
 48
+
+
 
 
 **-** per gli enti diversi dalle ODV e dalle APS già iscritte nei vecchi registri, le erogazioni liberali da
@@ -3524,6 +3620,8 @@ https://servizi.lavoro.gov.it/runts/it-it/Lista-enti.
 
 
 49
+
+
 
 
 fondazioni, comitati ed enti individuati con decreto del Presidente del Consiglio dei Ministri nei
@@ -3620,6 +3718,8 @@ dell’art. 9 del TUIR.
 50
 
 
+
+
 Qualora il valore della cessione, singolarmente considerata, sia superiore ad euro 30.000, ovvero, nel
 
 
@@ -3683,6 +3783,8 @@ le carte di credito, di debito o prepagate ovvero sia indicata dalla ricevuta ri
 
 
 51
+
+
 
 
 ## **Donazioni effettuate all’ente ospedaliero “Ospedali Galliera” di Genova (Rigo E83,** **cod. 2)**

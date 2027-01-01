@@ -10,6 +10,7 @@ build/
 # Generati
 .cache/
 crawl-report.md
+verifica-report.md
 # index.sqlite è versionato per uso locale senza rebuild obbligatorio
 
 .env

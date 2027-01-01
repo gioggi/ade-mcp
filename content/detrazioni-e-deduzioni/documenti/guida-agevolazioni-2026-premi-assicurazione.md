@@ -38,6 +38,8 @@ Premi relativi alle assicurazioni aventi per oggetto il rischio di eventi calami
 1
 
 
+
+
 # **Premi di assicurazione (Rigo E8/E10, cod. 36, 38, 39, 51, 52 e 53)**
 
 _**Art. 15, comma 1, lett. f), del TUIR**_
@@ -135,6 +137,8 @@ La detrazione spetta al contribuente se:
 2
 
 
+
+
 Nel caso di polizze assicurative stipulate dal contraente relative all’autovettura, a copertura del rischio
 
 
@@ -211,6 +215,8 @@ quali compete il beneficio della detrazione ( _**Risoluzione 21.12.2007 n. 391/E
 
 
 3
+
+
 
 
 # **Premi relativi alle assicurazioni sulla vita e contro gli infortuni (Rigo E8/E10, cod. 36 e 51)**
@@ -302,6 +308,8 @@ raggiungimento di un reddito complessivo pari a euro 240.000.
 4
 
 
+
+
 _**Documentazione da controllare e conservare**_
 
 
@@ -359,6 +367,8 @@ assicurazione contenente tutti i requisiti richiesti.
 
 
 5
+
+
 
 
 # **Premi relativi alle assicurazioni finalizzate alla tutela delle persone con necessità di** **sostegno intensivo (Rigo E8/E10, cod. 38 e 52)**
@@ -456,6 +466,8 @@ numero dei figli a carico, sulla base delle indicazioni fornite nel paragrafo �
 6
 
 
+
+
 concernente “Oneri e spese per i quali spetta una detrazione dall’imposta lorda”. La detrazione
 
 
@@ -507,6 +519,8 @@ _**Documentazione da controllare e conservare**_
 
 
 7
+
+
 
 
 # **Premi relativi alle assicurazioni aventi per oggetto il rischio di non autosufficienza nel** **compimento degli atti della vita quotidiana (Rigo E8/E10, cod. 39 e 53)**
@@ -602,6 +616,8 @@ dell’impresa assicuratrice ad ogni scadenza, senza alcuna facoltà di recesso 
 
 
 8
+
+
 
 
 quest’ultima. In caso di polizze collettive stipulate dal datore di lavoro, la copertura del rischio
@@ -700,6 +716,8 @@ decresce fino ad azzerarsi al raggiungimento di un reddito complessivo pari a eu
 9
 
 
+
+
 _**Documentazione da controllare e conservare**_
 
 
@@ -759,6 +777,8 @@ conto, ecc.).
 10
 
 
+
+
 **TABELLA RIEPILOGATIVA CONDIZIONI**
 
 **E LIMITI DI DETRAIBILITÀ DELLE ASSICURAZIONI**
@@ -787,6 +807,8 @@ conto, ecc.).
 
 
 11
+
+
 
 
 # **Premi relativi alle assicurazioni aventi per oggetto il rischio di eventi calamitosi (Rigo** **E8/E10, cod. 43 e 54)**
@@ -878,6 +900,8 @@ indicati con il codice 54.
 12
 
 
+
+
 _**Limite di detraibilità**_
 
 
@@ -942,6 +966,8 @@ E8 a E10. L’importo deve comprendere le spese indicate nella sezione “Oneri 
 
 
 13
+
+
 
 
 _**Documentazione da controllare e conservare**_

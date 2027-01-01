@@ -84,6 +84,8 @@ Borsa di studio assegnata dalle regioni o dalle province autonome di Trento e Bo
 1
 
 
+
+
 # **Spese funebri (Rigo E8/E10, cod. 14)**
 
 _**Art. 15, comma 1, lett. d), del TUIR**_
@@ -182,6 +184,8 @@ euro 240.000.
 2
 
 
+
+
 Dall’anno d’imposta 2020 la detrazione per le spese funebri spetta a condizione che l’onere sia
 
 
@@ -234,6 +238,8 @@ dichiarazione di ripartizione della stessa sottoscritta anche dall’intestatari
 
 
 3
+
+
 
 
 # **Spese sostenute per gli addetti all’assistenza personale (Rigo E8/E10, cod. 15)**
@@ -317,6 +323,8 @@ fiscalmente a carico.
 
 
 4
+
+
 
 
 _**Tipologia di spesa ammessa**_
@@ -413,6 +421,8 @@ a 706) con il codice 15. La detrazione spetta comunque sulla parte di spesa non 
 5
 
 
+
+
 _**Documentazione da controllare e conservare**_
 
 
@@ -473,6 +483,8 @@ _**16.03.2005 n. 10/E, risposta 10.8**_ );
 
 
 6
+
+
 
 
 # **Spese per attività sportive praticate dai ragazzi (Rigo E8/E10, cod. 16)**
@@ -567,6 +579,8 @@ carico.
 7
 
 
+
+
 Detto importo deve essere inteso quale limite massimo riferito alla spesa complessivamente sostenuta
 
 
@@ -651,6 +665,8 @@ motoria non in palestra.
 8
 
 
+
+
 _**Documentazione da controllare e conservare**_
 
 
@@ -706,6 +722,8 @@ sufficiente ai fini della detrazione ( _**Circolare 13.05.2011 n. 20/E, risposta
 
 
 9
+
+
 
 
 # **Spese per l’intermediazione immobiliare (Rigo E8/E10, cod. 17)**
@@ -802,6 +820,8 @@ abitualmente. A tal fine rilevano le risultanze dei registri anagrafici o l’au
 10
 
 
+
+
 ai sensi dell’art. 47 del DPR n. 445 del 2000, con la quale il contribuente può attestare anche che
 
 
@@ -893,6 +913,8 @@ imposta.
 
 
 11
+
+
 
 
 Se l’acquisto è effettuato da più proprietari, la detrazione, calcolata nel limite citato, deve essere
@@ -994,6 +1016,8 @@ pagamenti con PagoPA, estratto conto, ecc.).
 12
 
 
+
+
 Con la circolare del 13 maggio 2011, n. 20/E, risposta 5.8, è stato precisato che:
 
 - la detrazione non spetta se la fattura rilasciata dall’intermediario immobiliare è intestata ad un
@@ -1029,6 +1053,8 @@ fattura venga specificato (o integrato) che l’onere è stato sostenuto solo da
 
 
 13
+
+
 
 
 # **Canoni di locazione sostenuti da studenti universitari fuori sede (Rigo E8/E10, cod. 18)**
@@ -1112,6 +1138,8 @@ di ricerca e corsi di specializzazione, sia in Italia che all’estero.
 
 
 14
+
+
 
 
 _**Limiti di detraibilità**_
@@ -1204,6 +1232,8 @@ _**13.05.2011 n. 20/E, risposta n. 5.10**_ ).
 15
 
 
+
+
 L’effettivo pagamento dei canoni dovrà essere verificato in sede di assistenza fiscale con l’esibizione,
 
 
@@ -1292,6 +1322,8 @@ considerando per entrambi quello più breve.
 
 
 16
+
+
 
 
 _**Corso di laurea presso un’università ubicata all’estero**_
@@ -1393,6 +1425,8 @@ mediante altri sistemi di pagamento “tracciabili”. Il contribuente dimostra 
 17
 
 
+
+
 pagamento “tracciabili” mediante le quietanze di pagamento da cui risulti l’utilizzo del mezzo di
 
 
@@ -1417,6 +1451,8 @@ _**Documentazione da controllare e conservare**_
 
 
 18
+
+
 
 
 # **Spese relative ai beni soggetti a regime vincolistico (Rigo E8/E10, cod. 25)**
@@ -1513,6 +1549,8 @@ Ministero.
 
 
 19
+
+
 
 
 _**Beneficiari della detrazione**_
@@ -1614,6 +1652,8 @@ _**risposta 1.8;**_ _e_ _**Circolare 24.02.1998 n. 57, paragrafo 5**_ ).
 20
 
 
+
+
 La riduzione della detrazione al 50 per cento è da intendersi riferita esclusivamente alla parte di spesa
 
 
@@ -1713,6 +1753,8 @@ sulla base delle indicazioni fornite nel paragrafo “Aspetti generali” concer
 21
 
 
+
+
 quali spetta una detrazione dall’imposta lorda”. Resta fermo che dall’anno d’imposta 2020, la
 
 
@@ -1752,6 +1794,8 @@ estratto conto, copia del bollettino postale o del MAV e dei pagamenti con PagoP
 
 
 22
+
+
 
 
 # **Spese sostenute dai sordi per i servizi di interpretariato (Rigo E8/E10, cod. 30)**
@@ -1846,6 +1890,8 @@ e documentato.
 23
 
 
+
+
 Devono essere comprese nell’importo anche le spese indicate nella CU 2026 (punti da 341 a 352) con
 
 
@@ -1876,6 +1922,8 @@ _**Documentazione da controllare e conservare**_
 
 
 24
+
+
 
 
 # **Spese sostenute per l’acquisto degli abbonamenti ai servizi di trasporto pubblico locale,** **regionale e interregionale (Rigo E8/E10, cod. 40)**
@@ -1959,6 +2007,8 @@ precompilata.
 
 
 25
+
+
 
 
 _**Tipologia di spesa**_
@@ -2060,6 +2110,8 @@ lorda”.
 26
 
 
+
+
 Resta fermo che dall’anno d’imposta 2020 la detrazione dall’imposta lorda per le spese sostenute per
 
 
@@ -2150,6 +2202,8 @@ del 2000 in cui sia indicato chi ha sostenuto la spesa.
 27
 
 
+
+
 Nella tabella seguente sono indicati i casi in cui è resa la dichiarazione sostitutiva.
 
 
@@ -2174,6 +2228,8 @@ Nella tabella seguente sono indicati i casi in cui è resa la dichiarazione sost
 
 
 28
+
+
 
 
 # **Spese per canoni di leasing di immobile da adibire ad abitazione principale (Rigo E14)**
@@ -2274,6 +2330,8 @@ L’importo massimo di spesa su cui calcolare la detrazione è diverso in relazi
 29
 
 
+
+
 In particolare _:_
 
 - per i giovani che alla data di stipula del contratto non hanno compiuto i 35 anni, la detrazione è
@@ -2371,6 +2429,8 @@ che cede il bene o effettua la prestazione di servizio. In alternativa, l’util
 30
 
 
+
+
 ricevuta della carta di debito o della carta di credito, copia bollettino postale, MAV, dei pagamenti
 
 
@@ -2432,6 +2492,8 @@ _**Documenti da controllare e conservare**_
 
 
 31
+
+
 
 
 # **Assegno periodico corrisposto al coniuge (Rigo E22)**
@@ -2532,6 +2594,8 @@ se non stabilito direttamente dal provvedimento dell’autorità giudiziaria, pu
 32
 
 
+
+
 _per relationem_ qualora il provvedimento preveda, ad esempio, l’obbligo di pagamento dell’importo
 
 
@@ -2607,6 +2671,8 @@ _**Documentazione da controllare e conservare**_
 
 
 33
+
+
 
 
 # **Altri oneri deducibili (Rigo E26, cod. 21)**
@@ -2707,6 +2773,8 @@ _**n.77/E**_ ).
 34
 
 
+
+
 Le spese sostenute per gli incontri _post_ -adottivi ai fini della verifica del corretto inserimento del
 
 
@@ -2783,6 +2851,8 @@ avuto inizio nel 2025 (art. 20, comma 2, del DPR n. 42 del 1988).
 35
 
 
+
+
 |Tipologia|Documenti|Col3|
 |---|---|---|
 |Canoni, livelli, censi ed altri oneri che gravano<br>sui redditi dei terreni e/o sui fabbricati<br>indicati in dichiarazione, compresi<br>i contributi ai consorzi obbligatori per legge<br>o in dipendenza dell’autorità giudiziaria,<br>con esclusione dei contributi agricoli unificati|- _Ricevute o bollettini postali che attestino il pagamento_|- _Ricevute o bollettini postali che attestino il pagamento_|
@@ -2794,6 +2864,8 @@ avuto inizio nel 2025 (art. 20, comma 2, del DPR n. 42 del 1988).
 
 
 36
+
+
 
 
 # **Spese per l’acquisto o la costruzione di abitazioni date in locazione (Rigo E32)**
@@ -2882,6 +2954,8 @@ novembre 2014 e i lavori di costruzione siano stati ultimati entro il 31 dicembr
 
 
 37
+
+
 
 
 La deduzione spetta se si verificano tutte le seguenti condizioni (art. 4 del d.i. 8 settembre 2015):
@@ -2980,6 +3054,8 @@ sviluppo economico 26 giugno 2009, ovvero ai sensi della normativa regionale, la
 38
 
 
+
+
 Ai fini della deduzione è necessario, inoltre, che:
 
 
@@ -3071,6 +3147,8 @@ spettante è pari a euro 300.000 da suddividere tra gli aventi diritto in base a
 
 
 39
+
+
 
 
 La deduzione spetta anche per gli interessi passivi pagati annualmente sui mutui contratti per
@@ -3171,6 +3249,8 @@ del TUIR, riconosciuta alle persone fisiche che acquistano un’unità immobilia
 40
 
 
+
+
 completamente ristrutturato da imprese di costruzione o cooperative edilizie, entro diciotto mesi
 
 
@@ -3198,6 +3278,8 @@ _**Documentazione da controllare e conservare**_
 
 
 41
+
+
 
 
 # **Somme restituite al soggetto erogatore in periodi di imposta diversi da quello in cui** **sono state assoggettate a tassazione (Rigo E33)**
@@ -3286,6 +3368,8 @@ _**Documentazione da controllare e conservare**_
 42
 
 
+
+
 # **Spese per l’arredo degli immobili giovani coppie (Rigo E58 – Sez. III C)**
 
 _**Art. 1, comma 75, della legge 28 dicembre 2015, n. 208 (legge di stabilità 2016)**_
@@ -3325,6 +3409,8 @@ Per i chiarimenti in merito all’agevolazione in commento si rinvia alla circol
 
 
 43
+
+
 
 
 # **Detrazioni per canoni di locazione relativi ad alloggi adibiti ad abitazione principale** **(Rigo E71)**
@@ -3408,6 +3494,8 @@ _bis_ e 1 _-ter_ dell’art. 16 del TUIR ( _**Circolare 04.04.2008 n. 34/E, risp
 44
 
 
+
+
 La detrazione è compatibile con la deduzione di cui all’art. 10, comma 3 _-bis_ ) _,_ del TUIR per
 
 
@@ -3445,6 +3533,8 @@ una parte dello stesso a carico del lavoratore.
 
 
 45
+
+
 
 
 # **_Detrazione per gli inquilini di alloggi adibiti ad abitazione principale (Rigo E71, cod. 1)_**
@@ -3544,6 +3634,8 @@ _**Documentazione da controllare e conservare**_
 46
 
 
+
+
 # **_Detrazione per alloggi locati con contratti in regime convenzionale (Rigo E71, cod. 2)_**
 
 _**Art. 16, comma 1, del TUIR**_
@@ -3640,6 +3732,8 @@ La detrazione è suddivisa in base ai cointestatari del contratto di locazione d
 
 
 47
+
+
 
 
 Il 15 marzo 2017 è entrato in vigore il decreto 16 gennaio 2017 del Ministro dei trasporti e delle
@@ -3741,6 +3835,8 @@ limite stabilito dall’accordo territoriale indicato nell’attestazione stessa
 48
 
 
+
+
 _**Documentazione da controllare e conservare**_
 
 
@@ -3753,6 +3849,8 @@ _**Documentazione da controllare e conservare**_
 
 
 49
+
+
 
 
 # **_Detrazione per canoni di locazione spettante ai giovani per l’abitazione destinata a propria_** **_residenza (Rigo E71, cod. 4)_**
@@ -3847,6 +3945,8 @@ ai sensi di legge.
 50
 
 
+
+
 La detrazione è suddivisa in base ai cointestatari del contratto di locazione dell’abitazione principale.
 
 
@@ -3884,6 +3984,8 @@ Per ulteriori chiarimenti si rinvia alla circolare n. 9/E del 2022, paragrafo 5.
 
 
 51
+
+
 
 
 # **Detrazione per lavoratori dipendenti che trasferiscono la residenza per motivi di lavoro** **(Rigo E72)**
@@ -3979,6 +4081,8 @@ sussiste più tale qualifica.
 52
 
 
+
+
 Il lavoratore, inoltre, deve essere titolare di un contratto di locazione, che può essere di qualunque
 
 
@@ -4065,6 +4169,8 @@ _**Documentazione da controllare e conservare**_
 53
 
 
+
+
 # **Detrazione per le spese di mantenimento dei cani guida (Rigo E81)**
 
 _**Art. 15, comma 1-quater, del TUIR**_
@@ -4135,6 +4241,8 @@ _**Documentazione da controllare e conservare**_
 
 
 54
+
+
 
 
 # **Borsa di studio assegnata dalle regioni o dalle province autonome di Trento e Bolzano** **(Rigo E83 cod. 1)**

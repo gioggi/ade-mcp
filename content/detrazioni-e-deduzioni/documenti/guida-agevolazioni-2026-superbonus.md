@@ -109,6 +109,8 @@ _Documentazione da controllare e conservare ....................................
 1
 
 
+
+
 # **Superbonus (Righi E41/E56 quadro E sez. IIIA, IIIB, IIIC e Righi E61/E62, quadro E,** **sez. IV)**
 
 _**Artt. 119 e 121 del decreto-legge 19 maggio 2020, n. 34**_
@@ -205,6 +207,8 @@ rimborso.
 
 
 2
+
+
 
 
 La disciplina del _Superbonus_ è stata più volte modificata con riferimento ai soggetti beneficiari della
@@ -312,6 +316,8 @@ Per maggiori approfondimenti si rimanda alla _**Circolare 27 maggio 2022, n. 19/
 3
 
 
+
+
 _**Soggetti che possono fruire della detrazione**_
 
 
@@ -408,6 +414,8 @@ di proprietà esclusiva dei singoli condòmini.
 
 
 4
+
+
 
 
 In caso di interventi realizzati sulle parti comuni di un edificio in condominio, le relative spese
@@ -512,6 +520,8 @@ fruire anche delle agevolazioni fiscali. In tale ipotesi, ne risponderà eventua
 5
 
 
+
+
 corretta fruizione del _Superbonus_, esclusivamente il condòmino o i condòmini che ne hanno fruito,
 
 
@@ -602,6 +612,8 @@ nell’anno 2024 e del 65 per cento per quelle sostenute nell’anno 2025.
 
 
 6
+
+
 
 
 Al ricorrere di una delle sopra elencate condizioni, restano valide le disposizioni previgenti con
@@ -698,6 +710,8 @@ immobiliari destinate a residenza ricomprese nell'edificio sia superiore al 50 p
 
 
 7
+
+
 
 
 Inoltre, analogamente a quanto precisato con riferimento agli edifici in condominio, ai fini della
@@ -799,6 +813,8 @@ risultare dai titoli abilitativi, se previsti, ovvero da una dichiarazione sosti
 8
 
 
+
+
 effettuata nei modi e nei termini previsti dal decreto del Presidente della Repubblica 28 dicembre
 
 
@@ -898,6 +914,8 @@ effettuati su immobili residenziali di proprietà della predetta società che co
 9
 
 
+
+
 all’impresa. Ciò anche nell’ipotesi in cui il socio sia detentore dell’immobile oggetto di interventi
 
 
@@ -995,6 +1013,8 @@ prestazione energetica.
 
 
 10
+
+
 
 
 L’agevolazione spetta anche a fronte di interventi realizzati mediante demolizione e ricostruzione
@@ -1099,6 +1119,8 @@ alla “ _ristrutturazione edilizia_ ”.
 11
 
 
+
+
 Si ricorda, infatti, che la qualificazione dell’intervento edilizio deve essere effettuata dall’Ente locale
 
 
@@ -1199,6 +1221,8 @@ primi (c.d. interventi “ _trainati_ ”), riguardanti:
 
 
 12
+
+
 
 
 posseduti da un unico proprietario o in comproprietà da più persone fisiche (sia “ _trainanti_ ” sia
@@ -1303,6 +1327,8 @@ più alta ( _**Circolare 23.06.2022 n. 23/E, paragrafo 2.2**_ ) _**.**_
 13
 
 
+
+
 Pertanto, se per effetto dei vincoli ai quali l’edificio è sottoposto o dei regolamenti edilizi, urbanistici
 
 
@@ -1400,6 +1426,8 @@ _Superbonus_ autonomamente, indipendentemente dalla circostanza che la stessa fa
 
 
 14
+
+
 
 
 condominio o disponga di parti comuni con altre unità abitative, ad esempio il tetto. Con tale
@@ -1503,6 +1531,8 @@ da terreno di utilizzo non esclusivo (ad esempio, i pascoli), non essendo rileva
 15
 
 
+
+
 pubblica o privata e/o esclusiva del possessore dell’unità immobiliare all’accesso in questione;
 
 - all’immobile si accede da strada privata di altra proprietà gravata da servitù di passaggio a servizio
@@ -1587,6 +1617,8 @@ sono convogliati verso un depuratore comune ( _**Circolare 23.06.2022 n. 23/E, p
 
 
 16
+
+
 
 
 Ai fini dell’applicazione del _Superbonus_, la contestuale sussistenza del requisito della « _indipendenza_
@@ -1682,6 +1714,8 @@ Per ulteriori chiarimenti si rinvia alla _**Circolare 13 giugno 2023, n. 13/E**_
 17
 
 
+
+
 _**Unità collabenti, unità in corso di costruzione e unità in corso di definizione**_
 
 
@@ -1770,6 +1804,8 @@ _**paragrafo 2.3**_ ).
 
 
 18
+
+
 
 
 _**Ruderi e diruti**_
@@ -1872,6 +1908,8 @@ per tali immobili - per gli interventi di efficienza energetica - sia comunque d
 19
 
 
+
+
 una relazione tecnica, che nello stato iniziale l'edificio era dotato di un impianto di riscaldamento
 
 
@@ -1964,6 +2002,8 @@ partire dal 6 ottobre 2020.
 
 
 20
+
+
 
 
 In merito al superamento del 25 per cento della superficie disperdente lorda, si precisa che:
@@ -2063,6 +2103,8 @@ l’edificio, se lo stesso è composto da più di 8 unità.
 21
 
 
+
+
 Ad esempio, nel caso in cui l’edificio sia composto da 15 unità immobiliari, il limite di spesa
 
 
@@ -2150,6 +2192,8 @@ per 8 (euro 160.000) ed euro 15.000 per 7 (euro 105.000).
 
 
 22
+
+
 
 
 Rientrano altresì gli interventi di sostituzione di impianti di climatizzazione esistenti su edifici
@@ -2243,6 +2287,8 @@ e alla bonifica dell’impianto sostituito.
 
 
 23
+
+
 
 
 Ai fini dell’accesso al _Superbonus,_ gli interventi di isolamento termico delle superfici opache e/o di
@@ -2342,6 +2388,8 @@ adeguamento e di “messa a norma” dell’impianto esistente, in ottemperanza 
 24
 
 
+
+
 _**Interventi antisismici**_
 
 
@@ -2439,6 +2487,8 @@ percentuale di detrazione del 110 per cento (da indicare nel Rigo da E8 a E10, c
 
 
 25
+
+
 
 
 _**Superbonus e contributi per la ricostruzione**_
@@ -2541,6 +2591,8 @@ nei processi di ricostruzione di rinunciare ai contributi per la ricostruzione.
 26
 
 
+
+
 Questa dichiarazione costituisce condizione essenziale per usufruire delle agevolazioni fiscali.
 
 
@@ -2635,6 +2687,8 @@ conclusi.
 
 
 27
+
+
 
 
 Le spese sostenute per gli interventi “ _trainanti_ ” devono essere effettuate nell’arco temporale di
@@ -2736,6 +2790,8 @@ ad energia radiante, scaldacqua unifamiliari, se fissi e quando la somma delle p
 28
 
 
+
+
 focolare degli apparecchi al servizio della singola unità immobiliare è maggiore o uguale a 15 kW
 
 
@@ -2835,6 +2891,8 @@ adeguamento e di “messa a norma” dell’impianto esistente, in ottemperanza 
 29
 
 
+
+
 Sono invece agevolabili gli interventi riguardanti i microcogeneratori, quand’anche siano alimentati
 
 
@@ -2930,6 +2988,8 @@ dell’energia prodotta dall’impianto medesimo ( _**Circolare 23.06.2022 n. 23
 
 
 30
+
+
 
 
 L’applicazione della maggiore aliquota è subordinata alla:
@@ -3032,6 +3092,8 @@ _costruzione_ ”( _**Circolare 23.06.2022 n. 23/E, paragrafo 3.4.3).**_
 31
 
 
+
+
 Ciò implica, ad esempio, che se l'impianto fotovoltaico è installato successivamente
 
 
@@ -3093,6 +3155,8 @@ capacità di accumulo del sistema di accumulo.
 
 
 32
+
+
 
 
 _**Infrastrutture per la ricarica di veicoli elettrici**_
@@ -3194,6 +3258,8 @@ In particolare, per gli interventi iniziati prima del 1° gennaio 2021, il _Supe
 33
 
 
+
+
 ammontare massimo delle spese pari a euro 3.000. Il limite è annuale ed è riferito a ciascun intervento
 
 
@@ -3291,6 +3357,8 @@ un costo caratterizzato da un’immediata correlazione con gli interventi che da
 34
 
 
+
+
 detrazione, in quanto gli adempimenti amministrativi rientrano tra gli ordinari obblighi posti a carico
 
 
@@ -3385,6 +3453,8 @@ imposta in virtù del particolare meccanismo di tassazione che prevede una deduz
 
 
 35
+
+
 
 
 Il _Superbonus_ non spetta ai soggetti che non possiedono redditi imponibili i quali, inoltre, non
@@ -3484,6 +3554,8 @@ suddivisione in più immobili di un’unica unità abitativa, per l’individuaz
 
 
 36
+
+
 
 
 devono essere considerate le unità immobiliari censite in Catasto all’inizio degli interventi edilizi e
@@ -3588,6 +3660,8 @@ contributi che hanno concorso a formare il reddito in capo al contribuente.
 37
 
 
+
+
 L’indennizzo assicurativo corrisposto a seguito del verificarsi di un evento che ha comportato un
 
 
@@ -3682,6 +3756,8 @@ indicato nell’accordo successivamente formalizzato.
 
 
 38
+
+
 
 
 Resta inteso che, qualora vi sia stato un accordo tra le parti, sia in sede di atto di compravendita che
@@ -3782,6 +3858,8 @@ medesimo intervento o anche per parti di esso, di altre agevolazioni; pertanto, 
 39
 
 
+
+
 un intervento ai sensi del predetto comma 344 impedisce al contribuente di fruire del _Superbonus_,
 
 
@@ -3876,6 +3954,8 @@ sostenute nel 2025 oggetto della comunicazione di esercizio delle opzioni di ces
 
 
 40
+
+
 
 
 _**Adempimenti**_
@@ -3983,6 +4063,8 @@ _Superbonus_ non può essere disconosciuto nell'ipotesi in cui si proceda alla r
 41
 
 
+
+
 mediante un nuovo bonifico bancario/postale nel quale sono riportati, in maniera corretta, i dati
 
 
@@ -4083,6 +4165,8 @@ _luogo di effettuazione degli interventi_ »;
 42
 
 
+
+
 requisiti tecnici richiesti e comprende la congruità delle spese sostenute in relazione agli interventi
 
 
@@ -4180,6 +4264,8 @@ risultato è raggiunto solo per alcuni edifici oggetto di ulteriori interventi �
 
 
 43
+
+
 
 
 possono accedere al _Superbonus_ solo i condòmini che possiedono le unità immobiliari all’interno
@@ -4287,6 +4373,8 @@ _immobiliare_ » ( _**Circolare 22.12.2020 n. 30/E, risposta 5.2.6**_ ).
 44
 
 
+
+
 È necessario richiedere, sia ai fini dell’utilizzo diretto in dichiarazione del _Superbonus_ che
 
 
@@ -4384,6 +4472,8 @@ di fine lavori.
 45
 
 
+
+
 Per gli interventi antisismici, le asseverazioni e le attestazioni sono depositate presso lo sportello
 
 
@@ -4474,6 +4564,8 @@ Ministro della giustizia del 17 giugno 2016 ovvero tra le “attività propedeut
 46
 
 
+
+
 _**Documentazione da controllare e conservare**_
 
 
@@ -4489,6 +4581,8 @@ _**Documentazione da controllare e conservare**_
 47
 
 
+
+
 |Tipologia|Documenti|
 |---|---|
 |Altre condizioni soggettive<br>− Possesso di redditi imponibili in Italia<br>− Destinazione dell’unità immobiliare<br>(persone fisiche)<br>− Limitazione a 2 unità immobiliari<br>(persone fisiche)<br>− ASD e SSD|− _Dichiarazione sostitutiva dell’atto di notorietà, resa ai sensi dell’art._<br>_47 del d.P.R. n. 445 del 2000, che attesti il possesso di redditi_<br>_imponibili in Italia_<br>− _Dichiarazione sostituiva dell’atto di notorietà, resa ai sensi dell’art._<br>_47 del D.P.R. n. 445 del 2000, che attesti che l’immobile oggetto di_<br>_intervento non è un bene strumentale, merce o patrimoniale,_<br>− _Dichiarazione sostitutiva dell’atto di notorietà, resa ai sensi dell’art._<br>_47 del D.P.R. n. 445 del 2000, che attesti che l’immobile oggetto di_<br>_interventi di efficientamento energetico ammessi al Superbonus nella_<br>_misura del 50 per cento della detrazione in quanto adibito_<br>_promiscuamente all'esercizio dell'arte, della professione o all'esercizio_<br>_dell'attività commerciale anche occasionale_<br>− _Dichiarazione sostitutiva dell’atto di notorietà, resa ai sensi dell’art._<br>_47 del D.P.R. n. 445 del 2000, che attesti che il Superbonus è richiesto_<br>_per un massimo di 2 unità immobiliari relativamente agli interventi di_<br>_efficientamento energetico_<br>− _Dichiarazione sostitutiva dell’atto di notorietà, resa ai sensi dell’art._<br>_47 del D.P.R. n. 445 del 2000, che attesti che il Superbonus è limitato_<br>_ai lavori destinati ai soli immobili o parti di immobili adibiti a_<br>_spogliatoi_<br>− _Dichiarazione sostitutiva dell’atto di notorietà, resa ai sensi dell’art._<br>_47 del D.P.R. n. 445 del 2000, attestante il rispetto del limite massimo_<br>_di spesa ammissibile_<br>− _Dichiarazione sostitutiva dell’atto di notorietà, resa ai sensi dell’art._<br>_47 del D.P.R. n. 445 del 2000, attestante la presenza o meno di altri_<br>_contributi riferiti agli stessi lavori o che le spese agevolate sono state_<br>_calcolate al netto di tali eventuali altri contributi_<br>− _Dichiarazione sostitutiva dell’atto di notorietà, resa ai sensi dell’art._<br>_47 del D.P.R. n. 445 del 2000, attestante che gli interventi_<br>_consistano/non consistano nella mera prosecuzione di interventi_<br>_iniziati in anni precedenti_|
@@ -4496,6 +4590,8 @@ _**Documentazione da controllare e conservare**_
 
 
 48
+
+
 
 
 |Tipologia|Documenti|

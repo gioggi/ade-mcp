@@ -40,6 +40,8 @@ _Interessi relativi a prestiti o mutui agrari (Rigo E8/E10, cod. 11, 47 e 56)_ _
 1
 
 
+
+
 # **Interessi passivi per mutui**
 
 _**Art. 15, comma 1, lett. a) e b), del TUIR**_
@@ -125,6 +127,8 @@ costituito un deposito presso il notaio in un dato anno e il notaio depositario 
 
 
 2
+
+
 
 
 nell’anno successivo, le spese sono detraibili dall’imposta dovuta per l’anno di costituzione del
@@ -220,6 +224,8 @@ prevista per gli interessi passivi per i mutui contratti per l’acquisto dell�
 3
 
 
+
+
 relazione alle spese rimborsate, in quanto le stesse non possono essere considerate effettivamente
 
 
@@ -313,6 +319,8 @@ nelle ricevute rilasciate dagli istituti di credito, non sono sempre riportati t
 4
 
 
+
+
 Dall’anno d’imposta 2020 la detrazione per le spese per interessi passivi di mutuo spetta a condizione
 
 
@@ -395,6 +403,8 @@ di mutuo stipulati entro il 31 dicembre 2024.
 
 
 5
+
+
 
 
 # **_Interessi per mutui ipotecari per l’acquisto dell’abitazione principale (Rigo E7)_**
@@ -495,6 +505,8 @@ destinazione dell’immobile a dimora abituale deve essere effettiva e richiede 
 6
 
 
+
+
 (ad esempio, trasloco mobili, acquisto mobili, spostamento di persone) rese difficoltose per effetto
 
 
@@ -591,6 +603,8 @@ condizione che l’immobile non venga locato.
 
 
 7
+
+
 
 
 La detrazione degli interessi passivi su mutuo in commento per le Forze armate e Forze di polizia è
@@ -693,6 +707,8 @@ detrazione solo se ha adibito l’immobile ad abitazione principale entro sei me
 8
 
 
+
+
 dell’acquisto. Se, invece, a tale data il termine semestrale risultava pendente, per fruire della
 
 
@@ -770,6 +786,8 @@ detrazione degli interessi passivi spetta anche ai soggetti che non siano titola
 
 
 9
+
+
 
 
 La detrazione spetta soltanto al soggetto che dall’atto di acquisto risulti essere “proprietario” o “nudo
@@ -871,6 +889,8 @@ pagamento del mutuo e di immissione in possesso e non al momento del formale att
 10
 
 
+
+
 redatto dal notaio o a quello dell’acquisto ( _**Circolare 01.06.1999 n. 122, risposta 1.2.2**_ ). In questi
 
 
@@ -965,6 +985,8 @@ abitazione ( _**Circolare 12.06.2002 n. 50/E, risposta 4.4**_ ).
 
 
 11
+
+
 
 
 Un contribuente che possiede l’abitazione in cui dimora abitualmente ed abbia contratto un mutuo
@@ -1066,6 +1088,8 @@ finché permangono i requisiti richiesti dalla norma; la detrazione sarà calcol
 12
 
 
+
+
 massimo di euro 2.000. Il coniuge cedente, invece, potrà fruire della detrazione solo con riferimento
 
 
@@ -1165,6 +1189,8 @@ con riferimento alla quota residua di capitale del mutuo estinto, maggiorata del
 13
 
 
+
+
 correlati con l’estinzione del vecchio mutuo e l’accensione del nuovo ( _**Risoluzione 14.11.2007 n.**_
 
 
@@ -1261,6 +1287,8 @@ capitale dato a mutuo
 14
 
 
+
+
 Esempi:
 
 
@@ -1346,6 +1374,8 @@ dell’immobile.
 
 
 15
+
+
 
 
 Ai fini dell’applicazione della formula, tra le spese e gli oneri accessori connessi all’acquisto, sebbene
@@ -1441,6 +1471,8 @@ al 31 dicembre 2021;
 16
 
 
+
+
 - con il codice 57 per interessi per mutui ipotecari per acquisto di abitazione principale stipulati dal
 
 
@@ -1534,6 +1566,8 @@ onere 57.
 17
 
 
+
+
 _**Accollo del mutuo**_
 
 
@@ -1624,6 +1658,8 @@ _**20/E, risposta 1.2**_ ).
 
 
 18
+
+
 
 
 In linea generale, in caso di successione a causa di morte, la detrazione spetta agli eredi, compreso il
@@ -1720,6 +1756,8 @@ dalla legge è possibile riconoscere la detrazione degli interessi per l’acqui
 19
 
 
+
+
 _**Acquisto di immobili oggetto di ristrutturazione**_
 
 
@@ -1812,6 +1850,8 @@ da quello risultante dai registri anagrafici).
 
 
 20
+
+
 
 
 In caso di acquisto di tre unità immobiliari (A/2 adibita ad abitazione principale, A/3 in fase di
@@ -1913,6 +1953,8 @@ mutuo contratto per l’acquisto del primo immobile effettivamente adibito ad ab
 21
 
 
+
+
 In considerazione dell’analogia con l’acquisto di immobili locati, la detrazione spetta anche per gli
 
 
@@ -1949,6 +1991,8 @@ idonee a soddisfare i requisiti di tracciabilità.
 22
 
 
+
+
 _**Documentazione da controllare e conservare**_
 
 
@@ -1966,6 +2010,8 @@ _**Documentazione da controllare e conservare**_
 23
 
 
+
+
 |Tipologia|Documenti|
 |---|---|
 |Mutui contratti<br>dal 1/1/2001<br>per l’acquisto<br>dell’unità<br>immobiliare locata<br>e destinata<br>ad abitazione<br>principale|- _Ricevute quietanzate o certificazione annuale della banca relative alle rate di mutuo pagate_<br>_nel 2025 o estratto conto bancario o postale_<br>- _Contratti di mutuo dal quale deve risultare che il finanziamento è stato concesso per_<br>_l’acquisto dell’immobile da adibire ad abitazione principale_<br>- _Contratto di acquisto dell’immobile per verificare sia i vincoli temporali previsti sia_<br>_l’importo (spesa sostenuta per l’acquisto) riportato sull’atto che, se pur maggiorato di_<br>_eventuali oneri correlati all’acquisto, risultasse inferiore al capitale erogato, renderà_<br>_necessario il riproporzionamento degli interessi alla minore spesa sostenuta_<br>- _Idonea documentazione degli oneri accessori all’acquisto sostenuti (anche in caso di_<br>_riparametrazione degli interessi)_<br>- _Atto di intimazione di licenza o di sfratto per finita locazione notificato entro tre mesi dalla_<br>_data di acquisto_<br>- _Autocertificazione che attesti che l’immobile acquistato è stato adibito ad abitazione_<br>_principale nei termini previsti dalla norma e che tale condizione sussista anche nel 2025._<br>_Ove mancante nel contratto di mutuo, l’autocertificazione deve contenere la motivazione per_<br>_la quale lo stesso è stato contratto_|
@@ -1974,6 +2020,8 @@ _**Documentazione da controllare e conservare**_
 
 
 24
+
+
 
 
 # **_Interessi relativi a mutui ipotecari stipulati prima del 1993 per l’acquisto di altri immobili_** **_(Rigo E8/E10, cod. 8)_**
@@ -2068,6 +2116,8 @@ rilasciata dalla cooperativa intestataria del mutuo. In generale, se la motivazi
 25
 
 
+
+
 contratto di mutuo e qualora anche la banca mutuante non sia in grado di rilasciare una espressa
 
 
@@ -2150,6 +2200,8 @@ idonee a soddisfare i requisiti di tracciabilità.
 26
 
 
+
+
 _**Documentazione da controllare e conservare**_
 
 
@@ -2163,6 +2215,8 @@ _**Documentazione da controllare e conservare**_
 
 
 27
+
+
 
 
 # **_Interessi relativi a mutui contratti nel 1997 per recupero edilizio (Rigo E8/E10, cod. 9)_**
@@ -2255,6 +2309,8 @@ diverso dal precedente.
 
 
 28
+
+
 
 
 Il diritto alla detrazione spetta a condizione che il contratto di mutuo sia stato stipulato con lo specifico
@@ -2350,6 +2406,8 @@ di pagamento “tracciabili”.
 29
 
 
+
+
 Le ricevute quietanzate rilasciate dal soggetto che ha erogato il mutuo (banche o poste) relative alle
 
 
@@ -2377,6 +2435,8 @@ _**Documentazione da controllare e conservare**_
 
 
 30
+
+
 
 
 # **_Interessi relativi a mutui ipotecari per la costruzione dell’abitazione principale (Rigo_** **_E8/E10, cod. 10, 46 e 55)_**
@@ -2469,6 +2529,8 @@ coniuge ( _**Circolare 21.05.2014 n. 11/E, risposta 3.2**_ ).
 
 
 31
+
+
 
 
 La detrazione degli interessi passivi, in caso di ristrutturazione edilizia, compete in presenza di un
@@ -2566,6 +2628,8 @@ normativa e, in particolare, da coloro che a tale data avevano iniziato i lavori
 32
 
 
+
+
 Considerato che la certezza della data di inizio lavori è fondamentale per la verifica del rispetto della
 
 
@@ -2660,6 +2724,8 @@ stato stipulato per realizzare gli interventi di costruzione o di ristrutturazio
 
 
 33
+
+
 
 
 della documentazione comprovante l’effettivo sostenimento delle spese di realizzazione degli
@@ -2762,6 +2828,8 @@ per l’acquisto;
 34
 
 
+
+
 - se l’immobile è adibito ad abitazione principale oltre due anni dall’acquisto ma entro sei mesi
 
 
@@ -2855,6 +2923,8 @@ fini della detrazione.
 
 
 35
+
+
 
 
 Il diritto alla detrazione si perde al verificarsi di una delle seguenti ipotesi:
@@ -2962,6 +3032,8 @@ relativi a mutui ipotecari per la costruzione dell’abitazione principale spett
 36
 
 
+
+
 ammontare, tenendo conto del reddito complessivo e del numero dei figli a carico, sulla base delle
 
 
@@ -3014,6 +3086,8 @@ _**Documentazione da controllare e conservare**_
 
 
 37
+
+
 
 
 # **_Interessi relativi a prestiti o mutui agrari (Rigo E8/E10, cod. 11, 47 e 56)_**
@@ -3109,6 +3183,8 @@ rilevanti ai fini della detraibilità degli interessi passivi.
 
 
 38
+
+
 
 
 La detrazione spetta solo al soggetto intestatario del contratto di prestito o mutuo agrario.

@@ -73,6 +73,8 @@ Credito d’imposta contributo unificato (Rigo G15, cod. 18) ...................
 1
 
 
+
+
 # **Credito d’imposta per il riacquisto della prima casa (Rigo G1)**
 
 _**Art. 7, commi 1 e 2, della legge 23 dicembre 1998, n. 448**_
@@ -174,6 +176,8 @@ all’emergenza epidemiologica da COVID-19, con lo scopo di impedire la decadenz
 2
 
 
+
+
 I termini di cui sopra sono stati ulteriormente sospesi, dal 1° aprile 2022 e fino al 30 ottobre 2023, ad
 
 
@@ -269,6 +273,8 @@ credito d’imposta spetta anche a coloro che hanno acquistato l’abitazione da
 
 
 3
+
+
 
 
 sulla base della normativa vigente fino al 22 maggio 1993 (e che, quindi, non hanno
@@ -371,6 +377,8 @@ dell’art. 24 del d.l. n. 23 del 2020.
 4
 
 
+
+
 L’agevolazione compete anche nell’ipotesi in cui venga acquistato un nuovo immobile, qualora
 
 
@@ -469,6 +477,8 @@ ammonta al minore degli importi dei tributi applicati. Con riferimento all’imp
 5
 
 
+
+
 sia al primo che al secondo acquisto agevolato, occorre ovviamente tenere conto non solo
 
 
@@ -519,6 +529,8 @@ _**Documentazione da controllare e conservare**_
 
 
 6
+
+
 
 
 # **Credito d’imposta per canoni di locazione non percepiti ( Rigo G2)**
@@ -614,6 +626,8 @@ non riscossi.
 7
 
 
+
+
 Nell’effettuare le operazioni di riliquidazione si deve tener conto della rendita catastale degli
 
 
@@ -689,6 +703,8 @@ _**Documentazione da controllare e conservare**_
 
 
 8
+
+
 
 
 # **Credito d’imposta per il reintegro delle anticipazioni sui fondi pensione (Rigo G3)**
@@ -783,6 +799,8 @@ _**Documentazione da controllare e conservare**_
 9
 
 
+
+
 # **Credito d’imposta per i redditi prodotti all’estero (Rigo G4)**
 
 _**Art. 165 del TUIR**_
@@ -864,6 +882,8 @@ quadro CE presente nel Fascicolo 3 del predetto modello.
 
 
 10
+
+
 
 
 _**Requisiti**_
@@ -958,6 +978,8 @@ _**02.03.2016 n. 3/E, risposta 1.14**_ ).
 11
 
 
+
+
 Si chiarisce che la documentazione a sostegno dei presupposti deve essere acquisita dal sostituto di
 
 
@@ -991,6 +1013,8 @@ _**Documentazione da controllare e conservare**_
 
 
 12
+
+
 
 
 # **Credito d’imposta per gli immobili colpiti dal sisma in Abruzzo ( Rigo G5/G6)**
@@ -1086,6 +1110,8 @@ degli immobili non spetta per i beni alienati dopo il 6 aprile 2009 a soggetti p
 13
 
 
+
+
 dai parenti o dagli affini entro il quarto grado, dall’altra parte dell’unione civile o dal convivente di
 
 
@@ -1162,6 +1188,8 @@ _**Documentazione da controllare e conservare**_
 
 
 14
+
+
 
 
 # **Credito d’imposta prima casa under 36 (Rigo G8-Sez. VI)**
@@ -1249,6 +1277,8 @@ catastali e delle tasse sulle concessioni governative (art. 64, comma 8).
 
 
 15
+
+
 
 
 _**Soggetti interessati**_
@@ -1346,6 +1376,8 @@ attestazione in corso di validità o di aver già provveduto a richiederla, medi
 
 
 16
+
+
 
 
 apposita DSU in data anteriore o almeno contestuale alla stipula dell’atto. A tal fine, è opportuno che
@@ -1448,6 +1480,8 @@ e delle imposte ipotecaria e catastale nella misura fissa di euro 50 ciascuna, i
 17
 
 
+
+
 non soggetto ad IVA, ai sensi dell’art. 10 del d.lgs. n. 23 del 2011; pagamento dell’imposta con
 
 
@@ -1532,6 +1566,8 @@ l. n. 448 del 1998 potrà, quindi, comunque maturare in caso di successiva alien
 
 
 18
+
+
 
 
 _**Requisiti**_
@@ -1621,6 +1657,8 @@ di trasferimento emesso all’esito di un procedimento giudiziale (ad es. un’a
 
 
 19
+
+
 
 
 Le agevolazioni “prima casa _under_ 36” non spettano se il contribuente acquisisce il diritto
@@ -1716,6 +1754,8 @@ effettuato l’acquisto stesso ( _**Circolare 14.10.2021 n. 12, paragrafo 3**_ )
 20
 
 
+
+
 Ai sensi dell’art. 3, comma 12- _quaterdecies_, del d.l. n. 215 del 2023, il credito d’imposta per le
 
 
@@ -1777,6 +1817,8 @@ _**Documentazione da controllare e conservare**_
 
 
 21
+
+
 
 
 # **Credito d’imposta per le erogazioni liberali a sostegno della cultura ( Art bonus ) (Rigo** **G9-Sez. VII)**
@@ -1864,6 +1906,8 @@ di sostenere l’attività concertistica e corale dell’Ente.
 
 
 22
+
+
 
 
 _**Soggetti interessati**_
@@ -1960,6 +2004,8 @@ qualora vi siano soggetti (anche privati) concessionari o affidatari del bene st
 
 
 23
+
+
 
 
 - finanziare le attività sopra indicate, attraverso iniziative di raccolta di fondi per un progetto,
@@ -2061,6 +2107,8 @@ dell’articolo 20 del predetto d.m. 23 dicembre 2024, sono riconosciuti contrib
 24
 
 
+
+
 FUS agli organismi dello spettacolo che svolgono “attività liriche ordinarie”, ossia che
 
 
@@ -2143,6 +2191,8 @@ n. 83 del 2014 come, ad esempio, l’erogazione per l’acquisto di beni cultura
 
 
 25
+
+
 
 
 _**Adempimenti per la fruizione del credito**_
@@ -2244,6 +2294,8 @@ qualora risulti a carico del donante, può essere versata in aggiunta all’impo
 26
 
 
+
+
 oppure addebitata mediante il suo scorporo dall’importo complessivamente trasferito al soggetto
 
 
@@ -2339,6 +2391,8 @@ contemporanea di qualità, e che non producano, coproducano o allestiscano spett
 27
 
 
+
+
 Va, altresì, specificato che non rappresenta un’erogazione liberale valida ai fini del riconoscimento
 
 
@@ -2384,6 +2438,8 @@ _**Documentazione da controllare e conservare**_
 
 
 28
+
+
 
 
 # **Credito d’imposta APE (Rigo G15, cod. 2)**
@@ -2481,6 +2537,8 @@ mensilmente all’erario.
 29
 
 
+
+
 Nei punti 381 e 382 della CU 2026 sono riportati, rispettivamente, l’ammontare del credito usufruito
 
 
@@ -2505,6 +2563,8 @@ _**Documentazione da controllare e conservare**_
 
 
 30
+
+
 
 
 # **Credito d’imposta per l’incremento dell’occupazione (Rigo G15, cod. 6)**
@@ -2557,6 +2617,8 @@ _**Documentazione da controllare e conservare**_
 
 
 31
+
+
 
 
 # **Credito d’imposta per le erogazioni liberali a sostegno della scuola (S chool bonus ) (Rigo** **G15, cod. 7)**
@@ -2643,6 +2705,8 @@ ciascun periodo d’imposta.
 32
 
 
+
+
 Il credito d’imposta è ripartito in 3 quote annuali di pari importo. La parte della quota annuale non
 
 
@@ -2667,6 +2731,8 @@ _**Documentazione da controllare e conservare**_
 
 
 33
+
+
 
 
 # **Credito di imposta per la sanificazione e l’acquisto di dispositivi di protezione (Rigo** **G15, cod. 9)**
@@ -2724,6 +2790,8 @@ Per i chiarimenti in merito all’agevolazione in commento si rinvia alla circol
 
 
 34
+
+
 
 
 # **Credito d’imposta per depuratori acqua e riduzione consumo di plastica (Rigo G15,** **cod. 10)**
@@ -2809,6 +2877,8 @@ previsto, l’ammontare massimo del credito d’imposta fruibile è pari al cred
 
 
 35
+
+
 
 
 nella comunicazione validamente presentata dal soggetto beneficiario moltiplicato per la percentuale
@@ -2907,6 +2977,8 @@ fattura o di un documento commerciale nel quale deve essere riportato il codice 
 36
 
 
+
+
 richiedente il credito (cfr. provvedimento del Direttore dell’Agenzia delle entrate prot. n. 153000 del
 
 
@@ -2953,6 +3025,8 @@ predetti documenti il codice fiscale del soggetto richiedente il credito.
 
 
 37
+
+
 
 
 # **Credito d’imposta per le spese sostenute per fruire di attività fisica adattata (Rigo G15,** **cod. 12)**
@@ -3048,6 +3122,8 @@ Con provvedimento del Direttore dell’Agenzia delle entrate del 24 marzo 2023, 
 38
 
 
+
+
 Il credito d’imposta non è cumulabile con altre agevolazioni di natura fiscale aventi ad oggetto le
 
 
@@ -3097,6 +3173,8 @@ _**Documentazione da controllare e conservare**_
 
 
 39
+
+
 
 
 # **Credito d’imposta per erogazioni liberali in favore delle fondazioni ITS Academy (Rigo G15,** **cod. 14 e 15)**
@@ -3184,6 +3262,8 @@ erogazioni.
 40
 
 
+
+
 |Documenti da controllare e conservare|Col2|
 |---|---|
 |**Tipologia**|**Documenti**|
@@ -3191,6 +3271,8 @@ erogazioni.
 
 
 41
+
+
 
 
 # **Credito d’imposta mediazioni per la conciliazione di controversie civili e commerciali (Rigo** **G15, cod.16)**
@@ -3277,6 +3359,8 @@ I crediti d’imposta sono utilizzabili a partire dalla data di ricevimento dell
 42
 
 
+
+
 I crediti d’imposta in esame possono essere utilizzati in compensazione, tramite modello F24
 
 
@@ -3329,6 +3413,8 @@ _**Documentazione da controllare e conservare**_
 
 
 43
+
+
 
 
 # **Credito d’imposta per negoziazione e arbitrato (Rigo G 15, cod. 17)**
@@ -3421,6 +3507,8 @@ attribuzione e riconoscimento del credito d’imposta negoziazione e arbitrato.
 44
 
 
+
+
 La domanda deve essere presentata, a pena di inammissibilità, tramite la piattaforma accessibile dal
 
 
@@ -3494,6 +3582,8 @@ _**Documentazione da controllare e conservare**_
 
 
 45
+
+
 
 
 # **Credito d’imposta contributo unificato (Rigo G15, cod. 18)**
@@ -3584,6 +3674,8 @@ contribuente nella successiva dichiarazione dei redditi.
 
 
 46
+
+
 
 
 La parte del credito non utilizzata (rigo 157 del Modello 730-3/2026 o rigo RN47, col. 56, del modello

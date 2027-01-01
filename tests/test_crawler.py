@@ -20,7 +20,7 @@ from ade_mcp.crawler.meta import (
     normalizza_url,
     unisce_sillabe,
 )
-from ade_mcp.crawler.pdf import pdf_a_markdown, rimuove_link_non_web
+from ade_mcp.crawler.pdf import pdf_a_markdown, quota_persa, rimuove_link_non_web
 from ade_mcp.crawler.robots import interpreta_robots
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -541,6 +541,14 @@ def test_pdf_link_javascript_rimossi() -> None:
         "art. 9 del TUIR. e [sito](https://www.agenziaentrate.gov.it/portale) "
         "[posta](mailto:a@example.invalid) file"
     )
+
+
+def test_pdf_quota_persa() -> None:
+    pagina = " ".join(f"parola{i}" for i in range(40))
+    assert quota_persa(pagina, pagina) == 0.0
+    assert quota_persa(pagina, " ".join(f"parola{i}" for i in range(20))) == 0.5
+    # Pagine quasi vuote (intestazioni, numeri di pagina): non si giudicano.
+    assert quota_persa("solo poche parole qui", "") == 0.0
 
 
 def test_cli_senza_fonti(tmp_path: Path, capsys: pytest.CaptureFixture[str]) -> None:

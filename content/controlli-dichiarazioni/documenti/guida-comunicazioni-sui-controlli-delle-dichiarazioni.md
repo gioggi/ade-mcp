@@ -30,6 +30,8 @@ PRECEDENTE CON QUELLA RISULTANTE DAL RIORDINO NORMATIVO.
 [VAI A TROVATU](https://trovatu.finanze.gov.it/app/cerca)
 
 
+
+
 # **COMUNICAZIONI SUI CONTROLLI** **DELLE DICHIARAZIONI**
 
 ( **gennaio 2025)**
@@ -80,6 +82,8 @@ Decadenza dalla rateizzazione ..................................................
 
 
 
+
+
 # **1. IL CONTROLLO DELLE DICHIARAZIONI**
 
 ## **Tipologie di controllo**
@@ -113,6 +117,17 @@ Tipologie di controllo delle dichiarazioni
 
 
 
+|CONTROLLO|Col2|Col3|Col4|A QUALI DICHIARAZIONI|IN COSA CONSISTE|Col7|
+|---|---|---|---|---|---|---|
+|CONTROLLO|CONTROLLO|||SI APPLICA|SI APPLICA|SI APPLICA|
+||||||||
+|automatico|automatico||a tutte le dichiarazioni presentate|a tutte le dichiarazioni presentate|procedura automatizzata di<br>liquidazione di imposte, contributi,<br>premi e rimborsi, sulla base dei dati e<br>degli elementi direttamente desumibili<br>dalle dichiarazioni e di quelli risultanti<br>nell’Anagrafe tributaria|<br> <br>|
+||||||||
+|formale|formale|||alle dichiarazioni dei redditi<br>|<br>riscontro dei dati indicati<br>nella dichiarazione con i documenti<br>che attestano la correttezza<br>dei dati dichiarati||
+|formale|formale|||selezionate a livello centrale in base<br>|selezionate a livello centrale in base<br>|selezionate a livello centrale in base<br>|
+|formale|formale|||a criteri fondati sull’analisi del<br>|a criteri fondati sull’analisi del<br>|a criteri fondati sull’analisi del<br>|
+|formale|formale|||rischio|rischio|rischio|
+||||||||
 
 
 
@@ -139,6 +154,8 @@ produrre documenti.
 
 In pratica, prima di far recapitare al contribuente la cartella di pagamento, quando
 dall’attività di controllo emerge una maggiore imposta rispetto a quella indicata nella
+
+
 
 
 
@@ -173,6 +190,8 @@ contraddittorio.
 Sulla base degli elementi istruttori acquisiti, la pretesa erariale (maggiore base
 imponibile e maggiore imposta) è portata formalmente a conoscenza del contribuente
 con l’avviso di accertamento.
+
+
 
 
 
@@ -238,6 +257,8 @@ Corrispettivi” - sezione Consultazione - L’Agenzia scrive.
 
 
 
+
+
 Le comunicazioni di irregolarità sono inviate:
 
 
@@ -299,6 +320,8 @@ all’utilizzo del servizio “Cassetto fiscale delegato”.
 
 
 
+
+
 ## **Le comunicazioni emesse a seguito del controllo formale**
 
 Il controllo formale delle dichiarazioni dei redditi è effettuato in base a quanto prevede
@@ -352,6 +375,8 @@ veri e propri atti impositivi, anzi, la loro funzione è rendere noti i risultat
 consentire al contribuente di regolarizzare la propria posizione, usufruendo della riduzione
 delle sanzioni ed evitando l’iscrizione a ruolo e l’emissione della cartella. Pertanto, non sono
 impugnabili autonomamente dinanzi alle Corti di giustizia tributaria.
+
+
 
 
 
@@ -414,6 +439,8 @@ di quella ordinaria.
 
 
 
+
+
 Il contribuente può usufruire della medesima riduzione anche a seguito della
 rideterminazione da parte dell’ufficio della pretesa comunicata, qualora segnali,
 tempestivamente, la presenza di eventuali dati ed elementi non considerati o
@@ -464,6 +491,8 @@ Tale sanzione è ridotta alla metà ( 12,50% ) se il versamento è effettuato co
 non superiore a 90 giorni. Se si effettua il pagamento con un ritardo non superiore a
 15 giorni la sanzione è ulteriormente ridotta a un quindicesimo ( 0,833% ) per ciascun
 giorno di ritardo.
+
+
 
 
 
@@ -527,6 +556,8 @@ Sanzione ridotta per i versamenti tardivi effettuati a partire dal 1° settembre
 
 
 
+
+
 Termini e sanzioni per regolarizzare le comunicazioni contenenti violazioni commesse in data
 antecedente il 1° settembre 2024
 
@@ -582,6 +613,8 @@ Sanzione ridotta per i versamenti tardivi effettuati in data antecedente il 1° 
 |14|14%|4,67%|
 |da 15 a 90|15%|5,00%|
 |oltre 90|30%|10,00%|
+
+
 
 
 
@@ -645,6 +678,8 @@ da seguire.
 
 
 
+
+
 Se non si possiedono le credenziali di accesso SPID, CIE e CNS, è possibile
 rivolgersi all’ufficio competente dell’Agenzia delle entrate, previo appuntamento
 [(prenotazione che può essere effettuata online nella pagina “Prenotazione](https://www.agenziaentrate.gov.it/portale/prenota-un-appuntamento)
@@ -703,6 +738,8 @@ l’imposta, le sanzioni ridotte e gli interessi legali entro 90 giorni dalla sc
 
 
 
+
+
 Per il versamento delle sanzioni e degli interessi dovuti per il ravvedimento devono
 essere utilizzati i codici tributo istituiti dall’Agenzia delle entrate con la risoluzione n.
 132/2011.
@@ -721,6 +758,8 @@ TIPOLOGIA DI ATTO CODICE TRIBUTO SANZIONE CODICE TRIBUTO INTERESSI
 |Art. 36-bis - TFR|8931|1981|
 ||||
 |Art. 36-bis - Arretrati|8932|1982|
+
+
 
 
 
@@ -787,6 +826,8 @@ rateazione
 
 
 
+
+
 Chi ha ricevuto una comunicazione degli esiti del controllo automatizzato o formale
 delle dichiarazioni e intende predisporre un piano di pagamento rateale può utilizzare il
 servizio “ Predisposizione di un nuovo piano di rateazione ”.
@@ -848,6 +889,8 @@ essere utilizzati i codici tributo istituiti dall’Agenzia delle entrate con la
 
 
 
+
+
 Codici tributo per il pagamento della sanzione e degli interessi dovuti a titolo di ravvedimento
 
 
@@ -894,6 +937,8 @@ imposta, interessi e sanzioni in misura piena sono iscritti a ruolo.
 
 
 
+
+
 # **4. PER SAPERNE DI PIÙ**
 
 
@@ -934,6 +979,8 @@ Decreto legislativo n. 158 del 24 settembre 2015 (Revisione del sistema sanziona
 razionalizzazione delle norme in materia di riscossione) – [Articolo 3 (Inadempimenti](https://def.finanze.it/DocTribFrontend/getAttoNormativoDetail.do?ACTION=getArticolo&id=%7b0A048710-6C1B-4E7A-8C61-1AE03C402699%7d&codiceOrdinamento=200000300000000&articolo=Articolo%203)
 nei pagamenti delle somme dovute a seguito dell’attività di controllo dell’Agenzia delle
 entrate)
+
+
 
 
 

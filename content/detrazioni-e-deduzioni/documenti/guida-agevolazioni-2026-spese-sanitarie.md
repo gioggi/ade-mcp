@@ -47,6 +47,8 @@ Spese mediche e di assistenza specifica per le persone con disabilità (Rigo E25
 1
 
 
+
+
 # **Spese sanitarie**
 
 _**Art. 15, commi 1, lett. c), e 2, del TUIR**_
@@ -139,6 +141,8 @@ di cui all’art. 1, comma 7, del decreto legislativo 30 dicembre 1992, n. 502.
 2
 
 
+
+
 Le spese sanitarie per le quali la detrazione d’imposta spetta nella misura del 19 per cento,
 
 
@@ -216,6 +220,8 @@ da strutture private accreditate al SSN (art. 1, commi 679 e 680, della legge di
 
 
 3
+
+
 
 
 Tenuto conto che la deroga prevista all’effettuazione di pagamenti con sistemi “tracciabili” per
@@ -314,6 +320,8 @@ slovena _._
 4
 
 
+
+
 È ammessa alla detrazione la spesa sostenuta all’estero comprovata da una documentazione redatta
 
 
@@ -409,6 +417,41 @@ punto 442 della CU 2026.
 5
 
 
+
+
+**Esempio** :
+
+
+importo dei contributi versati € 5.000,00
+
+
+spese mediche sostenute € 10.000,00
+
+
+spese rimborsate € 8.000,00
+
+
+Spese ammesse in detrazione:
+
+
+importo non rimborsato dalla cassa sanitaria € 2.000,00 (10.000,00 – 8.000,00)
+
+
+quota detraibile spese rimborsate € 2.216,00 ( ***** )
+
+
+Totale spese ammesse in detrazione **€ 4.216,00**
+
+
+( ***** ) eccedenza dei contributi versati rispetto al limite massimo (5.000,00 – 3.615,20) = **€ 1.384,80**
+
+
+1.384,80/5.000,00 (importo complessivo contributi versati) = **27,70%**
+
+
+27,70% x 8.000 = **€ 2.216,00**
+
+
 Ovviamente, in queste ipotesi la detrazione viene riconosciuta solo nei limiti sopra evidenziati, in
 
 
@@ -449,6 +492,8 @@ del lotto, da donazioni e liberalità, e quindi non concorrono alla formazione d
 
 
 6
+
+
 
 
 Non sono detraibili le spese rimborsate ai magistrati in pensione da parte dell’Istituto nazionale di
@@ -534,6 +579,8 @@ essere richiesta e visionata.
 
 
 7
+
+
 
 
 # **_Spese sanitarie (Rigo E1)_**
@@ -626,6 +673,8 @@ _**17.02.2010 n. 10/E**_ ).
 
 
 8
+
+
 
 
 La natura del prodotto “farmaco” può essere identificata anche mediante le codifiche utilizzate ai fini
@@ -727,6 +776,8 @@ private accreditate al SSN.
 9
 
 
+
+
 Non è previsto, invece, l’obbligo di effettuazione del pagamento mediante sistemi di pagamento
 
 
@@ -799,6 +850,8 @@ supervisione ( _**Circolare 02.03.2016 n. 3/E, risposta 1.1**_ ).
 
 
 10
+
+
 
 
 Sono da ricomprendere tra le spese specialistiche detraibili gli esami e le terapie di seguito elencati a
@@ -878,6 +931,8 @@ _**risposta 1.2**_ ).
 
 
 11
+
+
 
 
 Nell’ipotesi in cui le spese inerenti la prestazione medica siano certificate da più documenti, emessi
@@ -968,6 +1023,8 @@ _**21.05.2014 n. 11/E, risposta 2.1**_ ).
 
 
 12
+
+
 
 
 Le prestazioni del massofisioterapista sono detraibili se rese da soggetti che:
@@ -1066,6 +1123,8 @@ dalle autorità competenti in materia sanitaria, in quanto ascrivibili a trattam
 13
 
 
+
+
 - prestazioni chiropratiche per le quali è richiesto, inoltre, che le stesse siano eseguite in centri
 
 
@@ -1148,6 +1207,8 @@ _**12.06.2009 n. 155/E**_ ).
 
 
 14
+
+
 
 
 La spesa per gli interventi di procreazione medicalmente assistita (PMA) è detraibile da entrambi i
@@ -1247,6 +1308,8 @@ risultino ancora iscritti entro il termine di presentazione della dichiarazione)
 15
 
 
+
+
 ad esaurimento istituiti presso gli ordini dei tecnici sanitari di radiologia medica e delle professioni
 
 
@@ -1295,6 +1358,8 @@ da strutture private accreditate al SSN.
 16
 
 
+
+
 _**Documentazione da controllare e conservare**_
 
 
@@ -1326,6 +1391,8 @@ _**Documentazione da controllare e conservare**_
 
 
 
+
+
 |Tipologia|Documenti|
 |---|---|
 |Prestazioni professionali di cui al d.m.<br>29/03/2001|- _Ricevuta fiscale o fattura della spesa sostenuta rilasciata dal_<br>_professionista sanitario da cui risulti la relativa figura_<br>_professionale e la descrizione della prestazione sanitaria resa_<br>- _Documentazione fiscale in forma di ticket se la prestazione è resa_<br>_nell’ambito del SSN_<br>- _Se la prestazione non è resa da strutture pubbliche o private_<br>_accreditate al SSN l’utilizzo dei sistemi di pagamento_<br>_“tracciabili” può essere attestato mediante l’annotazione in_<br>_fattura, ricevuta fiscale o documento commerciale, da parte del_<br>_percettore delle somme che effettua la prestazione di servizio_<br>- _In mancanza di tale documentazione: ricevuta del versamento_<br>_bancario o postale, ricevuta del pagamento effettuato tramite_<br>_carta di debito o credito, estratto conto, copia bollettino postale_<br>_o del MAV e dei pagamenti con PagoPA o con applicazioni via_<br>_smartphone tramite Istituti di moneta elettronica autorizzati_|
@@ -1333,6 +1400,8 @@ _**Documentazione da controllare e conservare**_
 
 
 18
+
+
 
 
 |Tipologia|Documenti|
@@ -1344,6 +1413,8 @@ _**Documentazione da controllare e conservare**_
 19
 
 
+
+
 |Tipologia|Documenti|
 |---|---|
 |Prestazioni rese dal massaggiatore capo<br>bagnino degli stabilimenti idroterapici|- _Ricevuta fiscale o fattura della spesa sostenuta rilasciata dal_<br>_professionista_<br>- _Prescrizione medica che ne attesti la finalità sanitaria_<br>- _Se la prestazione non è resa da strutture pubbliche o private_<br>_accreditate al SSN l’utilizzo di sistemi di pagamento “tracciabili”_<br>_può essere attestato mediante l’annotazione in fattura, ricevuta_<br>_fiscale o documento commerciale, da parte del percettore delle_<br>_somme che effettua la prestazione di servizio. In mancanza di tale_<br>_documentazione, ricevuta del versamento bancario o postale,_<br>_ricevuta del pagamento effettuato tramite carta di debito o_<br>_credito, estratto conto, copia bollettino postale o del MAV e dei_<br>_pagamenti con PagoPA o con applicazioni via smartphone_<br>_tramite Istituti di moneta elettronica autorizzati_|
@@ -1352,6 +1423,8 @@ _**Documentazione da controllare e conservare**_
 
 
 20
+
+
 
 
 _**Prestazioni chirurgiche, incluso il trapianto di organi, e ricoveri collegati a interventi chirurgici;**_
@@ -1454,6 +1527,8 @@ da delibere regionali.
 21
 
 
+
+
 Infine, non rientrano tra le spese detraibili quelle sostenute per il trasporto in ambulanza, mentre lo
 
 
@@ -1489,6 +1564,8 @@ _**Documentazione da controllare e conservare**_
 
 
 22
+
+
 
 
 |Tipologia|Documenti|
@@ -1547,6 +1624,8 @@ Rientrano in questa categoria, secondo la nozione sopra delineata:
 
 
 23
+
+
 
 
 - gli occhiali da vista e le lenti a contatto, con esclusione delle spese sostenute per l’impiego di
@@ -1646,6 +1725,8 @@ marcatura CE;
 24
 
 
+
+
 - per i dispositivi medici non compresi in tale elenco, invece, occorre che il dispositivo stesso
 
 
@@ -1700,10 +1781,107 @@ elenco nel sistema “Banca dati dei dispositivi medici” pubblicato sul sito d
 25
 
 
+
+
 Di seguito si riporta l’elenco dei dispositivi medici di uso più comune:
 
 
+**1)** **Esempi di Dispositivi Medici**
+
+
+Lenti oftalmiche correttive dei difetti visivi
+
+
+Montature per lenti correttive dei difetti visivi
+
+
+Occhiali premontati per presbiopia
+
+
+Apparecchi acustici
+
+
+Cerotti, bende, garze e medicazioni avanzate
+
+
+Siringhe
+
+
+Termometri
+
+
+Apparecchio per aerosol
+
+
+Apparecchi per la misurazione della pressione arteriosa
+
+
+Penna pungidito e lancette per il prelievo di sangue capillare ai fini della misurazione della glicemia
+
+
+Pannoloni per incontinenza
+
+
+Prodotti ortopedici (ad es. tutori, ginocchiere, cavigliere, stampelle e ausili per la deambulazione in generale ecc.)
+
+
+Ausili per persone con disabilità (ad es. cateteri, sacche per urine, padelle ecc.)
+
+
+Lenti a contatto
+
+
+Soluzioni per lenti a contatto
+
+
+Prodotti per dentiere (ad es. creme adesive, compresse disinfettanti, ecc.)
+
+
+Materassi ortopedici e materassi antidecubito
+
+
+**2) Esempi di Dispositivi Medico Diagnostici in Vitro (IVD)**
+
+
+Contenitori campioni (urine, feci)
+
+
+Test di gravidanza
+
+
+Test di ovulazione
+
+
+Test menopausa
+
+
+Strisce/Strumenti per la determinazione del glucosio
+
+
+Strisce/Strumenti per la determinazione del colesterolo totale, HDL e LDL
+
+
+Strisce/Strumenti per la determinazione dei trigliceridi
+
+
+Test autodiagnostici per le intolleranze alimentari
+
+
+Test autodiagnosi prostata PSA
+
+
+Test autodiagnosi per la determinazione del tempo di protrombina (INR)
+
+
+Test per la rilevazione di sangue occulto nelle feci
+
+
+Test autodiagnosi per la celiachia
+
+
 26
+
+
 
 
 Le mascherine chirurgiche ricadono nell’ambito dei dispositivi medici di cui al regolamento europeo
@@ -1805,6 +1983,8 @@ che lo stesso ha la marcatura CE e la conformità alla normativa europea.
 27
 
 
+
+
 Le spese sostenute per i dispositivi medici sono detraibili anche se non sono acquistati in farmacia
 
 
@@ -1868,6 +2048,8 @@ protesi fanno parte della più ampia categoria dei dispositivi medici.
 28
 
 
+
+
 _**Documentazione da controllare e conservare**_
 
 
@@ -1882,6 +2064,8 @@ _**Documentazione da controllare e conservare**_
 
 
 29
+
+
 
 
 # **_Spese sanitarie relative a patologie esenti dalla partecipazione alla spesa sanitaria_** **_pubblica (Rigo E1 colonna 1)_**
@@ -1979,6 +2163,8 @@ strutture pubbliche o da strutture private accreditate al SSN.
 30
 
 
+
+
 _**Documentazione da controllare e conservare**_
 
 
@@ -2013,6 +2199,8 @@ il codice 1.
 
 
 31
+
+
 
 
 # **_Spese sanitarie per familiari non a carico affetti da patologie esenti (Rigo E2)_**
@@ -2110,6 +2298,8 @@ il codice 2.
 32
 
 
+
+
 _**Documentazione da controllare e conservare**_
 
 
@@ -2122,6 +2312,8 @@ _**Documentazione da controllare e conservare**_
 
 
 33
+
+
 
 
 # **_Spese sanitarie per persone con disabilità (Rigo E3)_**
@@ -2225,6 +2417,8 @@ abitazioni ( _**Circolare 24.02.1998 n. 57, paragrafo 5**_ ; e _**Circolare 15.0
 34
 
 
+
+
 7. l’adattamento dell’ascensore per renderlo idoneo a contenere la carrozzella;
 
 
@@ -2321,6 +2515,8 @@ nuovi certificati rilasciati dalle Commissioni mediche integrate.
 35
 
 
+
+
 Qualora il contribuente sia in possesso di verbali di invalidità o disabilità rilasciati anteriormente al
 
 
@@ -2411,6 +2607,8 @@ regime applicabile delle spese sostenute in Italia ( _**Circolare 13.05.2011 n. 
 36
 
 
+
+
 _**Limiti di detraibilità**_
 
 
@@ -2466,6 +2664,8 @@ _**Documentazione da controllare e conservare**_
 37
 
 
+
+
 |Tipologia|Documenti|
 |---|---|
 |Acquisto di sussidi tecnici informatici<br>(_fax_, _modem_, _computer_, telefonino,<br>telefoni a viva voce, schermi a tocco,<br>tastiere espanse e costi di abbonamento<br>al servizio di soccorso rapido telefonico,<br>componenti di cucine per facilitare il<br>controllo dell’ambiente)|- _Fattura/ricevuta fiscale relativa alla spesa sostenuta intestata alla_<br>_persona con disabilità o al familiare, di cui la persona con disabilità_<br>_risulta a carico fiscalmente, che ha sostenuto l’onere_<br>- _Se la prestazione non è resa da strutture pubbliche o private accreditate al_<br>_SSN l’utilizzo di sistemi di pagamento “tracciabili” può essere attestato_<br>_mediante l’annotazione in fattura, ricevuta fiscale o documento_<br>_commerciale, da parte del percettore delle somme che effettua la_<br>_prestazione di servizio. In mancanza di tale documentazione, ricevuta del_<br>_versamento bancario o postale, ricevuta del pagamento effettuato tramite_<br>_carta di debito o credito, estratto conto, copia bollettino postale o del MAV_<br>_e dei pagamenti con PagoPA o con applicazioni via smartphone tramite_<br>_Istituti di moneta elettronica autorizzati_<br>- _Certificazione del medico curante che attesti che quel sussidio serve per_<br>_facilitare l’autosufficienza e la possibilità di integrazione della persona_<br>_con disabilità o specifica prescrizione autorizzativa rilasciata dal medico_<br>_specialista della azienda sanitaria locale di appartenenza dalla quale_<br>_risulti il collegamento funzionale tra il sussidio tecnico ed informatico e_<br>_la menomazione di cui è affetto il soggetto, richiesta dal d.m.. 14 marzo_<br>_1998 per l’aliquota IVA agevolata, se tale collegamento funzionale non è_<br>_presente nelle certificazioni rilasciate dalla Commissione medica_<br>_integrata_<br>- _Certificazione attestante la minorazione fisica, psichica o sensoriale,_<br>_stabilizzata o progressiva, rilasciata dalla Commissione di cui all’art. 4_<br>_della l. n. 104 del 1992 o da Commissioni mediche pubbliche incaricate ai_<br>_fini del riconoscimento dell’invalidità civile, di lavoro, di guerra. Per i_<br>_grandi invalidi di guerra di cui all’art. 14 del TU n. 915 del 1978 e per i_<br>_soggetti ad essi equiparati, è sufficiente presentare il provvedimento_<br>_definitivo (decreto) di concessione della pensione privilegiata_<br>- _È possibile autocertificare il possesso della documentazione attestante il_<br>_riconoscimento della sussistenza delle condizioni personali di disabilità_|
@@ -2473,6 +2673,8 @@ _**Documentazione da controllare e conservare**_
 
 
 38
+
+
 
 
 # **_Spese per l’acquisto di veicoli per persone con disabilità (Rigo E4)_**
@@ -2565,6 +2767,8 @@ per mettere la persona con disabilità in condizione di accedervi e devono poter
 
 
 39
+
+
 
 
 connettere alla necessità di utilizzo da parte della persona con disabilità, con ridotte o impedite
@@ -2661,6 +2865,8 @@ veicolo e non sono rateizzabili ( _**Circolare 24.04.2015 n. 17/E, risposta 4.8*
 40
 
 
+
+
 Nel caso in cui, per una sopravvenuta disabilità, sia necessario adattare un veicolo acquistato in
 
 
@@ -2751,6 +2957,8 @@ _**25.01.2007 n. 8/E**_ ).
 
 
 41
+
+
 
 
 La situazione di disabilità con necessità di sostegno elevato o molto elevato (art. 3, comma 3, della l.
@@ -2852,6 +3060,8 @@ l’accertamento di invalidità, sia sostituita da altre forme di “assistenza�
 42
 
 
+
+
 accompagnamento (ad esempio, il ricovero presso una struttura sanitaria con retta a totale carico di
 
 
@@ -2900,6 +3110,8 @@ _**3/E**_ ).
 43
 
 
+
+
 _**Tabella riepilogo acquisto veicolo**_
 
 
@@ -2916,6 +3128,8 @@ _**Tabella riepilogo acquisto veicolo**_
 
 
 44
+
+
 
 
 
@@ -3027,6 +3241,8 @@ dell’indennità di accompagnamento (art. 30, comma 7, della l. n. 388 del 2000
 45
 
 
+
+
 - non vedente (art. 6 della l. n. 488 del 1999 e art. 50 della l. n. 342 del 2000); per non vedente, ai
 
 
@@ -3126,6 +3342,8 @@ agevolazioni, possono presentare, in sostituzione della fotocopia della patente 
 46
 
 
+
+
 certificato attestante le ridotte o impedite capacità motorie, copia semplice della patente posseduta,
 
 
@@ -3203,6 +3421,8 @@ _Non è agevolabile l’acquisto di quadricicli leggeri, cioè delle “minicar�
 
 
 47
+
+
 
 
 La detrazione spetta anche per l’acquisto di veicoli elettrici, e per l’acquisto di veicoli ibridi, modelli
@@ -3299,6 +3519,8 @@ carburante e il lubrificante), purché sostenute entro i 4 anni dall’acquisto 
 
 
 48
+
+
 
 
 La detrazione per le spese per l’acquisto di veicoli per persone con disabilità compete per l’intero
@@ -3400,6 +3622,8 @@ dall’applicazione delle stesse. La disposizione non si applica quando la perso
 49
 
 
+
+
 seguito di mutate necessità legate alla propria disabilità, cede il veicolo per acquistarne un altro sul
 
 
@@ -3490,6 +3714,8 @@ integrativo.
 50
 
 
+
+
 _**Documentazione da controllare e conservare**_
 
 
@@ -3504,6 +3730,8 @@ _**Documentazione da controllare e conservare**_
 51
 
 
+
+
 |Tipologia|Documenti|
 |---|---|
 ||_l’accertamento della condizione di disabilità che attesti la grave e_<br>_permanente limitazione della capacità di deambulazione o da altra_<br>_Commissione medica pubblica che attesti la gravità della patologia e_<br>_faccia esplicito riferimento all’impossibilità di deambulare in modo_<br>_autonomo o senza l’aiuto di un accompagnatore (ivi comprese le_<br>_pluriamputazioni)_<br>- _è possibile autocertificare il possesso della documentazione attestante_<br>_il riconoscimento della sussistenza delle condizioni personali di_<br>_disabilità_<br>- _autocertificazione che attesti che nel quadriennio anteriore alla data_<br>_di acquisto non è stato acquistato un veicolo agevolato_<br>- _l’utilizzo di sistemi di pagamento “tracciabili” può essere attestato_<br>_mediante l’annotazione in fattura, ricevuta fiscale o documento_<br>_commerciale, da parte del percettore delle somme che effettua la_<br>_prestazione di servizio. In mancanza di tale documentazione: ricevuta_<br>_del versamento bancario o postale, ricevuta del pagamento effettuato_<br>_tramite carta di debito o credito, estratto conto, copia bollettino postale_<br>_o del MAV e dei pagamenti con PagoPA o con applicazioni via_<br>_smartphone tramite Istituti di moneta elettronica autorizzati_|
@@ -3512,6 +3740,8 @@ _**Documentazione da controllare e conservare**_
 
 
 52
+
+
 
 
 # **_Spese per acquisto cane guida (Rigo E5)_**
@@ -3609,6 +3839,8 @@ pagamento “tracciabili”.
 53
 
 
+
+
 Devono essere comprese nell’importo anche le spese indicate nella CU 2026 (punti da 341 a 352) con
 
 
@@ -3628,6 +3860,8 @@ _**Documentazione da controllare e conservare**_
 
 
 54
+
+
 
 
 # **_Rateizzazione spese sanitarie (Rigo E6)_**
@@ -3707,6 +3941,8 @@ _**Documentazione da controllare e conservare**_
 
 
 55
+
+
 
 
 # **Spese veterinarie (Rigo E8/E10, cod. 29)**
@@ -3796,6 +4032,8 @@ uso veterinario) utilizzata ai fini della trasmissione dei dati al sistema tesse
 
 
 56
+
+
 
 
 Non rileva il luogo dove sono stati acquistati detti medicinali; la detrazione, infatti, spetta per
@@ -3891,6 +4129,8 @@ il codice 29.
 57
 
 
+
+
 Dall’anno d’imposta 2020 la detrazione per le spese veterinarie spetta a condizione che l’onere sia
 
 
@@ -3936,6 +4176,8 @@ _**Documentazione da controllare e conservare**_
 
 
 58
+
+
 
 
 # **Spese mediche e di assistenza specifica per le persone con disabilità (Rigo E25)**
@@ -4028,6 +4270,8 @@ cento delle spese sanitarie.
 
 
 59
+
+
 
 
 _**Tipologia di spesa ammessa**_
@@ -4125,6 +4369,8 @@ per l’acquisto dei dispositivi medici che danno diritto alla detrazione del 19
 60
 
 
+
+
 che eccede euro 129,11. Tali spese vanno pertanto indicate nel Rigo E1. Nel caso in cui il
 
 
@@ -4212,6 +4458,8 @@ ad esibire la prova del pagamento.
 
 
 61
+
+
 
 
 |Tipologia|Documenti|

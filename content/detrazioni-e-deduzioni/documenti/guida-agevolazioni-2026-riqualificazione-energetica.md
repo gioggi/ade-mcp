@@ -93,6 +93,8 @@ _**Attestato di prestazione energetica .........................................
 1
 
 
+
+
 _**Scheda descrittiva relativa agli interventi realizzati ........................................................................ 46**_
 
 _**Invio della scheda descrittiva all’ENEA .......................................................................................... 47**_
@@ -117,6 +119,8 @@ _**Documentazione da controllare e conservare ..................................
 
 
 2
+
+
 
 
 # **Spese per interventi finalizzati al risparmio energetico – Eco bonus (Righi E61/E62,** **quadro E, Sez. IV)**
@@ -204,6 +208,8 @@ condensazione e generatori d’aria calda a condensazione, alimentati a combusti
 
 
 3
+
+
 
 
 L’art. 119 del decreto legge n. 34 del 2020 ha introdotto nuove disposizioni che disciplinano la
@@ -305,6 +311,8 @@ fiscalmente a carico). Ai fini del computo dell’ammontare complessivo degli on
 4
 
 
+
+
 è possibile portare in detrazione, con riferimento alle spese detraibili in più annualità, rilevano solo
 
 
@@ -388,6 +396,8 @@ prescindere dai canoni di _leasing_ addebitati all’utilizzatore. In tal caso:
 
 
 5
+
+
 
 
 _leasing_ deve fornire una documentazione che attesti la conclusione dell’intervento di
@@ -489,6 +499,8 @@ _**18.09.2013 n. 29/E, paragrafo 1.2**_ ).
 6
 
 
+
+
 In via generale, per le detrazioni in esame, diversamente da quanto previsto per quelle relative agli
 
 
@@ -584,6 +596,8 @@ _principale si intende quella nella quale la persona fisica, che la possiede a t
 7
 
 
+
+
 _diritto reale, o i suoi familiari dimorano abitualmente. Non si tiene conto della variazione della_
 
 
@@ -672,6 +686,8 @@ principale.
 
 
 8
+
+
 
 
 _**Edifici interessati**_
@@ -768,6 +784,8 @@ energetica in funzione delle locali condizioni climatiche e della tipologia _._
 
 
 9
+
+
 
 
 Gli edifici interessati dall’agevolazione, ivi incluse le unità collabenti (F/2), le unità in corso di
@@ -872,6 +890,8 @@ a ciascun appartamento ( _**Circolare 23.04.2010 n. 21/E**_, _**risposta 3.4**_ 
 10
 
 
+
+
 Con riferimento agli interventi effettuati fino al 16 luglio 2020, non è possibile beneficiare della
 
 
@@ -974,6 +994,8 @@ interventi relativi alla parte esistente dell’edificio da quelle riferibili ag
 11
 
 
+
+
 all’ampliamento o, in alternativa, deve essere in possesso di un’apposita attestazione rilasciata
 
 
@@ -1061,6 +1083,8 @@ _**paragrafo 3.1**_ ).
 12
 
 
+
+
 _**Tipologia di interventi ammessi alla detrazione**_
 
 
@@ -1146,6 +1170,8 @@ funzionamento efficiente degli impianti.
 13
 
 
+
+
 Dal 1° gennaio 2018 la detrazione spetta anche per:
 
 
@@ -1201,6 +1227,8 @@ per interventi di riqualificazione energetica.
 
 
 14
+
+
 
 
 # **Interventi di riqualificazione energetica di edifici esistenti (Righi E61 – E62 col. 1 cod. 1)**
@@ -1288,6 +1316,8 @@ economico dell’11 marzo 2008, come modificato dal d.m. 26 gennaio 2010 - Alleg
 
 
 15
+
+
 
 
 L’indice di prestazione energetica per la climatizzazione invernale deve essere calcolato, con la
@@ -1383,6 +1413,8 @@ _**1.1**_ ).
 16
 
 
+
+
 Considerato che l’intervento di riqualificazione energetica di cui al citato comma 344, comprendendo
 
 
@@ -1427,6 +1459,8 @@ energetico.
 
 
 17
+
+
 
 
 # **Interventi sull’involucro degli edifici esistenti (Righi E61 – E62 col. 1 cod. 2 e 12)**
@@ -1515,6 +1549,8 @@ adempimenti richiesti ( _**Risoluzione 25.06.2012 n. 71/E**_ ).
 18
 
 
+
+
 Gli infissi sono comprensivi anche delle strutture accessorie che hanno effetto sulla dispersione di
 
 
@@ -1596,6 +1632,8 @@ termiche delle strutture esistenti;
 19
 
 
+
+
 Per gli interventi riguardanti le finestre comprensive di infissi, la detrazione compete per le spese
 
 
@@ -1633,6 +1671,8 @@ energetico.
 
 
 20
+
+
 
 
 # **Installazione di pannelli solari (Righi E61 – E62 col. 1 cod. 3)**
@@ -1730,6 +1770,8 @@ calda sono ammesse interamente alla detrazione. Per quanto riguarda la certifica
 21
 
 
+
+
 tale sistema termodinamico (richiesta ai fini della detrazione ai sensi dell’art. 8 del d.m. 19 febbraio
 
 
@@ -1820,6 +1862,8 @@ richiesta per fruire del beneficio;
 22
 
 
+
+
 # **Sostituzione di impianti di climatizzazione invernale (Righi E61 – E62 col. 1 cod. 4 e** **cod. 13)**
 
 _**Art. 1, comma 347, della legge 27 dicembre 2006, n. 296 - Art. 14 del decreto-legge 4 giugno 2013, n. 63**_
@@ -1906,6 +1950,8 @@ codice 13;
 
 
 23
+
+
 
 
 - impianti dotati di caldaie a condensazione di cui al precedente punto a), installati in singole unità
@@ -2007,6 +2053,8 @@ non è agevolabile neanche ai sensi dell’art. 16- _bis_ del TUIR in quanto l�
 24
 
 
+
+
 scaldacqua a gas non rientra né tra gli interventi di manutenzione straordinaria (lett. b) né tra
 
 
@@ -2101,6 +2149,8 @@ totale;
 25
 
 
+
+
 - la fornitura e la posa in opera a regola d’arte di tutte le apparecchiature termiche, meccaniche,
 
 
@@ -2159,6 +2209,8 @@ _**07.07.2008 n. 283/E**_ ).
 
 
 26
+
+
 
 
 # **Acquisto e posa in opera di schermature solari (Righi E61 – E62 col. 1 cod. 5)**
@@ -2233,6 +2285,8 @@ che si rendessero necessarie.
 27
 
 
+
+
 # **Acquisto e posa in opera di impianti dotati di generatori di calore alimentati da** **biomasse combustibili (Righi E61 – E62 col. 1 cod. 6)**
 
 _**Art. 14, comma 2-bis), del decreto legge 4 giugno 2013, n. 63**_
@@ -2300,6 +2354,8 @@ UNI EN ISO 17225-5 per la legna.
 28
 
 
+
+
 Inoltre, per gli interventi con data di inizio dei lavori a partire dal 6 ottobre 2020, i generatori
 
 
@@ -2356,6 +2412,8 @@ Sono, in ogni caso, comprese tra le spese detraibili anche quelle:
 
 
 29
+
+
 
 
 # **Acquisto, installazione e messa in opera di dispositivi multimediali per controllo da** **remoto - Building Automation (Righi E61 – E62 col. 1 cod. 7 e 16)**
@@ -2435,6 +2493,8 @@ anche quanto stabilito dal d.m. 6 agosto 2020.
 30
 
 
+
+
 _**Limiti di detrazione**_
 
 
@@ -2496,6 +2556,8 @@ _**n. 20/E, paragrafo 8**_ ).
 
 
 31
+
+
 
 
 # **Interventi sull’involucro di parti comuni degli edifici condominiali esistenti (Righi E61** **– E62 col. 1 cod. 8 e 9)**
@@ -2581,6 +2643,8 @@ degli edifici” (SO. n. 39 alla GU n. 162 del 15/07/2015).
 32
 
 
+
+
 Per gli anni 2025 e 2026, l’aliquota di detrazione è prevista nella misura del 36 per cento delle spese
 
 
@@ -2662,6 +2726,8 @@ energetica estiva.
 33
 
 
+
+
 Per fruire di tale agevolazione gli interventi, fermo restando il rispetto del d.m. 26 giugno 2015
 
 
@@ -2702,6 +2768,8 @@ redazione dell’attestato di prestazione energetica - APE, direzione dei lavori
 
 
 34
+
+
 
 
 # **Interventi sulle parti comuni di edifici di riqualificazione energetica e misure** **antisismiche con passaggio ad una o a due classi di rischio inferiore (Righi E61 – E62** **col. 1 cod. 10 e 11)**
@@ -2790,6 +2858,8 @@ spetta per le spese sostenute per interventi su parti comuni di edifici, ricaden
 35
 
 
+
+
 2 e 3, finalizzati congiuntamente alla riduzione del rischio sismico e alla riqualificazione energetica.
 
 
@@ -2862,6 +2932,8 @@ redazione dell’attestato di prestazione energetica - APE, direzione dei lavori
 36
 
 
+
+
 _**Schema riassuntivo risparmio energetico**_
 
 
@@ -2906,6 +2978,8 @@ _**Schema riassuntivo risparmio energetico**_
 
 
 37
+
+
 
 
 
@@ -2966,6 +3040,8 @@ _**Schema riassuntivo risparmio energetico**_
 
 
 
+
+
 |Limite di detrazione|Aliquota di detrazione|Limite di spesa|Periodo|
 |---|---|---|---|
 |**30.000**|**65%**|**46.153,84**|dal 2015<br>al 31 dicembre 2017|
@@ -2988,6 +3064,8 @@ _**Schema riassuntivo risparmio energetico**_
 
 
 39
+
+
 
 
 
@@ -3054,11 +3132,12 @@ _**Schema riassuntivo risparmio energetico**_
 
 
 
-|Limite di detrazione|Aliquota di detrazione|Limite di spesa|Periodo|
-|---|---|---|---|
-|**nessun limite**|**80%**|quota parte di:<br>**136.000** euro per<br>il numero di unità<br>immobiliari<br>che compongono<br>l’edificio|dal 1° gennaio 2018<br>al 31 dicembre 2024|
-|**nessun limite**|**36%**|**36%**|nel 2025 e 2026|
-|**nessun limite**|**50%**<br>**ABITAZIONE PRINCIPALE**<br>e se la spesa è pagata dal proprietario<br>dell’immobile o da chi è titolare di un<br>diritto reale di godimento sullo stesso|**50%**<br>**ABITAZIONE PRINCIPALE**<br>e se la spesa è pagata dal proprietario<br>dell’immobile o da chi è titolare di un<br>diritto reale di godimento sullo stesso|nel 2025 e 2026|
+
+
+|CODICE: 10|Tipologia intervento:|Col3|interventi su parti comuni di edifici condominiali|Col5|
+|---|---|---|---|---|
+|**CODICE:10 **|**Tipologia intervento:**|<br> <br>|**volti alla riqualificazione energetica e riduzione di**|**volti alla riqualificazione energetica e riduzione di**|
+|**CODICE:10 **|**Tipologia intervento:**|<br> <br>|<br>**UNA CLASSE del rischio sismico**|<br>**UNA CLASSE del rischio sismico**|
 
 
 
@@ -3074,11 +3153,41 @@ _**Schema riassuntivo risparmio energetico**_
 
 
 
-|Limite di detrazione|Aliquota di detrazione|Limite di spesa|Periodo|
-|---|---|---|---|
-|**nessun limite**|**85%**|quota parte di:<br>**136.000** euro per<br>il numero di unità<br>immobiliari<br>che compongono<br>l’edificio|dal 1° gennaio 2018<br>al 31 dicembre 2024|
-|**nessun limite**|**36%**|**36%**|nel 2025 e 2026|
-|**nessun limite**|**50%**<br>**ABITAZIONE PRINCIPALE**<br>e se la spesa è pagata dal proprietario<br>dell’immobile o da chi è titolare di un<br>diritto reale di godimento sullo stesso|**50%**<br>**ABITAZIONE PRINCIPALE**<br>e se la spesa è pagata dal proprietario<br>dell’immobile o da chi è titolare di un<br>diritto reale di godimento sullo stesso|nel 2025 e 2026|
+
+
+
+|Col1|Limite di detrazione|Col3|Col4|Aliquota di detrazione|Col6|Col7|Limite di spesa|Col9|Col10|Periodo|Col12|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**nessun limite**|**nessun limite**|**nessun limite**|**80%**|**80%**|**80%**|quota parte di:<br>**136.000** euro per<br>il numero di unità<br>immobiliari<br>che compongono<br>l’edificio|quota parte di:<br>**136.000** euro per<br>il numero di unità<br>immobiliari<br>che compongono<br>l’edificio|quota parte di:<br>**136.000** euro per<br>il numero di unità<br>immobiliari<br>che compongono<br>l’edificio|dal 1° gennaio 2018<br>al 31 dicembre 2024|dal 1° gennaio 2018<br>al 31 dicembre 2024|dal 1° gennaio 2018<br>al 31 dicembre 2024|
+|**nessun limite**|**nessun limite**|**nessun limite**|**36%**|**36%**|**36%**|**36%**|**36%**|**36%**|nel 2025 e 2026|nel 2025 e 2026|nel 2025 e 2026|
+|**nessun limite**|**nessun limite**|**nessun limite**|**50%**<br>**ABITAZIONE PRINCIPALE**<br>e se la spesa è pagata dal proprietario<br>dell’immobile o da chi è titolare di un<br>diritto reale di godimento sullo stesso|**50%**<br>**ABITAZIONE PRINCIPALE**<br>e se la spesa è pagata dal proprietario<br>dell’immobile o da chi è titolare di un<br>diritto reale di godimento sullo stesso|**50%**<br>**ABITAZIONE PRINCIPALE**<br>e se la spesa è pagata dal proprietario<br>dell’immobile o da chi è titolare di un<br>diritto reale di godimento sullo stesso|**50%**<br>**ABITAZIONE PRINCIPALE**<br>e se la spesa è pagata dal proprietario<br>dell’immobile o da chi è titolare di un<br>diritto reale di godimento sullo stesso|**50%**<br>**ABITAZIONE PRINCIPALE**<br>e se la spesa è pagata dal proprietario<br>dell’immobile o da chi è titolare di un<br>diritto reale di godimento sullo stesso|**50%**<br>**ABITAZIONE PRINCIPALE**<br>e se la spesa è pagata dal proprietario<br>dell’immobile o da chi è titolare di un<br>diritto reale di godimento sullo stesso|nel 2025 e 2026|nel 2025 e 2026|nel 2025 e 2026|
+
+
+
+
+
+
+|Col1|Col2|Col3|Col4|Col5|Col6|Col7|
+|---|---|---|---|---|---|---|
+|**CODICE:11 **|**CODICE:11 **|**Tipologia intervento:**|<br> <br>|**interventi su parti comuni di edifici condominiali**|**interventi su parti comuni di edifici condominiali**||
+|**CODICE:11 **|**CODICE:11 **|**Tipologia intervento:**|<br> <br>|**volti alla riqualificazione energetica e riduzione di**|**volti alla riqualificazione energetica e riduzione di**|**volti alla riqualificazione energetica e riduzione di**|
+|**CODICE:11 **|**CODICE:11 **|**Tipologia intervento:**|<br> <br>|**DUE CLASSI del rischio sismico**|**DUE CLASSI del rischio sismico**|**DUE CLASSI del rischio sismico**|
+
+
+
+
+
+
+
+
+
+
+
+|Col1|Limite di detrazione|Col3|Col4|Aliquota di detrazione|Col6|Col7|Limite di spesa|Col9|Col10|Periodo|Col12|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**nessun limite**|**nessun limite**|**nessun limite**|**85%**|**85%**|**85%**|quota parte di:<br>**136.000** euro per<br>il numero di unità<br>immobiliari<br>che compongono<br>l’edificio|quota parte di:<br>**136.000** euro per<br>il numero di unità<br>immobiliari<br>che compongono<br>l’edificio|quota parte di:<br>**136.000** euro per<br>il numero di unità<br>immobiliari<br>che compongono<br>l’edificio|dal 1° gennaio 2018<br>al 31 dicembre 2024|dal 1° gennaio 2018<br>al 31 dicembre 2024|dal 1° gennaio 2018<br>al 31 dicembre 2024|
+|**nessun limite**|**nessun limite**|**nessun limite**|**36%**|**36%**|**36%**|**36%**|**36%**|**36%**|nel 2025 e 2026|nel 2025 e 2026|nel 2025 e 2026|
+|**nessun limite**|**nessun limite**|**nessun limite**|**50%**<br>**ABITAZIONE PRINCIPALE**<br>e se la spesa è pagata dal proprietario<br>dell’immobile o da chi è titolare di un<br>diritto reale di godimento sullo stesso|**50%**<br>**ABITAZIONE PRINCIPALE**<br>e se la spesa è pagata dal proprietario<br>dell’immobile o da chi è titolare di un<br>diritto reale di godimento sullo stesso|**50%**<br>**ABITAZIONE PRINCIPALE**<br>e se la spesa è pagata dal proprietario<br>dell’immobile o da chi è titolare di un<br>diritto reale di godimento sullo stesso|**50%**<br>**ABITAZIONE PRINCIPALE**<br>e se la spesa è pagata dal proprietario<br>dell’immobile o da chi è titolare di un<br>diritto reale di godimento sullo stesso|**50%**<br>**ABITAZIONE PRINCIPALE**<br>e se la spesa è pagata dal proprietario<br>dell’immobile o da chi è titolare di un<br>diritto reale di godimento sullo stesso|**50%**<br>**ABITAZIONE PRINCIPALE**<br>e se la spesa è pagata dal proprietario<br>dell’immobile o da chi è titolare di un<br>diritto reale di godimento sullo stesso|nel 2025 e 2026|nel 2025 e 2026|nel 2025 e 2026|
 
 
 41
@@ -3090,11 +3199,11 @@ _**Schema riassuntivo risparmio energetico**_
 
 
 
-|Limite di detrazione|Aliquota di detrazione|Limite di spesa|Periodo|
-|---|---|---|---|
-|**60.000**<br>(alla formazione<br>concorrono anche le<br>spese indicate con il<br>codice 2 e riferite<br>allo stesso immobile)|**50%**|**120.000**|dal 1° gennaio 2018<br>al 31 dicembre 2024|
-|**60.000**<br>(alla formazione<br>concorrono anche le<br>spese indicate con il<br>codice 2 e riferite<br>allo stesso immobile)|**36%**|**166.666,67**|nel 2025 e 2026|
-|**60.000**<br>(alla formazione<br>concorrono anche le<br>spese indicate con il<br>codice 2 e riferite<br>allo stesso immobile)|**50%**<br>**ABITAZIONE PRINCIPALE**<br>e se la spesa è pagata dal proprietario<br>dell’immobile o da chi è titolare di un<br>diritto reale di godimento sullo stesso|**120.000**|nel 2025 e 2026|
+
+
+|CODICE: 12|Tipologia intervento:|Col3|acquisto e posa in opera di finestre|Col5|
+|---|---|---|---|---|
+|**CODICE:12 **|**Tipologia intervento:**|<br>|**comprensive di infissi**|**comprensive di infissi**|
 
 
 
@@ -3105,15 +3214,38 @@ _**Schema riassuntivo risparmio energetico**_
 
 
 
+|Col1|Limite di detrazione|Col3|Col4|Aliquota di detrazione|Col6|Col7|Limite di spesa|Col9|Col10|Periodo|Col12|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**60.000**<br>(alla formazione<br>concorrono anche le<br>spese indicate con il<br>codice 2 e riferite<br>allo stesso immobile)|**60.000**<br>(alla formazione<br>concorrono anche le<br>spese indicate con il<br>codice 2 e riferite<br>allo stesso immobile)|**60.000**<br>(alla formazione<br>concorrono anche le<br>spese indicate con il<br>codice 2 e riferite<br>allo stesso immobile)|**50%**|**50%**|**50%**|**120.000**|**120.000**|**120.000**|dal 1° gennaio 2018<br>al 31 dicembre 2024|dal 1° gennaio 2018<br>al 31 dicembre 2024|dal 1° gennaio 2018<br>al 31 dicembre 2024|
+|**60.000**<br>(alla formazione<br>concorrono anche le<br>spese indicate con il<br>codice 2 e riferite<br>allo stesso immobile)|**60.000**<br>(alla formazione<br>concorrono anche le<br>spese indicate con il<br>codice 2 e riferite<br>allo stesso immobile)|**60.000**<br>(alla formazione<br>concorrono anche le<br>spese indicate con il<br>codice 2 e riferite<br>allo stesso immobile)||**36%**|||**166.666,67**|||nel 2025 e 2026||
+|**60.000**<br>(alla formazione<br>concorrono anche le<br>spese indicate con il<br>codice 2 e riferite<br>allo stesso immobile)|**60.000**<br>(alla formazione<br>concorrono anche le<br>spese indicate con il<br>codice 2 e riferite<br>allo stesso immobile)|**60.000**<br>(alla formazione<br>concorrono anche le<br>spese indicate con il<br>codice 2 e riferite<br>allo stesso immobile)|**50%**<br>**ABITAZIONE PRINCIPALE**<br>e se la spesa è pagata dal proprietario<br>dell’immobile o da chi è titolare di un<br>diritto reale di godimento sullo stesso|**50%**<br>**ABITAZIONE PRINCIPALE**<br>e se la spesa è pagata dal proprietario<br>dell’immobile o da chi è titolare di un<br>diritto reale di godimento sullo stesso|**50%**<br>**ABITAZIONE PRINCIPALE**<br>e se la spesa è pagata dal proprietario<br>dell’immobile o da chi è titolare di un<br>diritto reale di godimento sullo stesso|**120.000**|**120.000**|**120.000**|nel 2025 e 2026|nel 2025 e 2026|nel 2025 e 2026|
 
-|Limite di detrazione|Aliquota di detrazione|Limite di spesa|Periodo|
-|---|---|---|---|
-|**30.000**<br>(alla formazione<br>concorrono anche le<br>spese indicate con il<br>codice 4 e riferite<br>allo stesso immobile)|**50%**|**60.000**|dal 1° gennaio 2018<br>al 31 dicembre 2024|
-|**30.000**<br>(alla formazione<br>concorrono anche le<br>spese indicate con il<br>codice 4 e riferite<br>allo stesso immobile)|**36%**|**83.333,33**|nel 2025 e 2026|
-|**30.000**<br>(alla formazione<br>concorrono anche le<br>spese indicate con il<br>codice 4 e riferite<br>allo stesso immobile)|**50%**<br>**ABITAZIONE PRINCIPALE**<br>e se la spesa è pagata dal proprietario<br>dell’immobile o da chi è titolare di un<br>diritto reale di godimento sullo stesso|**60.000**|nel 2025 e 2026|
+
+
+
+
+
+|CODICE: 13|Tipologia intervento:|Col3|sostituzione di impianti di climatizzazione invernale|Col5|
+|---|---|---|---|---|
+|**CODICE:13 **|**Tipologia intervento:**|<br> <br>|**con caldaie a condensazione almeno pari alla classe A**|**con caldaie a condensazione almeno pari alla classe A**|
+|**CODICE:13 **|**Tipologia intervento:**|<br> <br>|<br>**senza dispositivi di termoregolazione evoluta**|<br>**senza dispositivi di termoregolazione evoluta**|
+
+
+
+
+
+
+
+|Col1|Limite di detrazione|Col3|Col4|Aliquota di detrazione|Col6|Col7|Limite di spesa|Col9|Col10|Periodo|Col12|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**30.000**<br>(alla formazione<br>concorrono anche le<br>spese indicate con il<br>codice 4 e riferite<br>allo stesso immobile)|**30.000**<br>(alla formazione<br>concorrono anche le<br>spese indicate con il<br>codice 4 e riferite<br>allo stesso immobile)|**30.000**<br>(alla formazione<br>concorrono anche le<br>spese indicate con il<br>codice 4 e riferite<br>allo stesso immobile)|**50%**|**50%**|**50%**|**60.000**|**60.000**|**60.000**|dal 1° gennaio 2018<br>al 31 dicembre 2024|dal 1° gennaio 2018<br>al 31 dicembre 2024|dal 1° gennaio 2018<br>al 31 dicembre 2024|
+|**30.000**<br>(alla formazione<br>concorrono anche le<br>spese indicate con il<br>codice 4 e riferite<br>allo stesso immobile)|**30.000**<br>(alla formazione<br>concorrono anche le<br>spese indicate con il<br>codice 4 e riferite<br>allo stesso immobile)|**30.000**<br>(alla formazione<br>concorrono anche le<br>spese indicate con il<br>codice 4 e riferite<br>allo stesso immobile)||**36%**|||**83.333,33**|||nel 2025 e 2026||
+|**30.000**<br>(alla formazione<br>concorrono anche le<br>spese indicate con il<br>codice 4 e riferite<br>allo stesso immobile)|**30.000**<br>(alla formazione<br>concorrono anche le<br>spese indicate con il<br>codice 4 e riferite<br>allo stesso immobile)|**30.000**<br>(alla formazione<br>concorrono anche le<br>spese indicate con il<br>codice 4 e riferite<br>allo stesso immobile)|**50%**<br>**ABITAZIONE PRINCIPALE**<br>e se la spesa è pagata dal proprietario<br>dell’immobile o da chi è titolare di un<br>diritto reale di godimento sullo stesso|**50%**<br>**ABITAZIONE PRINCIPALE**<br>e se la spesa è pagata dal proprietario<br>dell’immobile o da chi è titolare di un<br>diritto reale di godimento sullo stesso|**50%**<br>**ABITAZIONE PRINCIPALE**<br>e se la spesa è pagata dal proprietario<br>dell’immobile o da chi è titolare di un<br>diritto reale di godimento sullo stesso|**60.000**|**60.000**|**60.000**|nel 2025 e 2026|nel 2025 e 2026|nel 2025 e 2026|
 
 
 42
+
+
 
 
 
@@ -3222,6 +3354,8 @@ nell’ipotesi di cui al comma 344 dell’art. 1 della legge n. 296 del 2006, pe
 43
 
 
+
+
 inizio lavori antecedente al 6 ottobre 2020, in cui l’intervento di riqualificazione energetica si riferisce
 
 
@@ -3321,6 +3455,8 @@ lett. h), del d.m. 6 agosto 2020, per tecnici abilitati si intendono i soggetti 
 44
 
 
+
+
 di edifici ed impianti nell’ambito delle competenze ad essi attribuite dalla legislazione vigente, iscritti
 
 
@@ -3412,6 +3548,8 @@ la certificazione energetica degli edifici” o secondo quanto stabilito da norm
 45
 
 
+
+
 Per gli interventi terminati entro il 2017, i dati dell’attestato di prestazione energetica andavano
 
 
@@ -3491,6 +3629,8 @@ Nella scheda vanno riportati:
 
 
 46
+
+
 
 
 Le informazioni contenute nell’attestato di prestazione energetica sono comunicate attraverso la
@@ -3585,6 +3725,8 @@ richieste di detrazione per lavori terminati in quell’anno ( _[https://bonusfi
 
 
 47
+
+
 
 
 indicare le spese complessivamente sostenute durante i lavori. Per quanto riguarda le detrazioni
@@ -3689,6 +3831,8 @@ eseguire l’adempimento omesso. Per termine di presentazione si intende quello 
 48
 
 
+
+
 presentazione del Modello REDDITI, a nulla rilevando il periodo di tolleranza di 90 giorni
 
 
@@ -3780,6 +3924,8 @@ problemi tecnici del sistema informatico o, comunque, a cause imputabili all’E
 49
 
 
+
+
 **RIEPILOGO DEGLI ADEMPIMENTI RICHIESTI**
 
 
@@ -3850,6 +3996,8 @@ problemi tecnici del sistema informatico o, comunque, a cause imputabili all’E
 50
 
 
+
+
 |Rif.<br>Norm.|Tipologia di intervento|Col3|Asseverazione tecnico<br>abilitato|Attestato di<br>prestazione<br>Energetica (All.<br>A (#))|Certificato<br>del<br>produttore|All. E (#)|All. F (#)|
 |---|---|---|---|---|---|---|---|
 |**Comma 346**<br>**l. n. 296 del**<br>**2006**|Sost. impianti<br>climatizzazione<br>invernale con<br>caldaia a<br>condensazione<br>(dal 2009)<br>(*****)|**Fino a**<br>**100 KW**|**SI (*) (**) (****)**|**SI **<br>**per lavori terminati**<br>**entro 15/08/09 **|**SI (*)**|**SI**|**NO**|
@@ -3889,6 +4037,8 @@ _climatizzazione invernale con caldaie uniche alimentate a combustibili fossili.
 
 
 51
+
+
 
 
 _**Pagamento delle spese mediante bonifico bancario o postale**_
@@ -3988,6 +4138,8 @@ di cui al d.lgs. n. 11 del 2010 e al d.lgs. n. 385 del 1993 (TUB) - a prestare s
 
 
 52
+
+
 
 
 i quali l’esecuzione di bonifici. Il riconoscimento delle detrazioni fiscali richiede, inoltre, l’adesione
@@ -4092,6 +4244,8 @@ di operare la ritenuta e sempreché il contribuente abbia copia della ricevuta d
 53
 
 
+
+
 caso, l’anno di sostenimento della spesa è quello di effettuazione del bonifico da parte della
 
 
@@ -4189,6 +4343,8 @@ trascorso l’intero periodo di fruizione della detrazione comporta, nei casi pi
 
 
 54
+
+
 
 
 trasferimento delle quote di detrazione non fruite. Per determinare chi possa fruire della quota di
@@ -4290,6 +4446,8 @@ _**1.8**_ ).
 55
 
 
+
+
 In caso di costituzione del diritto di usufrutto, sia a titolo oneroso che gratuito, le quote di detrazione
 
 
@@ -4386,6 +4544,8 @@ locazione; al termine del contratto di locazione o di comodato, potrà beneficia
 
 
 56
+
+
 
 
 residue di competenza ( _**Circolare 24.04.2015 n. 17/E, risposta 3.3**_ ).
@@ -4490,6 +4650,8 @@ consolida l’intera proprietà dell’immobile oggetto degli interventi di riqu
 57
 
 
+
+
 estinzione naturale del diritto di usufrutto, questi potrà portare in detrazione le rate residue poiché, in
 
 
@@ -4592,6 +4754,8 @@ organismi comunitari ( _**Circolare 23.04.2010 n. 21/E, risposta 3.3**_ ).
 58
 
 
+
+
 A seguito dell’abrogazione del menzionato art. 6, comma 3, del d.lgs. n. 115 del 2008 (disposta, a
 
 
@@ -4688,6 +4852,8 @@ vigente nell’anno di sostenimento dell’onere ( _**Circolare 13.05.2011 n. 20
 59
 
 
+
+
 _**Rideterminazione delle rate**_
 
 
@@ -4715,6 +4881,8 @@ contribuente aveva rideterminato le rate.
 60
 
 
+
+
 _**Documentazione da controllare e conservare**_
 
 
@@ -4729,6 +4897,8 @@ _**Documentazione da controllare e conservare**_
 |61<br> <br> <br>|61<br> <br> <br>|
 
 
+
+
 |Tipologia|Documenti|
 |---|---|
 |**Interventi sull’**<br>**involucro**|- _Scheda descrittiva con CPID_<br>- _Copia asseverazione del tecnico abilitato. Nel caso di sola sostituzione di finestre,_<br>_comprensive di infissi, per interventi con data di inizio lavori antecedente il 06/08/2020 e in_<br>_ogni caso per interventi in singole unità immobiliari, l’asseverazione può essere sostituita_<br>_da una certificazione dei produttori di detti elementi che attesti il rispetto dei requisiti_<br>_richiesti_<br>- _Copia della certificazione/qualificazione/attestato di prestazione energetica (non richiesta_<br>_in caso di sola sostituzione di finestre comprensive di infissi in singole unità immobiliari)_<br>- _Copia della relazione tecnica necessaria ai sensi dell’art. 8, comma 1, del d.lgs. n. 192 del_<br>_2005 e s.m.i. o provvedimento regionale equivalente, nel caso di interventi di coibentazione_<br>_delle strutture opache_|
@@ -4739,6 +4909,8 @@ _**Documentazione da controllare e conservare**_
 
 
 62
+
+
 
 
 |Tipologia|Documenti|

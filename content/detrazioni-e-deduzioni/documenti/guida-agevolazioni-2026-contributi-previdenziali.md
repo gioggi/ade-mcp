@@ -39,6 +39,8 @@ Riscatto periodi non coperti da contribuzione (Rigo E56, cod. 1 – Sez. III C) 
 1
 
 
+
+
 ## **Contributi versati per il riscatto del corso di laurea o del corso ITS Academy dei** **familiari a carico (Rigo E8/E10, cod. 32)**
 
 _**Art. 1 della legge 24 dicembre 2007, n. 247 – Art. 4, comma 9, della legge 15 luglio 2022, n. 99**_
@@ -134,6 +136,8 @@ di pagamento “tracciabili” mediante prova cartacea della transazione/pagamen
 2
 
 
+
+
 carta di debito o della carta di credito, estratto conto, copia del bollettino postale o del MAV e dei
 
 
@@ -182,6 +186,8 @@ _**Documenti da controllare e conservare**_
 
 
 3
+
+
 
 
 ## **Contributi previdenziali e assistenziali (Rigo E21)**
@@ -280,6 +286,8 @@ _**48/E, risposta 1.7**_ );
 4
 
 
+
+
 - intestati al coniuge defunto e versati dal coniuge superstite alla forma pensionistica di
 
 
@@ -366,6 +374,8 @@ _talune categorie di lavoratori frontalieri_ », detraggono dall’imposta sosti
 5
 
 
+
+
 _**Limiti di deducibilità**_
 
 
@@ -388,6 +398,8 @@ I contributi sono deducibili fino a concorrenza del reddito complessivo.
 
 
 6
+
+
 
 
 ## **Contributi per gli addetti ai servizi domestici e familiari (Rigo E23)**
@@ -485,6 +497,8 @@ per il premio assicurativo INAIL, e 0,10 euro per il finanziamento degli oneri g
 7
 
 
+
+
 Le attività che l’utilizzatore può remunerare tramite il libretto famiglia sono tassativamente indicate
 
 
@@ -546,6 +560,8 @@ Nella seguente tabella sono riportati gli importi dei contributi dovuti per l’
 
 
 8
+
+
 
 
 _**Contributi Lavoratori Domestici**_
@@ -739,6 +755,8 @@ _**Contributi Lavoratori Domestici**_
 
 
 
+
+
 |Tabella INPS 2025 comprensiva del contributo addizionale per i contratti a tempo determinato|Col2|Col3|Col4|Col5|
 |---|---|---|---|---|
 |**Retribuzione**<br>**Efettiva Oraria**<br> <br>**Importo Contributivo Orario (Circolare INPS n. 29 del 30.01.2025)**<br>**Con quota assegni familiari**<br>**Senza quota assegni familiari (1)**<br>**Totale contributo**<br>**orario**<br>**Di cui a carico del**<br>**lavoratore**<br>**Totale contributo**<br>**orario**<br>**Di cui a carico del**<br>**lavoratore**<br>**Rapporto di lavoro di durata fno alle 24 ore settimanali (2)**|**Importo Contributivo Orario (Circolare INPS n. 29 del 30.01.2025)**|**Importo Contributivo Orario (Circolare INPS n. 29 del 30.01.2025)**|**Importo Contributivo Orario (Circolare INPS n. 29 del 30.01.2025)**|**Importo Contributivo Orario (Circolare INPS n. 29 del 30.01.2025)**|
@@ -785,6 +803,8 @@ _**Documentazione da controllare e conservare**_
 
 
 10
+
+
 
 
 ## **Contributi versati ai fondi integrativi del Servizio Sanitario Nazionale (Rigo E26, cod. 6)**
@@ -879,6 +899,8 @@ integrativi del SSN, con ciò ribadendo la non sovrapponibilità delle due tipol
 11
 
 
+
+
 _**Limite di deducibilità**_
 
 
@@ -912,6 +934,8 @@ _**Documentazione da controllare e conservare**_
 
 
 12
+
+
 
 
 ## **Contributi versati dai lavoratori in quiescenza a casse di assistenza sanitaria aventi** **esclusivamente fini assistenziali (Rigo E26, cod. 13)**
@@ -1000,6 +1024,8 @@ sostenute ( _**Circolare 23.04.2010 n. 21/E, risposta 4.8**_ ).
 13
 
 
+
+
 Le spese mediche sono detraibili da parte del dirigente in pensione anche se sostenute dal FASI in
 
 
@@ -1043,6 +1069,8 @@ _**Documentazione da controllare e conservare**_
 
 
 14
+
+
 
 
 ## **Contributi e premi per forme pensionistiche complementari e individuali (Righi** **E27/E30)**
@@ -1135,6 +1163,8 @@ fiscalmente a carico.
 
 
 15
+
+
 
 
 In caso di versamenti di contributi di importo inferiore al predetto limite, l’ammontare residuo della
@@ -1231,6 +1261,8 @@ prestazione), l’importo non dedotto (art. 8 del d.lgs. n. 252 del 2005).
 
 
 16
+
+
 
 
 _**Contributi a deducibilità ordinaria (Rigo E27)**_
@@ -1331,6 +1363,8 @@ _**18.12.2007 n. 70/E, paragrafo 2.8**_ ). Se nei primi cinque anni di partecipa
 17
 
 
+
+
 pensionistiche complementari o di apertura di sottoconti italiani di PEPP hanno effettuato versamenti
 
 
@@ -1425,6 +1459,8 @@ nei punti 412 e 413 della CU 2026.
 18
 
 
+
+
 In particolare:
 
 - **nella colonna 1** riportare l’importo dei contributi che il datore di lavoro ha escluso
@@ -1486,6 +1522,8 @@ _**Documentazione da controllare e conservare**_
 19
 
 
+
+
 _**Tabella riepilogativa**_
 
 
@@ -1503,6 +1541,8 @@ _**Tabella riepilogativa**_
 
 
 20
+
+
 
 
 ## **Riscatto periodi non coperti da contribuzione (Rigo E56, cod. 1 – Sez. III C)**
@@ -1583,6 +1623,8 @@ Il riscatto non può essere richiesto dai soggetti titolari di trattamento pensi
 
 
 21
+
+
 
 
 _**Soggetti interessati e condizioni per usufruire della detrazione**_
@@ -1670,6 +1712,8 @@ e), del TUIR, devono essere indicati nel rigo E21.
 
 
 22
+
+
 
 
 Nel settore privato, il datore di lavoro dell’assicurato può sostenere l’onere per il riscatto, mediante

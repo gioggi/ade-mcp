@@ -32,7 +32,7 @@ Stato del corpus dopo l'estensione a dichiarazione dei redditi, IVA e partita IV
 | `regime-forfetario` | partita-iva | 5 | requisiti, accesso, semplificazioni, fuoriuscita, normativa |
 | `calcolo-ravvedimento-operoso` | calcoli | dati | calcolo pinnato alla scheda ufficiale |
 
-Totale: 27 sezioni, 166 documenti, 1981 chunk nell'indice. Le URL esatte sono in `content/_fonti.yml`.
+Totale: 27 sezioni, 166 documenti, 1997 chunk nell'indice. Le URL esatte sono in `content/_fonti.yml`.
 
 Percorso tipico per uno sviluppatore con partita IVA: `partita-iva` (apertura, regime) → `fatturazione-elettronica` → `versamenti-iva` e `liquidazioni-periodiche-iva` (trimestrali) → `dichiarazione-iva` → `redditi-persone-fisiche` (quadri RE/LM e RX) → `versamento-imposte-redditi` (saldo e acconti con F24).
 
@@ -41,13 +41,15 @@ Percorso tipico per uno sviluppatore con partita IVA: `partita-iva` (apertura, r
 - **Fonte unica**: ogni documento in `content/*/documenti/` è prodotto dal crawler da un URL in allowlist, con `fonte_url`, `fonte_hash` e `scaricato_il` nel frontmatter. Nessun testo fiscale è scritto a mano.
 - **Confronto indipendente** con il portale (script separato dal crawler, pagina scaricata di nuovo ed estratta con un altro parser): 120 documenti su 120 confrontati, copertura mediana delle parole 99,5%. Le parole mancanti erano solo nei box «Link correlati» e nel CSS degli SVG, esclusi di proposito.
 - **PDF**: hash dei byte identico a quello scaricato di nuovo.
+- **Verifica del 31 dicembre** (`scripts/verifica_contenuti.py --da main`): 43 documenti nuovi o modificati, copertura mediana 100%, tutti i PDF con hash uguale. L'unico sotto il 97% (94,4%, normativa della precompilata) perde solo il banner «Your Europe», scartato di proposito.
+- **Pagine PDF perse**: la misura pagina per pagina ha mostrato che pymupdf4llm scartava il testo delle pagine con riquadri e tabelle disegnate (es. tabella 10 dei Paesi esteri nelle istruzioni 730, pagina 151; tabella delle professioni sanitarie nella guida sulle spese sanitarie; pagine 130-132 del fascicolo 3 Redditi PF). Il crawler ora rifà quelle pagine (vedi [crawler.md](crawler.md)). Riestratti dai byte già scaricati, stesso hash: i 20 PDF nuovi e `istruzioni-730-2026`, `istruzioni-redditi-pf-2026-fascicolo-3`, `istruzioni-lipe`, `provvedimento-2013-75075`, `provvedimento-2012-05-11`; dopo la correzione nessuna pagina perde più del 10% delle parole. Da riestrarre quando arriva il suo aggiornamento: `guida-la-fattura-elettronica` (pagine 25 e 37), cambiata sul portale.
 - **Stabilità**: un secondo crawl (dry-run) subito dopo dà 0 documenti modificati, quindi una PR del crawler in CI indica un cambiamento reale del portale.
 - **Schede di sezione** (`index.md`, `generato: false`): riassunti di navigazione che rimandano ai documenti; il crawler non le sovrascrive.
 - **Test end-to-end** sull'endpoint HTTP `/mcp`: `elenca_sezioni`, `cerca`, `leggi_sezione`, `leggi_documento` (paginato, sotto i 20.000 caratteri) e `calcola_ravvedimento`.
 
 ## Cosa manca o è stato escluso
 
-- **Sezioni del 31 dicembre**: i 42 documenti nuovi non sono ancora passati dal confronto indipendente con il portale descritto sopra (va rifatto con lo stesso script).
+- **Tabelle PDF**: nelle pagine rifatte con `table_strategy="lines"` le celle unite compaiono ripetute in ogni colonna (si legge, ma è ridondante).
 - **Candidati non ancora aggiunti**: rimborsi, Certificazione Unica, guide su acquisto casa e locazioni brevi, superbonus (vedi [mappa-sito.md](mappa-sito.md)).
 - **Concordato preventivo biennale**: non incluso.
 - **Addizionali regionali e comunali**: le tabelle di aliquote sono sul sito del Dipartimento Finanze, fuori allowlist.

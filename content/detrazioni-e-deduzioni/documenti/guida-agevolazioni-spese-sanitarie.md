@@ -30,6 +30,8 @@ PRECEDENTE CON QUELLA RISULTANTE DAL RIORDINO NORMATIVO.
 [VAI A TROVATU](https://trovatu.finanze.gov.it/app/cerca)
 
 
+
+
 # **LE AGEVOLAZIONI FISCALI** **SULLE SPESE SANITARIE**
 ### **(dicembre 2024)**
 
@@ -89,6 +91,8 @@ Spese deducibili ...............................................................
 
 
 
+
+
 ## **1. INTRODUZIONE**
 
 Tra le numerose agevolazioni previste dalla normativa fiscale italiana, quella delle
@@ -121,6 +125,8 @@ conservati per eventuali controlli dell’Agenzia.
 Un capitolo della guida è dedicato alle spese mediche generiche e a quelle di
 assistenza specifica necessarie nei casi di grave e permanente invalidità o
 menomazione, sostenute dalle persone con disabilità.
+
+
 
 
 
@@ -178,6 +184,8 @@ dal ticket sanitario).
 
 
 
+
+
 Un familiare è considerato fiscalmente a carico se possiede un reddito complessivo
 uguale o inferiore a 2.840,51 euro, al lordo degli oneri deducibili. Solo per i figli di
 età non superiore a 24 anni, questo limite è di 4.000 euro .
@@ -227,6 +235,8 @@ effetto di:
 
 - premi di assicurazioni sanitarie versati dal contribuente (per i quali non spetta
 alcun beneficio)
+
+
 
 
 
@@ -296,6 +306,8 @@ alle società di mutuo soccorso (detraibili nel limite di 1.300 euro).
 
 
 
+
+
 ### **Spese sostenute all’estero**
 
 Le spese mediche sostenute all’estero seguono lo stesso trattamento previsto per
@@ -347,6 +359,8 @@ sono state effettuate ed è irrevocabile.
 Se il contribuente ha scelto di ripartire la spesa in quattro rate e decede prima di
 aver goduto dell’intera detrazione, l’erede tenuto a presentare la dichiarazione dei
 redditi del de cuius può detrarre in un’unica soluzione le rate residue.
+
+
 
 
 
@@ -411,6 +425,8 @@ specialistiche.
 
 
 
+
+
 ### **Spese mediche generiche e farmaci**
 
 SPESE MEDICHE GENERICHE
@@ -468,6 +484,8 @@ rilasciata dal medico di base.
 
 
 
+
+
 Per quanto riguarda la qualità del prodotto, tenuto conto delle indicazioni del
 Garante della privacy, nello scontrino non va più riportata in maniera specifica la
 denominazione commerciale dei medicinali acquistati, ma deve essere indicato il
@@ -510,6 +528,15 @@ nazionale di cui all’articolo 7 del Dm 8 giugno 2001.
 
 
 
+
+
+SPESE MEDICHE GENERICHE, FARMACI E ALIMENTI A FINI MEDICI SPECIALI:
+
+I DOCUMENTI DA PRESENTARE AL CAF
+O ALL’AGENZIA DELLE ENTRATE (per eventuali controlli)
+
+
+
 prestazioni rese da medici generici
 (anche per visite e cure di medicina
 omeopatica)
@@ -527,7 +554,26 @@ supermercati e altri esercizi commerciali
 
 
 
+ricevuta fiscale o fattura
 
+
+fattura o scontrino fiscale parlante
+che specifica:
+
+- natura, qualità e quantità del
+prodotto acquistato
+
+- codice fiscale dell’acquirente
+
+
+per il farmaco comprato all’estero,
+idonea documentazione da cui sia
+possibile ricavare le stesse
+indicazioni
+
+
+
+10
 
 
 
@@ -599,6 +645,8 @@ applicazioni
 
 
 
+
+
 - anestesia epidurale, inseminazione artificiale, amniocentesi, villocentesi, altre
 analisi di diagnosi prenatale
 
@@ -617,9 +665,15 @@ finalizzate (per esempio, le spese sostenute per visite mediche, analisi, indagi
 radioscopiche, eccetera).
 
 
+PRESTAZIONI MEDICHE E SPESE SPECIALISTICHE: I DOCUMENTI DA PRESENTARE AL CAF
+
+O ALL’AGENZIA DELLE ENTRATE (per eventuali controlli)
 
 
 
+prestazioni mediche specialistiche
+-------------------------------------------
+perizie medico legali
 
 
 analisi, indagini radioscopiche
@@ -628,6 +682,24 @@ e di diagnosi prenatale,
 ricerche e applicazioni, terapie
 
 
+
+
+- fattura o ricevuta fiscale
+
+- ricevuta fiscale del ticket, se la
+prestazione è resa nell’ambito
+del Servizio sanitario nazionale
+
+
+- fattura o ricevuta fiscale
+rilasciata dall’ospedale, dal
+centro sanitario o dallo
+specialista che ha effettuato la
+prestazione
+
+- ricevuta fiscale del ticket, se la
+prestazione è resa nell’ambito
+del Servizio sanitario nazionale
 
 
 
@@ -645,6 +717,9 @@ esercizio di attività riabilitativa).
 Per semplificare gli adempimenti fiscali a carico dei contribuenti, le spese sostenute
 per queste prestazioni sono detraibili anche in assenza di una specifica prescrizione
 medica.
+
+
+12
 
 
 
@@ -697,6 +772,14 @@ prestazione resa, sia attestato il possesso del titolo a tale data.
 
 
 
+
+
+PRESTAZIONI PER ASSISTENZA SPECIFICA: I DOCUMENTI DA PRESENTARE AL CAF
+
+O ALL’AGENZIA DELLE ENTRATE (per eventuali controlli)
+
+
+
 assistenza specifica per
 assistenza infermieristica e
 riabilitativa (per esempio,
@@ -739,9 +822,138 @@ elencate nel Dm 29/03/2001
 
 
 
+ricevuta fiscale o fattura (ricevuta del pagamento
+del ticket, se la prestazione è resa nell’ambito del
+Servizio sanitario nazionale)
+
+(se la fattura è rilasciata da soggetto diverso da
+quello che ha effettuato la prestazione, il
+documento deve attestare che la prestazione è
+stata eseguita direttamente da personale medico
+
+- paramedico o comunque sotto il suo controllo)
+
+
+- ricevuta fiscale o fattura con indicazione della
+prestazione e attestazione del possesso del
+diploma di massofisioterapista con formazione
+triennale oppure del diploma di formazione
+biennale e che il titolo è equivalente alla laurea
+di fisioterapista, conseguito entro il 17 marzo
+1999
+
+- ricevuta fiscale o fattura della spesa sostenuta
+con indicazione della prestazione resa e
+dell’attestazione del possesso del diploma o
+dell’attestato di terapista della riabilitazione
+conseguito entro il 17 marzo 1999
+
+- ricevuta fiscale o fattura della spesa sostenuta
+con attestazione del possesso del diploma di
+massofisioterapista conseguito dopo il 17
+marzo 1999 e indicazione della data di
+iscrizione negli elenchi speciali ad esaurimento
+istituiti presso gli ordini dei tecnici sanitari di
+radiologia medica e delle professioni sanitarie
+tecniche, della riabilitazione e della prevenzione
+nonché indicazione della prestazione resa
+
+- la data del conseguimento del diploma o
+dell’attestato nonché quella di iscrizione negli
+elenchi speciali se non è indicata nel
+documento di spesa può essere documentata
+dalla copia del diploma o dell’attestato stesso o
+dalla ricevuta di iscrizione ai predetti elenchi
+
+
+- ricevuta fiscale o fattura da cui risulti la figura
+professionale e la descrizione della prestazione
+sanitaria
+
+- documentazione fiscale in forma di ticket se la
+prestazione è resa nell’ambito del Servizio
+sanitario nazionale
+
+
+14
 
 
 
+
+LE FIGURE PROFESSIONALI INDIVIDUATE DAL DM 29/03/2001
+
+
+professioni sanitarie infermieristiche
+
+professioni tecniche
+e professione sanitaria ostetrica
+
+
+
+infermiere
+
+
+
+tecnico della prevenzione
+nell'ambiente e nei luoghi di lavoro
+
+
+
+ostetrica/o assistente sanitario
+
+
+infermiere pediatrico
+
+
+professioni tecnico sanitarie professioni sanitarie riabilitative
+
+
+
+tecnico audiometrista
+
+
+
+podologo
+
+
+
+tecnico sanitario di laboratorio biomedica fisioterapista
+
+
+tecnico sanitario di radiologia medica logopedista
+
+
+tecnico di neurofisiopatologia ortottista
+
+
+tecnico ortopedico assistente di oftalmologia
+
+
+terapista della neuro e psicomotricità
+tecnico audioprotesista
+
+dell'età evolutiva
+
+
+
+tecnico della fisiopatologia
+cardiocircolatoria e perfusione
+
+cardiovascolare
+
+
+
+tecnico della riabilitazione psichiatrica
+
+
+
+igienista dentale terapista occupazionale
+
+
+dietista educatore professionale
+
+
+15
 
 
 
@@ -763,6 +975,8 @@ di uno specialista)
 stabilimenti idroterapici (parere del Ministero della Salute del 6 marzo 2018).
 
 
+I DOCUMENTI DA PRESENTARE AL CAF
+O ALL’AGENZIA DELLE ENTRATE (per eventuali controlli)
 
 
 
@@ -790,10 +1004,41 @@ degli stabilimenti idroterapici
 
 
 
+- ricevuta fiscale o fattura
+rilasciata da medico o da
+personale abilitato dalle autorità
+competenti in materia sanitaria
+
+- prescrizione medica che ne
+attesti la finalità sanitaria
+
+
+- ricevuta fiscale o fattura
+
+- prescrizione medica che ne
+attesti la finalità sanitaria
+
+
+- prescrizione medica e ricevuta
+attestante l’importo della spesa
+sostenuta, se le cure sono rese
+direttamente dalla struttura
+termale
+
+- ricevuta del pagamento del
+ticket se la prestazione è resa
+nell’ambito del Servizio
+sanitario nazionale
+
+
+- ricevuta fiscale o fattura
+
+- prescrizione medica che ne
+attesti la finalità sanitaria
 
 
 
-
+16
 
 
 
@@ -848,6 +1093,8 @@ prestazioni siano eseguite per le finalità consentite in Italia e attestate da 
 struttura estera specificamente autorizzata ovvero da un medico specializzato
 italiano. In questi casi, la documentazione sanitaria in lingua estera deve essere
 corredata da una traduzione in italiano.
+
+
 
 
 
@@ -915,6 +1162,8 @@ disagi psico-fisici alle persone”.
 
 
 
+
+
 Tra le spese detraibili rientrano, a determinate condizioni, anche le spese per
 l’intervento di metoidioplastica per l’adeguamento dei caratteri sessuali (si veda la
 risoluzione n. 71/2015).
@@ -961,7 +1210,18 @@ trasporto.
 
 
 
+
+
+PRESTAZIONI CHIRURGICHE E DEGENZE: I DOCUMENTI DA PRESENTARE AL CAF
+
+O ALL’AGENZIA DELLE ENTRATE (per eventuali controlli)
+
+
+ricevuta fiscale o fattura, rilasciata
 prestazioni chirurgiche
+dall’ospedale, da cui risultano le
+spese sanitarie sostenute per
+l’intervento chirurgico
 
 
 
@@ -980,9 +1240,40 @@ un istituto di assistenza
 
 
 
+ricevuta fiscale o fattura, rilasciata
+dall’ospedale o dalla casa di cura
+
+
+non si deve tener conto delle
+maggiorazioni di spesa per servizi
+extra (uso telefono, letto aggiuntivo
+per familiare che presta l’assistenza,
+eccetera)
+
+
+- ricevuta fiscale o fattura rilasciata
+dall’ospedale, dalla casa di cura,
+dal medico, eccetera
+
+- ricevuta delle spese di trasporto
+dell’organo da trapiantare,
+intestata al contribuente
+
+
+ricevuta fiscale o fattura, rilasciata
+dall’istituto, in cui sia indicato
+separatamente l’importo relativo alle
+spese mediche
+
+
+se la spesa è stabilita in maniera
+forfettaria dalla Regione, occorre che
+nella ricevuta sia indicata la relativa
+delibera
 
 
 
+20
 
 
 
@@ -1045,6 +1336,8 @@ un’infermità (stimolatori e protesi cardiache, pacemakers, eccetera).
 
 
 
+
+
 Per rendere più agevole individuare un dispositivo medico, alla circolare n. 20 del
 2011 è stato allegato un elenco, non esaustivo, di quelli più comuni.
 
@@ -1098,6 +1391,8 @@ che sia attestata la conformità al regolamento europeo UE/2017/745.
 
 
 
+
+
 I DISPOSITIVI MEDICI DI USO PIÙ COMUNE
 
 
@@ -1140,6 +1435,8 @@ I DISPOSITIVI MEDICI DI USO PIÙ COMUNE
 |contenitori campioni<br>(urine, feci)|test di gravidanza|test di ovulazione|test menopausa|
 |strisce/strumenti<br>per la<br>determinazione del<br>glucosio|strisce/strumenti<br>per la<br>determinazione del<br>colesterolo totale,<br>HDL e LDL|strisce/strumenti per<br>la determinazione dei<br>trigliceridi|test di<br>autodiagnosi per le<br>intolleranze<br>alimentari|
 |test di autodiagnosi<br>prostata PSA|test di<br>autodiagnosi per la<br>determinazione del<br>tempo di<br>protrombina (INR)|test per la rilevazione<br>di sangue occulto<br>nelle feci|test di<br>autodiagnosi per la<br>celiachia|
+
+
 
 
 
@@ -1200,6 +1497,8 @@ chi le indossa dagli agenti esterni, quali goccioline di saliva.
 
 
 
+
+
 Spese per l’esecuzione di tamponi
 Le spese per l’esecuzione di tamponi e di test per il Sars-Cov-2, eseguiti da
 laboratori pubblici o privati, sono detraibili quali prestazioni sanitarie diagnostiche.
@@ -1231,6 +1530,27 @@ risulti la marcatura CE del dispositivo e la conformità alla normativa europea.
 
 
 
+
+
+DISPOSITIVI MEDICI: I DOCUMENTI DA PRESENTARE AL CAF
+
+O ALL’AGENZIA DELLE ENTRATE (per eventuali controlli)
+
+
+scontrino o fattura da cui risulti:
+
+          - chi sostiene la spesa
+
+
+
+acquisto o affitto
+dispositivi medici
+
+(comprese le
+
+protesi)
+
+
 manutenzione
 
 protesi
@@ -1241,8 +1561,61 @@ parrucca
 
 
 
+- la descrizione del dispositivo, anche mediante i codici
+AD o PI (la generica dicitura “dispositivo medico” non
+consente la detrazione). Se lo scontrino non indica il
+codice AD o PI è necessaria anche la documentazione
+dalla quale si possa evincere, per i prodotti che
+rientrano nell’elenco allegato alla circ. n. 20/2011, che il
+prodotto acquistato ha la marcatura CE (confezione del
+dispositivo, scheda del prodotto, attestazione del
+produttore o indicazione in fattura/scontrino da parte
+del venditore).
+
+Se il prodotto non rientra nell’elenco allegato alla
+circolare n. 20/2011, la documentazione deve
+contenere anche l’indicazione dei regolamenti europei
+UE/2017/745 e UE/2017/746).
+Per i prodotti su misura non è necessaria la marcatura
+CE ma è necessario che sia prodotta l’attestazione di
+conformità al regolamento europeo UE/2017/745.
 
 
+- fattura rilasciata da autorizzati all’esercizio dell’arte
+ausiliaria della professione medica (per esempio,
+odontotecnici per gli apparecchi ortodontici e per protesi
+dentarie). Se la fattura non è rilasciata direttamente
+dall’esercente l’arte ausiliaria, occorre un’attestazione
+del medesimo sul documento che certifichi di aver
+eseguito la prestazione
+
+- scontrino fiscale accompagnato da attestazione del
+soggetto autorizzato all’esercizio dell’arte ausiliaria della
+professione medica dalla quale risulti che la
+manutenzione riguarda una protesi necessaria a
+sopperire a una patologia (rientrante tra quelle per le
+quali il soggetto è autorizzato all’esercizio della
+professione) del contribuente o dei suoi familiari a
+carico
+
+
+- ricevuta fiscale o fattura
+
+- documentazione da cui risulti che il prodotto ha la
+marcatura CE o, se su misura, attestazione della
+conformità al regolamento europeo UE/2017/745 (per
+esempio, la confezione del dispositivo, la scheda del
+prodotto, un’attestazione del produttore o l’indicazione
+in fattura)
+
+- certificazione medica che attesti l’idoneità del presidio a
+superare le difficoltà psicologiche derivanti dalla caduta
+dei capelli, provocata da patologie, o dichiarazione del
+contribuente di essere in possesso di tale attestazione
+medica
+
+
+26
 
 
 
@@ -1295,6 +1668,14 @@ informazione.
 
 
 
+
+
+SPESE PER PATOLOGIE ESENTI: I DOCUMENTI DA PRESENTARE AL CAF
+
+O ALL’AGENZIA DELLE ENTRATE (per eventuali controlli)
+
+
+
 spese relative a patologie esenti dalla
 
 partecipazione alla spesa sanitaria
@@ -1311,6 +1692,30 @@ pagamento)
 
 
 
+- certificazione rilasciata dall’Asl
+di appartenenza, attestante la
+patologia esente, con
+l’indicazione dell’eventuale
+codice numerico identificativo
+
+- fatture, ricevute fiscali e/o
+scontrini delle spese
+
+- certificazione medica che attesti
+che i documenti di spesa sono
+collegati alla patologia esente
+oppure autocertificazione per
+dichiararne il possesso
+
+Per i dati che devono risultare sullo
+scontrino fiscale valgono le stesse
+indicazioni fornite con riferimento
+alle spese mediche (natura,
+qualità, eccetera)
+
+
+
+28
 
 
 
@@ -1361,6 +1766,8 @@ stata sostenuta dal familiare.
 
 
 
+
+
 se il contribuente affetto
 dalla patologia ha presentato
 
@@ -1380,9 +1787,16 @@ tenuto) alcuna dichiarazione
 
 
 
+|Col1|• certificazione dell’Asl, attestante la<br>patologia, con l’indicazione dell’eventuale<br>codice numerico identificativo<br>• autocertificazione della persona affetta dalla<br>patologia che attesta di non essere tenuta a<br>presentare la dichiarazione dei redditi<br>• fatture, ricevute fiscali o scontrini da cui<br>risulti che le spese sono state sostenute dal<br>familiare che intende usufruire della<br>detrazione. Nel documento, se intestato alla<br>persona affetta da patologia, quest’ultima<br>deve indicare il familiare che ha effettuato<br>la spesa e la misura delle spese a lui<br>attribuibili<br>• certificato medico che attesta il<br>collegamento tra le spese e la patologia<br>esente (o autocertificazione)|
+|---|---|
+|||
+
+
 
 Per i dati che devono essere riportati sullo scontrino fiscale valgono le stesse indicazioni
 fornite con riferimento alle spese mediche (natura, qualità, eccetera)
+
+
 
 
 
@@ -1439,6 +1853,8 @@ Le spese ammesse in deduzione sono:
 generico, eccetera
 
  - le spese di assistenza specifica.
+
+
 
 
 
@@ -1506,6 +1922,8 @@ psicologa.
 
 
 
+
+
 LIMITE DI DEDUCIBILITÀ
 Le spese mediche generiche e di assistenza specifica sono interamente deducibili dal
 reddito complessivo, anche se sostenute dai familiari dei disabili (coniuge, figli,
@@ -1540,6 +1958,19 @@ la possibilità di richiederli.
 
 
 
+
+
+SPESE GENERICHE E ASSISTENZA SPECIFICA DISABILI: I DOCUMENTI DA PRESENTARE AL CAF
+
+O ALL’AGENZIA DELLE ENTRATE (per eventuali controlli)
+
+
+                     - fattura o scontrino fiscale parlante
+
+                     - ricevuta fiscale o fattura rilasciata dal medico
+
+
+
 spese mediche
 
 generiche
@@ -1556,12 +1987,82 @@ e musicoterapia
 
 
 
+- certificazione relativa al riconoscimento
+dell’handicap o autocertificazione che ne
+attesti il riconoscimento dell’handicap
+
+- autocertificazione attestante che le spese sono
+state sostenute per un familiare; se la fattura
+
+  - la ricevuta fiscale è intestata solo alla
+persona disabile, sul documento va annotata
+la quota di spesa sostenuta
+
+
+- fattura o ricevuta fiscale, rilasciata da chi ha
+erogato la prestazione, attestante che si tratta
+di assistenza medica o paramedica
+
+- fattura rilasciata dalla casa di assistenza e
+ricovero, in cui è chiaramente distinta la quota
+relativa all’assistenza dalla retta complessiva
+
+- certificazione relativa al riconoscimento
+dell’handicap o autocertificazione che ne
+attesti il riconoscimento dell’handicap
+
+- autocertificazione attestante che le spese sono
+state sostenute per un familiare; se la fattura
+
+  - la ricevuta fiscale è intestata solo alla
+persona disabile, sul documento va annotata
+la quota di spesa sostenuta
+
+
+- prescrizione medica
+
+- fattura o ricevuta fiscale rilasciata dal centro
+specializzato con attestazione che la
+prestazione è stata effettuata direttamente da
+personale medico o sanitario specializzato
+ovvero sotto la loro direzione e responsabilità
+tecnica
+
+- certificazione relativa al riconoscimento
+dell’handicap o autocertificazione che ne
+attesti il riconoscimento dell’handicap
+
+- autocertificazione attestante che le spese sono
+state sostenute per un familiare; se la fattura
+
+  - la ricevuta fiscale è intestata solo alla
+persona disabile, sul documento va annotata
+la quota di spesa sostenuta
+
+
+34
 
 
 
 
 ## **6. PER SAPERNE DI PIÙ**
 
+INDICAZIONI PER LA CONSULTAZIONE
+
+
+Le norme che regolano il sistema tributario sono state ricollocate
+
+in otto Testi Unici, aventi efficacia dal 1° gennaio 2027.
+
+
+[Sul sito del MEF è disponibile l’applicativo “TrovaTU”, che permette](https://trovatu.finanze.gov.it/app/cerca)
+
+di individuare la nuova collocazione delle disposizioni e di confrontare
+
+la formulazione precedente con quella risultante dal riordino normativo.
+
+
+[VAI A TROVATU](https://trovatu.finanze.gov.it/app/cerca)
 
 
 NORMATIVA
@@ -1608,6 +2109,9 @@ mediche parzialmente rimborsate), risposta 1.1.4 (spese mediche pagate da famili
 di un contribuente deceduto), risposta 1.1.5 (spese di acquisto o affitto di
 attrezzature sanitarie), risposta 1.1.6 (spese per trapianto di organi), risposta 1.1.10
 (spese mediche sostenute all’estero)
+
+
+35
 
 
 
@@ -1684,6 +2188,8 @@ frequenza di palestre), risposta 2.4 (Acquisto macchina a ultrasuoni), risposta 
 [n. 17/E del 24 aprile 2015, risposta 1.1 (detraibilità spese massofisioterapista),](http://def.finanze.it/DocTribFrontend/getPrassiDetail.do?id=%7b4594453C-7585-442D-86F9-0F6C34D0C11E%7d)
 risposta 1.2 (detraibilità spese per odontoiatra), risposta 1.3 (detraibilità spese per
 crioconservazione), risposta 1.4 (detraibilità spese per trasporto di disabili)
+
+
 
 
 
@@ -1765,6 +2271,8 @@ generazione)
 
 
 
+
+
 [n. 10/E del 17 febbraio 2010 (certificazione](http://def.finanze.it/DocTribFrontend/getPrassiDetail.do?id=%7b55C5330A-3B99-4958-A59F-FF1F78BD54EA%7d) spese sanitarie per l’acquisto di
 medicinali)
 
@@ -1775,3 +2283,12 @@ caratteri sessuali)
 
 [n. 79/E del 23 settembre 2016 (accertamento della grave e permanente invalidità o](http://def.finanze.it/DocTribFrontend/getPrassiDetail.do?id=%7b89FB998A-26C6-4DAD-ADDB-428968798B07%7d)
 menomazione per la deducibilità delle spese mediche e di assistenza specifica)
+
+
+I documenti di normativa e di prassi indicati sono reperibili sul sito
+Documentazione [economica](https://def.finanze.it/DocTribFrontend/RS2_HomePage.jsp) e finanziaria, a cura del CERDEF (Ministero
+[dell’Economia e delle Finanze – Dipartimento delle Finanze), o sul sito dell’Agenzia](https://www.agenziaentrate.gov.it/portale/home)
+[delle entrate.](https://www.agenziaentrate.gov.it/portale/home)
+
+
+38

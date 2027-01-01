@@ -92,6 +92,8 @@ di condominio
 ISTRUZIONI PER LA COMPILAZIONE
 
 
+
+
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -141,6 +143,8 @@ INDICE  REDDITI 2026 Persone fisiche  FASCICOLO 3
 
 
 **2**
+
+
 
 
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -219,6 +223,8 @@ comma 6 dell’art. 9-bis, del decreto-legge 24 aprile 2017, n. 50, nonché ai s
 **3**
 
 
+
+
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -288,6 +294,8 @@ data del 31 dicembre 2019 risulti beneficiario del regime previsto per il rientr
 
 
 **4**
+
+
 
 
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -362,6 +370,8 @@ sportive nazionali di riferimento e le singole Leghe professionistiche abbiano c
 **5**
 
 
+
+
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -430,6 +440,8 @@ competenza anche se non rientranti nell’oggetto dell’arte o professione (ad 
 
 
 **6**
+
+
 
 
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -503,6 +515,8 @@ anche in **colonna 2** .
 
 
 **7**
+
+
 
 
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -585,6 +599,8 @@ sostenute negli esercizi precedenti;
 **8**
 
 
+
+
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -659,6 +675,8 @@ _Vedere in Appendice, voce “Spese di rappresentanza”_
 
 
 **9**
+
+
 
 
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -739,6 +757,8 @@ del regime degli impatriati (art. 5 del D. Lgs. 209/2023 o art. 16 D. Lgs. 147/2
 **10**
 
 
+
+
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -808,6 +828,8 @@ fruire del trattamento fiscale previsto dall’art. 16 del Decreto Legislativo 1
 
 
 **11**
+
+
 
 
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -880,6 +902,8 @@ somma algebrica dei redditi e delle perdite di tutte le singole branch risultant
 **12**
 
 
+
+
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -940,6 +964,8 @@ Si fa presente che nel caso in cui il terreno sia posseduto a titolo di propriet
 
 
 **13**
+
+
 
 
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -1006,6 +1032,8 @@ n o _-ter_ ).
 
 
 **14**
+
+
 
 
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -1077,6 +1105,8 @@ Nel **rigo RF27**, va indicato l’importo delle spese e degli altri componenti 
 contributivi e di utilità sociale, per la parte indeducibile ai sensi dell’art. 109, comma 5, del TUIR. Con specifico riferimento al secondo pe
 
 **15**
+
+
 
 
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -1155,6 +1185,8 @@ l’adesione al contratto di rete;
 
 
 **16**
+
+
 
 
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -1239,6 +1271,8 @@ rivanti dalla cessione dei beni immateriali per i quali si è fruito dell’agev
 **17**
 
 
+
+
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -1317,6 +1351,8 @@ anche nelle ipotesi di recesso o esclusione, riscatto delle azioni, riduzione de
 **18**
 
 
+
+
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -1383,6 +1419,8 @@ esposizione non è richiesta con riferimento al periodo d’imposta di realizzo 
 
 
 **19**
+
+
 
 
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -1466,6 +1504,8 @@ misura del 20 per cento dei proventi imputabili al periodo di possesso delle quo
 **20**
 
 
+
+
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -1544,6 +1584,8 @@ periodo d’imposta di vigenza della disciplina agevolativa (comma 229 dell’ar
 
 
 **21**
+
+
 
 
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -1630,6 +1672,8 @@ misura è subordinata, ai sensi dell’art. 108, par. 3, del TFUE, all’autoriz
 **22**
 
 
+
+
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -1705,6 +1749,8 @@ dai soggetti partecipati che hanno aderito al CPB sia da quelli che non hanno ad
 
 
 **23**
+
+
 
 
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -1792,6 +1838,8 @@ RF60 nel seguente modo:
 **24**
 
 
+
+
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -1861,6 +1909,8 @@ dell’importo di rigo RF99, col. 3, se positivo, che residuano alla data di chi
 
 
 **25**
+
+
 
 
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -1945,6 +1995,8 @@ perdita non compensata in luogo di quella effettiva ovvero di un importo pari a 
 **26**
 
 
+
+
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -2019,6 +2071,8 @@ prestazioni di servizi.
 **27**
 
 
+
+
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -2089,6 +2143,8 @@ Si precisa che i benefici sopra citati non sono cumulabili con gli effetti dell�
 
 
 **28**
+
+
 
 
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -2163,6 +2219,8 @@ quadro RS.
 **29**
 
 
+
+
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -2231,6 +2289,8 @@ l’adesione al contratto di rete;
 
 
 **30**
+
+
 
 
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -2312,6 +2372,8 @@ effettuate da terzi esterni all’impresa. In tale rigo vanno indicati anche i c
 **31**
 
 
+
+
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -2389,6 +2451,8 @@ sono deducibili dal reddito secondo gli ordinari criteri di imputazione temporal
 
 
 **32**
+
+
 
 
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -2476,6 +2540,8 @@ e art. 1, comma 9-quater, del decreto-legge 24 gennaio 2015, n. 4);
 **33**
 
 
+
+
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -2555,6 +2621,8 @@ attività d’impresa; la maggiorazione è pari al 110 per cento; qualora le spe
 **34**
 
 
+
+
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -2617,6 +2685,8 @@ indicare nella colonna 17 del rigo RS401 va determinato non tenendo conto della 
 
 
 **35**
+
+
 
 
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -2688,6 +2758,8 @@ Nel **rigo RG28, col. 2,** va indicato l’importo derivante dalla seguente somm
 
 
 **36**
+
+
 
 
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -2773,6 +2845,8 @@ al reddito di cui al rigo RG34 colonna 3.
 **37**
 
 
+
+
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -2853,6 +2927,8 @@ Nelle colonne da 2 a 8 del rigo RG37 va indicato:
 **38**
 
 
+
+
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -2924,6 +3000,8 @@ attribuibili alla stessa nei cinque periodi d’imposta antecedenti a quello di 
 
 
 **39**
+
+
 
 
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -3006,6 +3084,8 @@ d’imposta apposita dichiarazione.
 **40**
 
 
+
+
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -3075,6 +3155,8 @@ rimanenze rispetto ai componenti positivi deve essere indicata nel **rigo LM48**
 
 
 **41**
+
+
 
 
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -3148,6 +3230,8 @@ Gli importi indicati nelle colonne 1 e 2 vanno riportati anche nella colonna 3.
 
 
 **42**
+
+
 
 
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -3226,6 +3310,8 @@ quello di applicazione del regime, fatto salvo quanto stabilito con specifico ri
 **43**
 
 
+
+
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -3302,6 +3388,8 @@ in forma associata o familiare;
 **44**
 
 
+
+
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -3376,6 +3464,8 @@ Nella **colonna 3** del **rigo LM22** va indicato l’ammontare dei **ricavi e c
 **45**
 
 
+
+
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -3448,6 +3538,8 @@ Nel **rigo LM36, (reddito netto)**, va indicata la differenza tra l’importo di
 **46**
 
 
+
+
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -3518,6 +3610,8 @@ Riportare l’importo indicato nella colonna 4 del rigo CR10, aumentato del cred
 **47**
 
 
+
+
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -3582,6 +3676,8 @@ Compilare questa colonna se si intende utilizzare in diminuzione dall’imposta 
 
 
 **48**
+
+
 
 
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -3655,6 +3751,8 @@ modello Redditi PF 2024, relativo all’eccedenza d’imposta per la quale non �
 
 
 **49**
+
+
 
 
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -3733,6 +3831,8 @@ essi (Circolare 4 aprile 2016, n. 10/E).
 **50**
 
 
+
+
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -3807,6 +3907,8 @@ dicembre 2020 (vedere “Istruzioni per la compilazione del quadro RE”, paragr
 
 
 **51**
+
+
 
 
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -3884,6 +3986,8 @@ risultanti dall’applicazione delle tariffe d’estimo, sono rivalutati del 70 
 **52**
 
 
+
+
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -3903,6 +4007,39 @@ n nelle **colonne 2** e **4** deve essere indicato il prodotto del numero degli 
 
 
 
+**Sez.1**
+Determinazione
+del reddito agrario
+normalizzato alla fascia
+base (*)
+
+
+(*) I Redditi della Sezione 1 non
+
+vanno arrotondati.
+
+(**)  Vanno riportati in questa colon
+na i redditi agrari
+dei terreni sui quali viene
+esercitato l’allevamento, posseduti sia dal
+dichiarante che, in caso
+di comunione legale,
+dal coniuge o condotti
+in affitto.
+
+
+**Sez. 2**
+Determinazione
+del numero di animali normalizzato
+alla specie base
+
+
+(***) Per le specie pesci, crostacei,
+
+molluschi e lumache l’unità
+di allevamento è riferita
+al quintale, per gli alveari
+alla famiglia.
 
 
 
@@ -3937,9 +4074,41 @@ n nelle **colonne 2** e **4** deve essere indicato il prodotto del numero degli 
 
 
 
-
-
-
+|Ripartizione del reddi- Reddito Agrario (**) Coefficiente Reddito agrario<br>to agrario per fasce di normalizzazione normalizzato<br>di qualità Dichiarante Coniuge Totali (col. 1 + col. 2)<br>1 2 3 4<br>I x 56,389|Col2|Col3|Col4|Col5|Col6|Col7|Col8|Col9|Col10|Col11|Col12|Col13|Col14|Col15|Col16|
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|Coefficiente<br>di normalizzazione<br> <br> <br>x 56,389<br>Reddito Agrario (**)<br>Dichiarante<br>Coniuge<br>Totali (col. 1 + col. 2)<br>Reddito agrario<br>normalizzato<br>Ripartizione del reddi-<br>to agrario per fasce<br>di qualità<br> <br>I <br>1<br>2<br>3<br>4|1|1|1|1|2|2|2|2|3|3|3|3|4|4|4|
+|II||||||||||x 32,222|x 32,222|x 32,222||||
+|III||||||||||x 37,593|x 37,593|x 37,593||||
+|IV||||||||||x 13,426|x 13,426|x 13,426||||
+|V||||||||||x 11,934|x 11,934|x 11,934||||
+|VI||||||||||x 1,00|x 1,00|x 1,00||||
+|**TOTALE A reddito agrario normalizzato**|**TOTALE A reddito agrario normalizzato**|**TOTALE A reddito agrario normalizzato**|**TOTALE A reddito agrario normalizzato**|**TOTALE A reddito agrario normalizzato**|**TOTALE A reddito agrario normalizzato**|**TOTALE A reddito agrario normalizzato**|**TOTALE A reddito agrario normalizzato**|**TOTALE A reddito agrario normalizzato**|**TOTALE A reddito agrario normalizzato**|**TOTALE A reddito agrario normalizzato**|**TOTALE A reddito agrario normalizzato**|**TOTALE A reddito agrario normalizzato**||||
+|Bovini e bufalini da riproduzione<br>**Specie animale**<br>**Numero**<br>**dei capi allevati**<br>**Numero dei**<br>**capi normalizzati**<br>**Coefficiente**<br>**di normaliz.**<br>1<br>2<br>1.750,000<br>3<br>4|Bovini e bufalini da riproduzione<br>**Specie animale**<br>**Numero**<br>**dei capi allevati**<br>**Numero dei**<br>**capi normalizzati**<br>**Coefficiente**<br>**di normaliz.**<br>1<br>2<br>1.750,000<br>3<br>4|Bovini e bufalini da riproduzione<br>**Specie animale**<br>**Numero**<br>**dei capi allevati**<br>**Numero dei**<br>**capi normalizzati**<br>**Coefficiente**<br>**di normaliz.**<br>1<br>2<br>1.750,000<br>3<br>4|Bovini e bufalini da riproduzione<br>**Specie animale**<br>**Numero**<br>**dei capi allevati**<br>**Numero dei**<br>**capi normalizzati**<br>**Coefficiente**<br>**di normaliz.**<br>1<br>2<br>1.750,000<br>3<br>4|Bovini e bufalini da riproduzione<br>**Specie animale**<br>**Numero**<br>**dei capi allevati**<br>**Numero dei**<br>**capi normalizzati**<br>**Coefficiente**<br>**di normaliz.**<br>1<br>2<br>1.750,000<br>3<br>4|Bovini e bufalini da riproduzione<br>**Specie animale**<br>**Numero**<br>**dei capi allevati**<br>**Numero dei**<br>**capi normalizzati**<br>**Coefficiente**<br>**di normaliz.**<br>1<br>2<br>1.750,000<br>3<br>4|Bovini e bufalini da riproduzione<br>**Specie animale**<br>**Numero**<br>**dei capi allevati**<br>**Numero dei**<br>**capi normalizzati**<br>**Coefficiente**<br>**di normaliz.**<br>1<br>2<br>1.750,000<br>3<br>4|Bovini e bufalini da riproduzione<br>**Specie animale**<br>**Numero**<br>**dei capi allevati**<br>**Numero dei**<br>**capi normalizzati**<br>**Coefficiente**<br>**di normaliz.**<br>1<br>2<br>1.750,000<br>3<br>4|Bovini e bufalini da riproduzione<br>**Specie animale**<br>**Numero**<br>**dei capi allevati**<br>**Numero dei**<br>**capi normalizzati**<br>**Coefficiente**<br>**di normaliz.**<br>1<br>2<br>1.750,000<br>3<br>4|Bovini e bufalini da riproduzione<br>**Specie animale**<br>**Numero**<br>**dei capi allevati**<br>**Numero dei**<br>**capi normalizzati**<br>**Coefficiente**<br>**di normaliz.**<br>1<br>2<br>1.750,000<br>3<br>4|Bovini e bufalini da riproduzione<br>**Specie animale**<br>**Numero**<br>**dei capi allevati**<br>**Numero dei**<br>**capi normalizzati**<br>**Coefficiente**<br>**di normaliz.**<br>1<br>2<br>1.750,000<br>3<br>4|Bovini e bufalini da riproduzione<br>**Specie animale**<br>**Numero**<br>**dei capi allevati**<br>**Numero dei**<br>**capi normalizzati**<br>**Coefficiente**<br>**di normaliz.**<br>1<br>2<br>1.750,000<br>3<br>4|Bovini e bufalini da riproduzione<br>**Specie animale**<br>**Numero**<br>**dei capi allevati**<br>**Numero dei**<br>**capi normalizzati**<br>**Coefficiente**<br>**di normaliz.**<br>1<br>2<br>1.750,000<br>3<br>4|Bovini e bufalini da riproduzione<br>**Specie animale**<br>**Numero**<br>**dei capi allevati**<br>**Numero dei**<br>**capi normalizzati**<br>**Coefficiente**<br>**di normaliz.**<br>1<br>2<br>1.750,000<br>3<br>4|Bovini e bufalini da riproduzione<br>**Specie animale**<br>**Numero**<br>**dei capi allevati**<br>**Numero dei**<br>**capi normalizzati**<br>**Coefficiente**<br>**di normaliz.**<br>1<br>2<br>1.750,000<br>3<br>4|Bovini e bufalini da riproduzione<br>**Specie animale**<br>**Numero**<br>**dei capi allevati**<br>**Numero dei**<br>**capi normalizzati**<br>**Coefficiente**<br>**di normaliz.**<br>1<br>2<br>1.750,000<br>3<br>4|
+|Bovini e bufalini da riproduzione<br>**Specie animale**<br>**Numero**<br>**dei capi allevati**<br>**Numero dei**<br>**capi normalizzati**<br>**Coefficiente**<br>**di normaliz.**<br>1<br>2<br>1.750,000<br>3<br>4|Bovini e bufalini da riproduzione<br>**Specie animale**<br>**Numero**<br>**dei capi allevati**<br>**Numero dei**<br>**capi normalizzati**<br>**Coefficiente**<br>**di normaliz.**<br>1<br>2<br>1.750,000<br>3<br>4|1|1|1|1|2|2|2|2|2|3|3|3|4|4|
+|Vitelloni|Vitelloni||1.050,000|1.050,000|1.050,000||Conigli e porcellini d’India da riprod.|Conigli e porcellini d’India da riprod.|Conigli e porcellini d’India da riprod.|Conigli e porcellini d’India da riprod.||21,500|21,500|||
+|Manze|Manze||600,000|600,000|600,000||Conigli e porcellini d’India|Conigli e porcellini d’India|Conigli e porcellini d’India|Conigli e porcellini d’India||3,375|3,375|||
+|Vitelli|Vitelli||250,000|250,000|250,000||Lepri, visoni, nutrie e cincillà|Lepri, visoni, nutrie e cincillà|Lepri, visoni, nutrie e cincillà|Lepri, visoni, nutrie e cincillà||<br>   25,000|<br>   25,000|||
+|Suini da riproduzione|Suini da riproduzione||700,000|700,000|700,000||Volpi|Volpi|Volpi|Volpi||115,000|115,000|||
+|Suinetti|Suinetti||20,000|20,000|20,000||Ovini e caprini da riproduzione|Ovini e caprini da riproduzione|Ovini e caprini da riproduzione|Ovini e caprini da riproduzione||230,000|230,000|||
+|Suini leggeri da macello|Suini leggeri da macello||200,000|200,000|200,000||Agnelloni e caprini da carne|Agnelloni e caprini da carne|Agnelloni e caprini da carne|Agnelloni e caprini da carne||<br>   36,500|<br>   36,500|||
+|Suini pesanti da macello|Suini pesanti da macello||300,000|300,000|300,000||Pesci, crostacei e molluschi da riproduzione q.li (***)|Pesci, crostacei e molluschi da riproduzione q.li (***)|Pesci, crostacei e molluschi da riproduzione q.li (***)|Pesci, crostacei e molluschi da riproduzione q.li (***)||320,000|320,000|||
+|Polli e fagiani da riproduzione|Polli e fagiani da riproduzione||29,500|29,500|29,500||Pesci, crostacei e molluschi da consumo q.li (***)|Pesci, crostacei e molluschi da consumo q.li (***)|Pesci, crostacei e molluschi da consumo q.li (***)|Pesci, crostacei e molluschi da consumo q.li (***)||200,000|200,000|||
+|Galline ovaiole|Galline ovaiole||18,500|18,500|18,500||Cinghiali e cervi|Cinghiali e cervi|Cinghiali e cervi|Cinghiali e cervi||250,000|250,000|||
+|Polli da allevamento e fagiani|Polli da allevamento e fagiani||3,500|3,500|3,500||Daini, caprioli e mufloni|Daini, caprioli e mufloni|Daini, caprioli e mufloni|Daini, caprioli e mufloni||125,000|125,000|||
+|Polli da carne|Polli da carne||2,375|2,375|2,375||Equini da riproduzione|Equini da riproduzione|Equini da riproduzione|Equini da riproduzione||1.300,000|1.300,000|||
+|Galletti e polli da carne leggeri|Galletti e polli da carne leggeri||1,000|1,000|1,000||Puledri|Puledri|Puledri|Puledri||500,000|500,000|||
+|Tacchini da riproduzione|Tacchini da riproduzione||48,000|48,000|48,000||Alveari (famiglia) (***)|Alveari (famiglia) (***)|Alveari (famiglia) (***)|Alveari (famiglia) (***)||200,000|200,000|||
+|Tacchini da carne leggeri|Tacchini da carne leggeri||8,500|8,500|8,500||Lumache consumo q.li (***)|Lumache consumo q.li (***)|Lumache consumo q.li (***)|Lumache consumo q.li (***)||200,000|200,000|||
+|Tacchini da carne pesanti|Tacchini da carne pesanti||20,000|20,000|20,000||Struzzi da riproduzione|Struzzi da riproduzione|Struzzi da riproduzione|Struzzi da riproduzione||175,000|175,000|||
+|Anatre e oche da riproduzione|Anatre e oche da riproduzione||32,000|32,000|32,000||Struzzi da carne|Struzzi da carne|Struzzi da carne|Struzzi da carne||125,000|125,000|||
+|Anatre, oche, capponi|Anatre, oche, capponi||10,000|10,000|10,000||Cani<br>|Cani<br>|Cani<br>|Cani<br>||240,000|240,000|||
+|Faraone da riproduzione|Faraone da riproduzione||14,500|14,500|14,500||Tartarughe da riproduzione<br>(oppure lunghezza carapace > 20 cm)<br>|Tartarughe da riproduzione<br>(oppure lunghezza carapace > 20 cm)<br>|Tartarughe da riproduzione<br>(oppure lunghezza carapace > 20 cm)<br>|Tartarughe da riproduzione<br>(oppure lunghezza carapace > 20 cm)<br>||1,500|1,500|||
+|Faraone|Faraone||3,000|3,000|3,000||<br>Tartarughe 0-9 anni<br>(oppure lunghezza carapace < 20 cm)|<br>Tartarughe 0-9 anni<br>(oppure lunghezza carapace < 20 cm)|<br>Tartarughe 0-9 anni<br>(oppure lunghezza carapace < 20 cm)|<br>Tartarughe 0-9 anni<br>(oppure lunghezza carapace < 20 cm)||0,700|0,700|||
+|Starne, pernici e coturnici da rip.|Starne, pernici e coturnici da rip.||9,500|9,500|9,500||Camelidi (Alpaca adulti o Lama<br>e Guanaco giovani) 80 kg|Camelidi (Alpaca adulti o Lama<br>e Guanaco giovani) 80 kg|Camelidi (Alpaca adulti o Lama<br>e Guanaco giovani) 80 kg|Camelidi (Alpaca adulti o Lama<br>e Guanaco giovani) 80 kg||187,500|187,500|||
+|Starne, pernici e coturnici.|Starne, pernici e coturnici.||3,000|3,000|3,000||Camelidi (Guanaco adulti o Lama giovani) 110 kg|Camelidi (Guanaco adulti o Lama giovani) 110 kg|Camelidi (Guanaco adulti o Lama giovani) 110 kg|Camelidi (Guanaco adulti o Lama giovani) 110 kg||240,000|240,000|||
+|Piccioni e quaglie da riproduzione|Piccioni e quaglie da riproduzione||9,500|9,500|9,500||Camelidi (Lama adulti) 150 kg|Camelidi (Lama adulti) 150 kg|Camelidi (Lama adulti) 150 kg|Camelidi (Lama adulti) 150 kg||300,000|300,000|||
+|Piccioni, quaglie e altri volatili|Piccioni, quaglie e altri volatili||1,000|1,000|1,000|||||||||||
+|**Totale parziale (riportare a col. 4)**|**Totale parziale (riportare a col. 4)**|**Totale parziale (riportare a col. 4)**|**Totale parziale (riportare a col. 4)**|**Totale parziale (riportare a col. 4)**|**Totale parziale (riportare a col. 4)**||**Totale B numero dei capi normalizzati**<br>(riportare al rigo RD2)|**Totale B numero dei capi normalizzati**<br>(riportare al rigo RD2)|**Totale B numero dei capi normalizzati**<br>(riportare al rigo RD2)|**Totale B numero dei capi normalizzati**<br>(riportare al rigo RD2)|**Totale B numero dei capi normalizzati**<br>(riportare al rigo RD2)|**Totale B numero dei capi normalizzati**<br>(riportare al rigo RD2)|**Totale B numero dei capi normalizzati**<br>(riportare al rigo RD2)|||
 
 
 
@@ -3965,6 +4134,8 @@ lettera b) del comma 2 dell’art. 32 del TUIR, qualora detto reddito sia determ
 
 
 **53**
+
+
 
 
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -4052,6 +4223,8 @@ della legge 27 dicembre 2017, n. 205 e di oleoturismo, di cui ai commi 513 e 514
 **54**
 
 
+
+
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -4122,6 +4295,8 @@ l’economia e delle finanze 4 agosto 2016);
 
 
 **55**
+
+
 
 
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -4204,6 +4379,8 @@ modo continuativo e prevalente.
 **56**
 
 
+
+
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -4269,6 +4446,8 @@ dell’art. 8, comma 3, primo periodo, comprese quelle maturate nel presente per
 
 
 **57**
+
+
 
 
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -4341,6 +4520,8 @@ a regime fiscale privilegiato;
 
 
 **58**
+
+
 
 
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -4416,6 +4597,8 @@ non dedotte sostenute nei periodi d’imposta precedenti (indicate nel rigo RS28
 **59**
 
 
+
+
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -4488,6 +4671,8 @@ n in **colonna 13** il credito d’imposta di cui si chiede il rimborso;
 
 
 **60**
+
+
 
 
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -4569,6 +4754,8 @@ turistico-alberghieri con 4 stelle; villaggi turistici e campeggi con 4 stelle; 
 **61**
 
 
+
+
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -4639,6 +4826,8 @@ superficie, indennità pagate per perdite di avviamento.
 **62**
 
 
+
+
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -4701,6 +4890,8 @@ n in **colonna 2**, l’ammontare delle minusvalenze realizzate, anche a seguito
 
 
 **63**
+
+
 
 
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -4775,6 +4966,8 @@ Con il citato provvedimento del direttore dell’Agenzia delle entrate sono adot
 **64**
 
 
+
+
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -4847,6 +5040,8 @@ codici zone agevolate.
 **65**
 
 
+
+
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -4909,6 +5104,8 @@ alla formazione del reddito prodotto nella zona agevolata per la parte del loro 
 
 
 **66**
+
+
 
 
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -4991,6 +5188,8 @@ terminazione della stessa, si rinvia alle istruzioni dell’apposita “SEZIONE 
 **67**
 
 
+
+
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -5062,6 +5261,8 @@ campo dello stesso.
 
 
 **68**
+
+
 
 
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -5165,6 +5366,8 @@ del percettore dei redditi per i quali non è stata operata la ritenuta e, in **
 **69**
 
 
+
+
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -5236,6 +5439,8 @@ pesca e acquacoltura, da registrare nei registri SIAN e SIPA.
 
 
 **70**
+
+
 
 
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -5316,6 +5521,8 @@ desumibile dalla sezione trasparenza del RNA, sempre che la misura sia stata reg
 **71**
 
 
+
+
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -5394,6 +5601,8 @@ del Sevizio di Interesse Economico Generale desunto dal seguente elenco:
 **72**
 
 
+
+
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -5467,6 +5676,8 @@ una delle relazioni seguenti:
 **73**
 
 
+
+
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -5534,6 +5745,8 @@ ciascuna zona agevolata va compilato un distinto rigo:
 
 
 **74**
+
+
 
 
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -5614,6 +5827,8 @@ esercitata l’opzione con la presente dichiarazione (rigo RS147). In particolar
 **75**
 
 
+
+
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -5682,6 +5897,8 @@ Nella **colonna 10**, va indicato il valore fiscale della voce contabile rilevab
 
 
 **76**
+
+
 
 
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -5753,6 +5970,8 @@ L’importo da versare può essere compensato ai sensi del decreto legislativo 9
 **77**
 
 
+
+
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -5817,6 +6036,8 @@ operazioni imponibili, diminuita di quella relativa alle cessioni di beni ammort
 
 
 **78**
+
+
 
 
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -5897,6 +6118,8 @@ a RQ100 del modello Redditi 2023) e sono venute meno le condizioni di applicazio
 
 
 **79**
+
+
 
 
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -5980,6 +6203,8 @@ del decreto di recepimento della direttiva (UE) 2022/2523 del Consiglio, del 15 
 **80**
 
 
+
+
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -6048,6 +6273,8 @@ esercitato dal soggetto residente sulla CFC, nonché ulteriori informazioni rigu
 
 
 **81**
+
+
 
 
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -6123,6 +6350,8 @@ fiscalmente riconosciuti alla revoca o cessazione dell’opzione. In tal caso, n
 
 
 **82**
+
+
 
 
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -6202,6 +6431,8 @@ Nel caso in cui il “monitoraggio” non venga attivato, occorre far riferiment
 **83**
 
 
+
+
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -6275,6 +6506,8 @@ della CFC è ad essi imputato in proporzione alle rispettive quote di partecipaz
 
 
 **84**
+
+
 
 
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -6363,6 +6596,8 @@ delle colonne 1 e 2 e la somma delle colonne 3 e 4 del rigo FC71 (non preceduto 
 **85**
 
 
+
+
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -6431,6 +6666,8 @@ eserciti autonoma opzione in veste di “contribuente principale”, versando, i
 
 
 **86**
+
+
 
 
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -6502,6 +6739,8 @@ si sia successivamente cancellato, occorre barrare comunque la casella NO, prese
 **87**
 
 
+
+
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -6567,6 +6806,8 @@ Sul concetto di interposta persona in relazione alla titolarità di situazioni g
 
 
 **88**
+
+
 
 
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -6640,6 +6881,8 @@ campo industriale, commerciale o scientifico, corrisposti dallo Stato, da sogget
 **89**
 
 
+
+
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -6704,6 +6947,8 @@ Nell’ipotesi di cui al comma 7 del citato art. 168 _-ter_, dette imprese posso
 
 
 **90**
+
+
 
 
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -6772,6 +7017,8 @@ di produzione del reddito) alla quota di imposta lorda italiana (imposta lorda i
 
 
 **91**
+
+
 
 
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -6845,6 +7092,8 @@ Si precisa che in presenza di un’imposta estera pari a zero, il rigo non va co
 
 
 **92**
+
+
 
 
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -6941,6 +7190,8 @@ n nella **colonna 7**, l’imposta netta italiana relativa all’anno d’impost
 **93**
 
 
+
+
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -7019,6 +7270,8 @@ riportato nel rigo CE23.
 
 
 **94**
+
+
 
 
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -7104,6 +7357,8 @@ col. 5
 **95**
 
 
+
+
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -7173,6 +7428,8 @@ di imposta nazionale di valore positivo, indicare l’eventuale residuo di ecced
 
 
 **96**
+
+
 
 
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -7255,6 +7512,8 @@ va riportato nel rigo CE25.
 **97**
 
 
+
+
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -7329,6 +7588,8 @@ di imposta residua.
 **98**
 
 
+
+
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -7399,6 +7660,8 @@ n nella **colonna 6** del rigo CE13 riportare quanto indicato nel rigo CE15 col.
 
 
 **99**
+
+
 
 
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -7477,6 +7740,8 @@ col. 8 del rigo CE14;
 
 
 **100**
+
+
 
 
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -7602,6 +7867,8 @@ Si propone il seguente esempio:
 **101**
 
 
+
+
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -7671,6 +7938,8 @@ L’importo così determinato va riportato nel rigo RN29, colonna 2, del quadro 
 
 
 **102**
+
+
 
 
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -7746,6 +8015,8 @@ il codice 1 nella colonna 3, di tutti i moduli compilati;
 
 
 **103**
+
+
 
 
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -7824,6 +8095,8 @@ n in **colonna 4**, va compilata in presenza di più righi TR11, indicando il nu
 **104**
 
 
+
+
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -7896,6 +8169,8 @@ d’imposta e nella tabella riportata in calce alle istruzioni del presente mode
 
 
 **105**
+
+
 
 
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -7985,6 +8260,8 @@ sezione III-B;
 **106**
 
 
+
+
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -8067,6 +8344,8 @@ del servizio di taxi o di autorizzazione per l’esercizio del servizio di noleg
 **107**
 
 
+
+
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -8144,6 +8423,8 @@ nonché da parte dei Trust;
 **108**
 
 
+
+
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -8211,6 +8492,8 @@ a favore delle imprese produttrici di fonogrammi e di videogrammi musicali nonch
 
 
 **109**
+
+
 
 
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -8285,6 +8568,8 @@ La legge di stabilità per il 2016 ha reso permanente la misura agevolativa.
 **110**
 
 
+
+
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -8354,6 +8639,8 @@ il comma 1-quinquies nell’articolo 57-bis del d.l. 50/2017, ha individuato que
 
 
 **111**
+
+
 
 
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -8426,6 +8713,8 @@ di cui all’art. 7, c. 6, del decreto del Presidente della Repubblica n. 605/19
 **112**
 
 
+
+
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -8492,6 +8781,8 @@ effettuate mediante:
 
 
 **113**
+
+
 
 
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -8562,6 +8853,8 @@ va indicato il credito d’imposta riconosciuto dal Dipartimento per lo sport ne
 
 
 **114**
+
+
 
 
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -8645,6 +8938,8 @@ medesima lettera b);
 
 
 **115**
+
+
 
 
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -8734,6 +9029,8 @@ economico (comma 1059).
 **116**
 
 
+
+
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -8807,6 +9104,8 @@ Il credito d’imposta spettante per le erogazioni liberali effettuate dai sogge
 **117**
 
 
+
+
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -8877,6 +9176,8 @@ Con il codice credito “U1” nella presente sezione va indicato il credito d�
 **118**
 
 
+
+
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -8942,6 +9243,8 @@ nelle Zone Logistiche Semplificate istituite ai sensi dell’articolo 1, commi d
 
 
 **119**
+
+
 
 
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -9014,6 +9317,8 @@ In particolare:
 
 
 **120**
+
+
 
 
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -9089,6 +9394,8 @@ n nella **colonna 5**, l’ammontare del credito distribuito o ceduto dal dichia
 
 
 **121**
+
+
 
 
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -9169,6 +9476,8 @@ parte V della presente sezione III-C.
 **122**
 
 
+
+
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -9242,6 +9551,8 @@ a quello in cui si è generata l’eccedenza.
 
 
 **123**
+
+
 
 
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -9319,6 +9630,8 @@ prevista dall’art. 11, comma 1, lettera c),TUIR, ossia del 43 per cento;
 
 
 **124**
+
+
 
 
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -9401,6 +9714,8 @@ CP1. Pertanto, ai fini della compilazione del rigo RF100 o del rigo RG35 si deve
 **125**
 
 
+
+
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -9478,6 +9793,8 @@ decreto;
 **126**
 
 
+
+
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -9498,6 +9815,8 @@ la decadenza compilando la seguente sezione.
 
 
 **127**
+
+
 
 
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -9573,6 +9892,8 @@ REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZION
 **128**
 
 
+
+
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -9617,25 +9938,165 @@ REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZION
 **129**
 
 
+
+
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
 **TABELLA CODICI CREDITI D’IMPOSTA**
 
 
+**CREDITO                                                                              CODICE       SEZIONE**
 
 
-
-segue
-
+TELERISCALDAMENTO CON BIOMASSA ED ENERGIA GEOTERMICA                                                     01                I
+ESERCENTI SALE CINEMATOGRAFICHE                                                                            02                I
+INCENTIVI OCCUPAZIONALI                                                                                       03                I
+ESERCIZIO DI SERVIZIO DI TAXI                                                                                   05                I
+GIOVANI CALCIATORI                                                                                            06                I
+INVESTIMENTI IN AGRICOLTURA                                                                                   09                I
+INVESTIMENTI EX ART. 8 L.388/2000                                                                                VS                I
+INVESTIMENTI EX ART. 10 D.L. 138/2002                                                                             TS                I
+INCENTIVI PER LA RICERCA SCIENTIFICA                                                                           17                I
+VEICOLI ELETTRICI, A METANO O A GPL                                                                             20                I
+CARO PETROLIO                                                                                                23                I
+ASSUNZIONE DETENUTI                                                                                          24                I
+MEZZI ANTINCENDIO E AUTOAMBULANZE                                                                           28                I
+REGIMI FISCALI AGEVOLATI                                                                                       30                I
+SOFTWARE PER FARMACIE                                                                                       34                I
+ROTTAMAZIONE AUTOVEICOLI PER IL TRASPORTO PROMISCUO EX ART. 1, C. 224, L. 296/2006                             41                I
+ACQUISTO E ROTTAMAZIONE AUTOVETTURE ED AUTOVEICOLI EX ART. 1, C. 226, L. 296/2006                              42                I
+ACQUISTO E ROTTAMAZIONE AUTOCARRI EX ART. 1, C. 227, L. 296/2006                                                 43                I
+ACQUISTO VEICOLI ECOLOGICI EX ART. 1, C. 228, L. 296/2006                                                          44                I
+ACQUISTO E ROTTAMAZIONE MOTOCICLI EX ART. 1, C. 236, L. 296/2006                                                 45                I
+PROMOZIONE PUBBLICITARIA IMPRESE AGRICOLE                                                                   48                I
+RICERCA E SVILUPPO                                                                                            49                I
+AGRICOLTURA 2007                                                                                              50                I
+IMPRESE DI AUTOTRASPORTO MERCI                                                                              51                I
+MISURE SICUREZZA PMI                                                                                          53                I
+MISURE SICUREZZA RIVENDITORI GENERI MONOPOLIO                                                              54                I
+INCREMENTO OCCUPAZIONE EX ART. 2, C. 539, L. 244/2007                                                            55                I
+ROTTAMAZIONE AUTOVEICOLI 2008 EX ART. 29, C. 1, D.L. 248/2007                                                      57                I
+ACQUISTO E ROTTAMAZIONE MOTOCICLI 2008 EX ART. 29, C. 2, D.L. 248/2007                                            58                I
+ACQUISTO E ROTTAMAZIONE AUTOVETTURE ED AUTOVEICOLI 2008 EX ART. 29, C. 3, D.L. 248/2007                         59                I
+ACQUISTO E ROTTAMAZIONE AUTOCARRI 2008 EX ART. 29, C. 4, D.L. 248/2007                                           60                I
+NUOVI INVESTIMENTI NELLE AREE SVANTAGGIATE EX ART. 1, COMMA 271, L 296/2006                                     62                I
+TASSA AUTOMOBILISTICA AUTOTRASPORTATORI                                                                    63                I
+SOSTITUZIONE AUTOVETTURE ED AUTOVEICOLI PER TRASPORTO PROMISCUO 2009 EX ART. 1, C. 1, D.L. 5/2009             69                I
+SOSTITUZIONE AUTOVEICOLI ED AUTOCARAVAN 2009 EX ART. 1, C. 2, D.L. 5/2009                                         70                I
+ACQUISTO AUTOVETTURE ECOLOGICHE 2009 EX ART. 1, C. 3, D.L. 5/2009                                                71                I
+ACQUISTO AUTOCARRI ALIMENTATI A GAS METANO 2009 EX ART. 1, C. 4, D.L. 5/2009                                      72                I
+SOSTITUZIONE MOTOCICLI E CICLOMOTORI 2009 EX ART. 1, C. 5, D.L. 5/2009                                             73                I
+TASSA AUTOMOBILISTICA AUTOTRASPORTATORI 2009                                                                74                I
+MEZZI PESANTI AUTOTRASPORTATORI                                                                             75                I
+FINANZIAMENTO AGEVOLATO SISMA ABRUZZO/BANCHE                                                              76                I
+TASSA AUTOMOBILISTICA AUTOTRASPORTATORI 2010                                                                77                I
+INDENNITÀ DI MEDIAZIONE                                                                                       78                I
+IMPOSTE ANTICIPATE (DTA)                                                                                       80                I
+RICERCA SCIENTIFICA EX ART. 1, D.L. 70/2011                                                                       81                I
+INCENTIVI SOSTITUZIONE VEICOLI EX D.L. 83/2012                                                                   85                I
+NUOVE ASSUNZIONI PERSONALE ALTAMENTE QUALIFICATO                                                          86                III
+INCENTIVI RICOSTRUZIONE/SISMA MAGGIO 2012/IMPRESE E LAVORATORI AUTONOMI                                    87                I
+FINANZIAMENTI AGEVOLATI RICOSTRUZIONE/SISMA MAGGIO 2012/BANCHE                                             88                I
+FINANZIAMENTO PAGAMENTO TRIBUTI/SISMA MAGGIO 2012/BANCHE                                                   89                I
+NUOVE INFRASTRUTTURE                                                                                        90                I
+PROMOZIONE OPERE MUSICALI                                                                                   93                I
+MISURE FISCALI PER NUOVE INFRASTRUTTURE EX ART. 18 L. 183/2011                                                 94                I
+BONIFICHE DEI SITI DI INTERESSE NAZIONALE                                                                      96                I
+FINANZIAMENTO PAGAMENTO TRIBUTI / ALLUVIONE SARDEGNA 2013 / BANCHE                                         A1                I
+ENTI PREVIDENZIALI                                                                                             A2                I
+ART-BONUS                                                                                                    A3                I
+RESTAURO SALE CINEMATOGRAFICHE                                                                             A4                I
+DIGITALIZZAZIONE ESERCIZI RICETTIVI                                                                             A5                I
+RIQUALIFICAZIONE STRUTTURE RICETTIVE TURISTICO-ALBERGHIERE                                                 A6                I
+COMMERCIO ELETTRONICO SETTORE AGRICOLO                                                                   A7                I
+SVILUPPO NUOVI PRODOTTI SETTORE AGRICOLO                                                                   A8                I
+INVESTIMENTI IN BENI STRUMENTALI NUOVI                                                                        A9                I
 
 
 **130**
 
 
+
+segue
+
+
+
+
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
+**CREDITO                                                                              CODICE       SEZIONE**
+
+
+BENI CAPITALI AUTOTRASPORTATORI                                                                              B2                III
+FORMAZIONE AUTOTRASPORTATORI                                                                              B3                III
+RECUPERO IMPOSTA SU UTILI E DIVIDENDI                                                                         B4                I
+RICERCA E SVILUPPO L. 190/2014                                                                                  B9                I
+CASSE E FONDI DI PREVIDENZA                                                                                   C1                I
+NEGOZIAZIONE E ARBITRATO                                                                                     C2                I
+SOSTITUZIONE AUTOCARAVAN                                                                                    C3                III
+INVESTIMENTI BENI STRUMENTALI EX L. 208 /2015                                                                   C4                I
+STRUMENTI MUSICALI                                                                                           C5                I
+FONDO POVERTÀ MINORILE                                                                                      C6                I
+SCHOOL-BONUS                                                                                                C7                I
+INTERVENTI DI BONIFICA DALL’AMIANTO                                                                           C8                III
+FINANZIAMENTO AGEVOLATO SISMA CENTRO ITALIA/BANCHE                                                         C9                I
+ADEGUAMENTO TECNOLOGICO TRASMISSIONE DATI IVA                                                             D1                I
+TAX CREDIT PRODUZIONE OPERE CINEMATOGRAFICHE EX ART. 15 L. 220/2016                                          D2                III
+TAX CREDIT PER L’ATTRAZIONE IN ITALIA DI INVESTIMENTI STRANIERI EX ART. 19 L. 220/2016                              D3                III
+TAX CREDIT PER GLI INVESTITORI ESTERNI EX ART. 20 L. 220/2016                                                     D4                III
+TAX CREDIT DISTRIBUZIONE EX ART. 16 L. 220/2016                                                                  D5                III
+TAX CREDIT SALE CINEMATOGRAFICHE EX ART. 17, C. 1, L. 220/2016                                                   D6                III
+TAX CREDIT POTENZIAMENTO OFFERTA CINEMATOGRAFICA                                                          D7                III
+TAX CREDIT PRODUZIONE OPERE TV E WEB                                                                        D8                III
+FONDAZIONI BANCARIE – FONDI SPECIALI                                                                          E1                I
+FINANZIAMENTO AGEVOLATO EVENTI CALAMITOSI/BANCHE                                                          E2                I
+INVESTIMENTI BENI STRUMENTALI/SISMA CENTRO-ITALIA                                                            E3                I
+INVESTIMENTI PUBBLICITARI                                                                                      E4                I
+INVESTIMENTI BENI STRUMENTALI/ZES                                                                            E5                I
+PMI QUOTATE                                                                                                   E7                III
+RIDUZIONE IMPATTO AMBIENTALE DEGLI IMBALLAGGI                                                                E8                III
+ESERCENTI LIBRERIE (TAX CREDIT LIBRERIE)                                                                       E9                I
+AMMODERNAMENTO STADI                                                                                       F1                I
+SPORT-BONUS                                                                                                  F2                III
+ESERCENTI IMPIANTI DISTRIBUZIONE CARBURANTE                                                                 F3                I
+FINANZIAMENTO DEI CENTRI DI SERVIZIO PER IL VOLONTARIATO                                                      F4                I
+FINANZA SOCIALE/BANCHE                                                                                       F5                I
+SOCIAL-BONUS                                                                                                 F6                I
+FORMAZIONE 4.0                                                                                                F7                I
+WELFARE DI COMUNITÀ                                                                                         F8                I
+ADEGUAMENTO TECNOLOGICO INVIO CORRISPETTIVI                                                               F9                I
+ESERCENTI EDICOLE (TAX CREDIT EDICOLE )                                                                       G1                I
+ECOBONUS VEICOLI ELETTRICI E IBRIDI                                                                            G2               III
+ECOBONUS MOTOCICLI ELETTRICI E IBRIDI                                                                         G3               III
+FINANZIAMENTO PAGAMENTO TRIBUTI/SISMA CENTRO ITALIA/BANCHE                                                 G4                I
+BONUS BONIFICA AMBIENTALE                                                                                    G5                I
+BONUS TV/RIVENDITORI                                                                                         G6               III
+PRODOTTI DA RICICLO E RIUSO/ IMPRESE E LAVORATORI AUTONOMI                                                  G8               III
+COMMISSIONI PAGAMENTI ELETTRONICI                                                                           H3                I
+INVESTIMENTI BENI STRUMENTALI NEL TERRITORIO DELLO STATO 2020                                                H4                I
+INVESTIMENTI BENI STRUMENTALI/ZLS                                                                             H5                I
+CANONI LOCAZIONE IMMOBILI A USO NON ABITATIVO E AFFITTO D’AZIENDA                                             H8                I
+SANIFICAZIONE E ACQUISTO DISPOSITIVI DI PROTEZIONE                                                            H9                I
+INVESTIMENTI BENI STRUMENTALI NEL TERRITORIO DELLO STATO 2020                                                2H                I
+INVESTIMENTI BENI STRUMENTALI NEL TERRITORIO DELLO STATO 2020                                                3H                I
+BOTTEGHE E NEGOZI                                                                                            I1                I
+RAFFORZAMENTO PATRIMONIALE DELLE IMPRESE DI MEDIE DIMENSIONI-INVESTITORI                                   I2                I
+SOCIETÀ BENEFIT                                                                                               I4                III
+RIMANENZE MAGAZZINO (BONUS TESSILE MODA E ACCESSORI)                                                       I5                I
+TAX CREDIT VACANZE                                                                                            I7                I
+IMPRESE EDITRICI ACQUISIZIONE SERVIZI DIGITALI                                                                  I8                I
+CAMPAGNE PUBBLICATARIE AFFIDATE A LEGHE E SOCIETÀ SPORTIVE                                                  I9                I
+RICERCA, SVILUPPO E INNOVAZIONE                                                                              L1                I
+INVESTIMENTI CAMPIONE D’ITALIA                                                                                 L2                I
+INVESTIMENTI BENI STRUMENTALI NEL TERRITORIO DELLO STATO                                                    L3                I
+INVESTIMENTI BENI STRUMENTALI NEL TERRITORIO DELLO STATO                                                    2L                I
+INVESTIMENTI BENI STRUMENTALI NEL TERRITORIO DELLO STATO                                                    3L                I
+BONUS ACQUA POTABILE                                                                                         L5                I
+
+
+**131**
 
 
 
@@ -9643,13 +10104,59 @@ segue
 
 
 
-**131**
-
 
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
+**CREDITO                                                                              CODICE       SEZIONE**
 
+FORMAZIONE MANAGERIALE/DONAZIONI                                                                           L6                I
+CARTA PER EDITORI D.L. 34/2020                                                                                  L7                III
+FARMACIE/ PRESTAZIONI DI TELEMEDICINA                                                                         L8                III
+CARGO BIKE                                                                                                    L9                I
+SANIFICAZIONE E ACQUISTO DISPOSITIVI DI PROTEZIONE 2021                                                       M1                I
+TAX CREDIT INDUSTRIE TECNICHE EX ART. 17, C. 2, L. 220/2016                                                        M2               III
+TAX CREDIT OPERE DI FORMAZIONE E RICERCA                                                                    M3               III
+BONUS TEATRO E SPETTACOLI                                                                                   M4                I
+R&S FARMACI E VACCINI                                                                                         M5                I
+IMPRESE EDITRICI - DISTRIBUZIONE TESTATE EDITE                                                                 M8               III
+TAX CREDIT MANIFESTI PUBBLICITARI                                                                             M9                I
+ECOBONUS VEICOLI CAT. M1 USATI                                                                                N1                III
+BONUS RIQUALIFICAZIONE STRUTTURE RICETTIVE                                                                  N2                III
+BONUS DIGLITALIZZAZIONE AGENZIE DI VIAGGIO E TOUR OPERATOR                                                  N3                III
+FONDO REPUBBLICA DIGITALE                                                                                    N4                I
+INVESTIMENTI BENI STRUMENTALI/SISMA CENTRO-ITALIA 2021                                                        N5                I
+STRUMENTI PAGAMENTI ELETTRONICI                                                                             N6                I
+IMPIANTI DI COMPOSTAGGIO                                                                                     N8                I
+CANONI DI LOCAZIONE IMPRESE TURISTICHE                                                                       N9                I
+ACQUISTO ADBLUE                                                                                              O4               III
+ACQUISTO GAS NATURALE LIQUEFATTO                                                                            O5               III
+CREDITO D’IMPOSTA IMU PER IL COMPARTO TURISMO                                                               P1                I
+ACQUISTO GASOLIO - IMPRESE DI TRASPORTO MERCI – PRIMO TRIMESTRE                                            P2                I
+PRODUZIONE DI VIDEOGIOCHI                                                                                    P7                III
+EROGAZIONI IN DENARO IN FAVORE DELLE ITS ACADEMY                                                            P8                I
+CREDITO D’IMPOSTA A FAVORE DELLE RETI DI IMPRESE AGRICOLE E AGROALIMENTARI                                  R3                I
+EROGAZIONI NEI PROGETTI DI FUSIONE POSTE IN ESSERE DA FONDAZIONI DI CUI AL D.LGS. 153/1999                     R9                I
+ACQUISTO DI PRODOTTI REALIZZATI CON MATERIALI PROVENIENTI DALLA RACCOLTA DIFFERENZIATA                     S1                III
+ACQUISTO GASOLIO – IMPRESE DI TRASPORTO MERCI – SECONDO TRIMESTRE 2022                                    S7                III
+STRUMENTI PER LA MEMORIZZAZIONE E TRASMISSIONE TELEMATICA DEI CORRISPETTIVI                                S9                I
+INVESTIMENTI BENI STRUMENTALI - ZES UNICA                                                                     T1                I
+CREDITO CUOCHI PROFESSIONISTI                                                                                T2                I
+CREDITO D’IMPOSTA POLICLINICI UNIVERSITARI                                                                     T3                III
+CREDITO EVENTI ALLUVIONALI                                                                                    T4                III
+ACQUISTO E UTILIZZO DI MATERIALI E PRODOTTI ALTERNATIVI A QUELLI IN PLASTICA MONOUSO                          T5                III
+TRANSIZIONE 5.0                                                                                                T6                I
+ACQUISTO DI VEICOLI A BASSE EMISSIONI INQUINANTI                                                               T7                III
+CONTRIBUTO UNIFICATO                                                                                         T8                I
+INDENNITÀ NON ESIGIBILE DALLA PARTE AMMESSA AL PATROCINIO A SPESE DELLO STATO                               T9                I
+RESIDENZE UNIVERSITARIE (NUOVO HOUSING UNIVERSITARIO)                                                       U1                I
+INVESTIMENTI NEL MEZZOGIORNO EFFETTUATI NEL 2023 DALLE IMPRESE AGRICOLE                                    U2                I
+INVESTIMENTI NELLA ZES UNICA EFFETTUATI NEL 2024 DALLE IMPRESE DEL SETTORE AGRICOLO, PESCA E ACQUACOLTURA U3                I
+ZLS                                                                                                           U4                I
+IMPRESE ESERCENTI SERVIZIO DI TRASPORTO DI MERCI IN CONTO PROPRIO                                          U5                I
+CORSI DI FORMAZIONE GESTIONE AZIENDE AGRICOLE                                                               U6                I
+INCUBATORI E ACCELERATORI CERTIFICATI                                                                        U7                I
+ALTRI CREDITI D’IMPOSTA                                                                                        99                I
 
 
 **ATTENZIONE** Nel caso in cui si riceva un credito d’imposta maturato da un altro operatore economico, il ricevente dovrà indicarlo nelle
@@ -9658,6 +10165,8 @@ anche qualora dovesse trattarsi di un’agevolazione non maturabile per la tipol
 
 
 **132**
+
+
 
 
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -9809,6 +10318,8 @@ segue
 **133**
 
 
+
+
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -9944,6 +10455,8 @@ segue
 **134**
 
 
+
+
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -10054,6 +10567,8 @@ REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZION
 **135**
 
 
+
+
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -10111,6 +10626,8 @@ REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZION
 
 
 **136**
+
+
 
 
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
@@ -10238,6 +10755,8 @@ l’esclusione della prestazione della garanzia di cui al comma 5 dell’art.
 **137**
 
 
+
+
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**
 
 
@@ -10362,6 +10881,8 @@ spese di rappresentanza (e non sono pertanto soggette al predetto limite
 
 
 **138**
+
+
 
 
 REDDITI PERSONE FISICHE 2026  Fascicolo 3  **ISTRUZIONI PER LA COMPILAZIONE**

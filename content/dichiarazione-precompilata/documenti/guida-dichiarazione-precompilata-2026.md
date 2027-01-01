@@ -13,6 +13,8 @@ generato: true
 ### **PIÙ** **SEMPLICE,** **PER TUTTI**
 
 
+
+
 INDICAZIONI PER LA CONSULTAZIONE
 
 
@@ -33,6 +35,8 @@ PRECEDENTE CON QUELLA RISULTANTE DAL RIORDINO NORMATIVO.
 
 
 [VAI A TROVATU](https://trovatu.finanze.gov.it/app/cerca)
+
+
 
 
 ##### **LA DICHIARAZIONE** **PRECOMPILATA 2026**
@@ -100,6 +104,8 @@ Le date da ricordare ...........................................................
 1
 
 
+
+
 **1.** **LA DICHIARAZIONE PRECOMPILATA**
 
 
@@ -163,6 +169,8 @@ presentazione del modello 730 in forma congiunta (si veda, più avanti, il parag
 2
 
 
+
+
 Il modello 730 può essere utilizzato anche da coloro che:
 
 - adempiono agli obblighi relativi al monitoraggio delle attività estere di natura
@@ -221,6 +229,8 @@ modello F24 che gli sarà consegnato.
 
 
 3
+
+
 
 
 **Quando è disponibile**
@@ -283,6 +293,8 @@ rimborsi da ottenere o pagamenti da effettuare).
 4
 
 
+
+
 **Le principali novità del 2026**
 
 
@@ -336,6 +348,8 @@ dichiarante che dal coniuge.
 
 
 5
+
+
 
 
 **I dati presenti nel modello**
@@ -400,6 +414,8 @@ previdenziali)
 
 
 6
+
+
 
 
 - i contributi deducibili e/o detraibili versati a enti o casse con finalità assistenziali o
@@ -473,6 +489,8 @@ obbligatorio
 7
 
 
+
+
 - i bonifici (comunicati dalle banche e da Poste italiane) riguardanti le spese per
 interventi di recupero del patrimonio edilizio, per arredo degli immobili ristrutturati,
 per la riqualificazione energetica degli edifici e per il superamento e l’eliminazione
@@ -536,6 +554,8 @@ agli incassi effettivi.
 8
 
 
+
+
 La detrazione del 19% della maggior parte degli oneri e delle spese spetta se il pagamento
 è stato effettuato con sistemi “tracciabili” (versamento bancario o postale, carte di debito,
 di credito e prepagate, assegni bancari e circolari).
@@ -578,6 +598,8 @@ modificare la dichiarazione proposta dall’Agenzia delle entrate.
 
 
 9
+
+
 
 
 **I vantaggi**
@@ -638,6 +660,8 @@ disponibile nell’area web dedicata.
 10
 
 
+
+
 A prescindere dall’accettazione o dalla modifica della dichiarazione, l’Agenzia può
 comunque effettuare nei confronti del contribuente i controlli per verificare la
 sussistenza dei requisiti soggettivi per usufruire delle agevolazioni fiscali e il
@@ -691,6 +715,8 @@ principale dell’immobile.
 11
 
 
+
+
 MODELLO REDDITI PRECOMPILATO
 
 
@@ -736,6 +762,8 @@ I dati proposti possono essere modificati e integrati dal contribuente prima del
 
 
 12
+
+
 
 
 **2.** **L’ACCESSO ALLA DICHIARAZIONE E LA SCELTA DEL MODELLO**
@@ -803,6 +831,8 @@ l’opzione “Accedi alla dichiarazione in qualità di erede”.
 13
 
 
+
+
 Infine, è consentito l’accesso ai dati precompilati del modello Redditi Persone fisiche,
 conferendo apposita delega, oltre che per il tramite di CAF dipendenti e pensionati e
 professionisti, anche attraverso gli altri intermediari incaricati della trasmissione
@@ -865,6 +895,8 @@ assistenza fiscale
 
 
 14
+
+
 
 
 In questi casi, è necessario che il contribuente rilasci preventivamente un’apposita
@@ -934,6 +966,8 @@ confluiscono nei quadri M e T.
 15
 
 
+
+
 L’eventuale credito o debito derivante dalle stesse non verrà trattato dal sostituto
 d’imposta eventualmente indicato (il quale continuerà a gestire le sole eventuali
 imposte principali – Irpef, cedolare secca, addizionali) ma verrà gestito direttamente
@@ -994,11 +1028,15 @@ Indici sintetici di affidabilità fiscale (Isa) o con redditi da partecipazione.
 16
 
 
+
+
 Scelta del modello
 
 
 
 17
+
+
 
 
 **3.** **LE ABILITAZIONI PER L’ACCESSO DI ALTRI CONTRIBUENTI**
@@ -1066,6 +1104,8 @@ dalla PEC della persona di fiducia deve essere espressamente autorizzato, barran
 18
 
 
+
+
 [nel modulo l’apposita casella. Gli indirizzi di posta sono disponibili nella pagina “Pec](https://www.agenziaentrate.gov.it/portale/web/guest/agenzia/uffici-e-pec/posta-elettronica-certificata-entrate/pec-direzioni-provinciali)
 [Direzioni Provinciali”. Il modulo va sottoscritto con firma digitale, oppure, se](https://www.agenziaentrate.gov.it/portale/web/guest/agenzia/uffici-e-pec/posta-elettronica-certificata-entrate/pec-direzioni-provinciali)
 compilato in formato cartaceo e sottoscritto con firma autografa, può esserne
@@ -1130,6 +1170,8 @@ comunicato con un messaggio di posta elettronica inviato all’indirizzo PEC del
 19
 
 
+
+
 Nel caso di presentazione della richiesta in ufficio, anche in videochiamata, se la
 pratica non è trattata in tempo reale, l’esito è comunicato con le modalità concordate
 con il contribuente (e-mail, sms, contatto telefonico).
@@ -1157,6 +1199,8 @@ dell’Amministrazione finanziaria resta in capo all’interessato.
 
 
 20
+
+
 
 
 **La richiesta di abilitazione degli eredi**
@@ -1221,6 +1265,8 @@ protocollo assegnato alla richiesta.
 21
 
 
+
+
 In alternativa, l’erede può:
 
 
@@ -1282,6 +1328,8 @@ allegato a un messaggio di posta elettronica certificata (PEC), a una qualsiasi 
 22
 
 
+
+
 Provinciale dell’Agenzia delle entrate. In questo caso, se il modulo è compilato in
 formato cartaceo e sottoscritto con firma autografa, può essere inviata la copia per
 immagine del documento analogico, insieme alla copia del documento d’identità del
@@ -1339,6 +1387,8 @@ istanze” o all’indirizzo PEC o e-mail del mittente.
 
 
 23
+
+
 
 
 Nel caso di presentazione della richiesta in ufficio, anche in videochiamata, se la
@@ -1401,6 +1451,8 @@ digitale, inviandolo in allegato a un messaggio PEC o di posta elettronica ordin
 24
 
 
+
+
 all’Ufficio dell’Agenzia delle entrate contattato. In alternativa, può inviarne a
 quest’ultimo la copia per immagine del modello cartaceo esibito a video, corredata
 della copia del proprio documento di identità in corso di validità.
@@ -1452,6 +1504,8 @@ responsabilità genitoriale (per esempio, un provvedimento di un giudice).
 
 
 25
+
+
 
 
 **4.** **LE OPERAZIONI PRIMA DELL’INVIO DELLA DICHIARAZIONE**
@@ -1513,6 +1567,8 @@ dell’imposta.
 26
 
 
+
+
 Per esempio, quando:
 
 
@@ -1571,6 +1627,8 @@ Per l’inserimento dei dati è stata prevista un’apposita funzione che facili
 27
 
 
+
+
 **Come predisporre una dichiarazione congiunta**
 
 
@@ -1616,6 +1674,8 @@ presentazione della dichiarazione dei redditi.
 
 
 28
+
+
 
 
 **Verifica del rimborso spettante o degli importi da pagare**
@@ -1675,6 +1735,8 @@ d’imposta, anche se indicato nel modello (a differenza delle imposte principal
 29
 
 
+
+
 In particolare:
 
 
@@ -1732,6 +1794,8 @@ un’eccedenza da utilizzare nella successiva dichiarazione.
 30
 
 
+
+
 Se si sceglie di chiedere il credito a rimborso, lo stesso viene erogato dall’Agenzia delle
 entrate, eseguiti i normali controlli. Se il contribuente ha indicato le coordinate del
 conto corrente bancario o postale (codice Iban) nell’area riservata del sito dell’Agenzia
@@ -1752,6 +1816,8 @@ compilato che il contribuente dovrà versare.
 
 
 31
+
+
 
 
 **5.** **LA PRESENTAZIONE E LE OPERAZIONI SUCCESSIVE**
@@ -1821,6 +1887,8 @@ della dichiarazione e dei versamenti F24 effettuati.
 32
 
 
+
+
 **Come annullare, integrare o rettificare la dichiarazione presentata**
 
 
@@ -1882,6 +1950,8 @@ sono trascorse 24/48 ore dall’annullamento della precedente.
 
 
 33
+
+
 
 
 REDDITI AGGIUNTIVO E CORRETTIVO/INTEGRATIVO DOPO INVIO “730”
@@ -1948,6 +2018,8 @@ Redditi correttivo è predisposto con i dati già presenti nell’ultima dichiar
 34
 
 
+
+
 730 INTEGRATIVO “TIPO 2” (RETTIFICA DATI DEL SOSTITUTO D’IMPOSTA)
 
 
@@ -1996,6 +2068,8 @@ Redditi “tardivo”, oppure il modello Redditi “integrativo” (entro il 31 
 35
 
 
+
+
 **6.** **INFO, ASSISTENZA E CALENDARIO**
 
 
@@ -2028,6 +2102,8 @@ venerdì dalle ore 9 alle 17, con esclusione delle festività nazionali
 
 
 36
+
+
 
 
 **Le date da ricordare**
@@ -2090,32 +2166,84 @@ Di seguito le date da ricordare per la dichiarazione precompilata 2026 (730 e Re
 37
 
 
-|26<br>OTTOBRE|scade il termine per presentare, solo tramite Caf o professionista abilitato, il 730 integrativo<br>(la presentazione è possibile solo se l’integrazione comporta un maggiore credito, un minor<br>debito o un’imposta invariata)|
-|---|---|
-|||
 
 
-|2<br>NOVEMBRE|scade il termine per inviare:<br>• il modello Redditi Persone fisiche 2026<br>• il modello Redditi correttivo del 730<br>• il modello Redditi aggiuntivo del 730 (frontespizio e i quadri RM – Sez. IV, RS, RU)|
-|---|---|
-|||
-
-
-|10<br>NOVEMBRE|ultimo giorno per presentare all’Agenzia delle entrate il 730 integrativo (di tipo 2)<br>direttamente tramite l’applicazione web|
-|---|---|
-|||
-
-
-|30<br>NOVEMBRE|scade il termine per versare il secondo o unico acconto per i contribuenti con 730 senza<br>sostituto d’imposta o con modello Redditi|
-|---|---|
-|||
-
+|Col1|Col2|Col3|Col4|Col5|Col6|
+|---|---|---|---|---|---|
+||**30**<br>||<br>|scade il termine per presentare il 730 precompilato all’Agenzia delle entrate direttamente<br>||
+||**SETTEMBRE**|**SETTEMBRE**|**SETTEMBRE**|tramite l’applicazione web|tramite l’applicazione web|
+|||||||
+|||||||
+|||||||
+|||||||
+||**12**<br>||<br>|scade il termine per comunicare al sostituto d’imposta di non voler effettuare il secondo o<br>||
+||**OTTOBRE**|**OTTOBRE**|**OTTOBRE**|unico acconto dell'Irpef o di volerlo effettuare in misura inferiore|unico acconto dell'Irpef o di volerlo effettuare in misura inferiore|
+|||||||
+|||||||
+|||||||
+|||||||
+|**15 OTTOBRE**|**15 OTTOBRE**|**15 OTTOBRE**|<br>|ultimo giorno per annullare, tramite l’applicativo web, il modello Redditi (e i modelli Redditi<br>||
+|**15 OTTOBRE**|**15 OTTOBRE**|**15 OTTOBRE**|<br>|Pf correttivi ad esso collegati) inviato**senza modello F24**|Pf correttivi ad esso collegati) inviato**senza modello F24**|
+|||||||
+|||||||
+|||||||
+|||||||
+|**26**<br>**OTTOBRE**|**26**<br>**OTTOBRE**|**26**<br>**OTTOBRE**|<br> <br>|scade il termine per presentare, solo tramite Caf o professionista abilitato, il 730 integrativo<br>||
+|**26**<br>**OTTOBRE**|**26**<br>**OTTOBRE**|**26**<br>**OTTOBRE**|<br> <br>|(la presentazione è possibile solo se l’integrazione comporta un maggiore credito, un minor<br>|(la presentazione è possibile solo se l’integrazione comporta un maggiore credito, un minor<br>|
+|**26**<br>**OTTOBRE**|**26**<br>**OTTOBRE**|**26**<br>**OTTOBRE**|<br> <br>|debito o un’imposta invariata)|debito o un’imposta invariata)|
+|||||||
+|||||||
+|||||||
+|||||||
+|**2 **<br>**NOVEMBRE**|**2 **<br>**NOVEMBRE**|**2 **<br>**NOVEMBRE**||scade il termine per inviare:<br>||
+|**2 **<br>**NOVEMBRE**|**2 **<br>**NOVEMBRE**|**2 **<br>**NOVEMBRE**||• <br>il modello Redditi Persone fisiche 2026<br>|• <br>il modello Redditi Persone fisiche 2026<br>|
+|**2 **<br>**NOVEMBRE**|**2 **<br>**NOVEMBRE**|**2 **<br>**NOVEMBRE**||• <br>il modello Redditi correttivo del 730|• <br>il modello Redditi correttivo del 730|
+|**2 **<br>**NOVEMBRE**|**2 **<br>**NOVEMBRE**|**2 **<br>**NOVEMBRE**||• <br>il modello Redditi aggiuntivo del 730 (frontespizio e i quadri RM – Sez. IV, RS, RU)|• <br>il modello Redditi aggiuntivo del 730 (frontespizio e i quadri RM – Sez. IV, RS, RU)|
+|||||||
+|||||||
+|||||||
+|||||||
+||**10**<br>||<br>|ultimo giorno per presentare all’Agenzia delle entrate il 730 integrativo (di tipo 2)<br>||
+||**NOVEMBRE**|**NOVEMBRE**|**NOVEMBRE**|direttamente tramite l’applicazione web|direttamente tramite l’applicazione web|
+|||||||
+|||||||
+|||||||
+|||||||
+||**30**<br>||<br>|scade il termine per versare il secondo o unico acconto per i contribuenti con 730 senza<br>||
+||**NOVEMBRE**|**NOVEMBRE**|**NOVEMBRE**|sostituto d’imposta o con modello Redditi|sostituto d’imposta o con modello Redditi|
+|||||||
+|||||||
+|||||||
+|||||||
+||**1° FEBBRAIO**<br>||<br>|ultimo giorno per presentare ilmodello Redditi precompilato “tardivo” (entro 90 giorni dalla||
+||**2027**|**2027**|**2027**|scadenza), mediante l’applicazione web, o scaricando il software Redditi PF On line 2026|scadenza), mediante l’applicazione web, o scaricando il software Redditi PF On line 2026|
+|||||||
 
 
 38
 
 
+
+
 **7.** **PER SAPERNE DI PIÙ**
 
+
+INDICAZIONI PER LA CONSULTAZIONE
+
+
+Le norme che regolano il sistema tributario sono state ricollocate
+
+in otto Testi Unici, aventi efficacia dal 1° gennaio 2027.
+
+
+[Sul sito del MEF è disponibile l’applicativo “TrovaTU”, che permette](https://trovatu.finanze.gov.it/app/cerca)
+
+di individuare la nuova collocazione delle disposizioni e di confrontare
+
+la formulazione precedente con quella risultante dal riordino normativo.
+
+
+[VAI A TROVATU](https://trovatu.finanze.gov.it/app/cerca)
 
 
 [Dpr n. 917/1986](https://def.finanze.it/DocTribFrontend/getAttoNormativoDetail.do?ACTION=getSommario&id=%7b31D694E8-4398-4030-873B-FEAF5A6647F9%7d) (Testo unico delle imposte sui redditi)
@@ -2161,6 +2289,8 @@ in materia di dichiarazioni fiscali)
 39
 
 
+
+
 [Provvedimento dell’Agenzia delle entrate del 28 aprile 2026](https://www.agenziaentrate.gov.it/portale/-/provvedimento-del-28-aprile-2026) (accesso alla dichiarazione
 precompilata da parte del contribuente e degli altri soggetti autorizzati)
 
@@ -2192,6 +2322,8 @@ dell’Agenzia delle entrate):
 
 
 40
+
+
 
 
 **PUBBLICAZIONE A CURA**

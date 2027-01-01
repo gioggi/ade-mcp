@@ -40,6 +40,8 @@ _Trasmissione all’ENEA dei dati relativi all’acquisto di elettrodomestici ..
 1
 
 
+
+
 ## **Spese per l’arredo degli immobili ristrutturati - Bonus mobili - (Rigo E57 – Sez. III C)**
 
 _**Art. 16, comma 2, del decreto-legge 4 giugno 2013 n. 63**_
@@ -135,6 +137,8 @@ mobili ed elettrodomestici non spetta a nessuno dei due ( _**Circolare 23.04.201
 2
 
 
+
+
 Si ricorda che, qualora si usufruisca del cosiddetto “contributo elettrodomestici”, di cui all’art. 1,
 
 
@@ -224,6 +228,8 @@ dell’impianto di riscaldamento ( _**Circolare 02.03.2016 n. 3/E, risposta 1.5*
 
 
 3
+
+
 
 
 Si ricorda che dal 2025 non sono più detraibili, ai sensi dell’art. 16-bis del TUIR, le spese per gli
@@ -319,6 +325,8 @@ impianti di climatizzazione invernale, la riqualificazione energetica di edifici
 
 
 4
+
+
 
 
 Il collegamento tra l’acquisto di mobili o di grandi elettrodomestici e l’arredo dell’immobile oggetto
@@ -420,6 +428,8 @@ bilancio 2022).
 5
 
 
+
+
 La mancata indicazione del contratto collettivo nelle fatture emesse in relazione all’esecuzione dei
 
 
@@ -516,6 +526,8 @@ istituito un quadro per l'etichettatura energetica e che ha abrogato la direttiv
 6
 
 
+
+
 Con tale regolamento, a partire dal 1° marzo 2021, l’etichetta di classificazione dei consumi energetici
 
 
@@ -572,10 +584,53 @@ esaustivo di cui all’allegato 1B del decreto legislativo 25 luglio 2005, n. 15
 7
 
 
+
+
 A seguito della relativa abrogazione da parte del decreto legislativo 14 marzo 2014, n. 49, occorre
 
 
 fare ora riferimento all’Allegato II di tale decreto legislativo nel quale rientrano:
+
+
+ - Grandi apparecchi di refrigerazione
+
+ - Frigoriferi
+
+ - Congelatori
+
+ - Altri grandi elettrodomestici utilizzati per la refrigerazione, la conservazione e il deposito
+degli alimenti
+
+ - Lavatrici
+
+ - Lavasciuga e Asciugatrici
+
+ - Lavastoviglie
+
+ - Apparecchi per la cottura–Piani cottura
+
+ - Stufe elettriche
+
+ - Piastre riscaldanti elettriche
+
+ - Forni e Forni a microonde
+
+ - Altri grandi elettrodomestici utilizzati per la cottura e l’ulteriore trasformazione degli alimenti
+
+ - Apparecchi elettrici di riscaldamento
+
+ - Radiatori elettrici
+
+ - Altri grandi elettrodomestici utilizzati per riscaldare stanze, letti e mobili per sedersi
+
+ - Ventilatori elettrici
+
+ - Apparecchi per il condizionamento come definiti dalle disposizioni di attuazione della
+direttiva 2002/40/CE dell’8 maggio 2002 della Commissione che stabilisce le modalità di
+applicazione della direttiva 92/75/CEE del Consiglio per quanto riguarda l’etichettatura
+indicante il consumo di energia dei forni elettrici per uso domestico
+
+ - Altre apparecchiature per la ventilazione, l’estrazione d’aria e il condizionamento
 
 
 Nell’importo delle spese sostenute per l’acquisto di mobili e grandi elettrodomestici possono essere
@@ -591,6 +646,8 @@ _**3.4**_ ).
 
 
 8
+
+
 
 
 _**Limiti di detraibilità**_
@@ -689,6 +746,8 @@ La detrazione va ripartita tra gli aventi diritto ed è fruita in 10 quote annua
 9
 
 
+
+
 A differenza di quanto avviene per le spese per gli interventi di recupero del patrimonio edilizio, la
 
 
@@ -776,6 +835,8 @@ beni.
 10
 
 
+
+
 _**Documentazione da controllare e conservare**_
 
 
@@ -858,6 +919,8 @@ detrazione in commento ( _**Risoluzione 18.04.2019 n. 46/E**_ ).
 
 
 11
+
+
 
 
 |I documenti|Col2|

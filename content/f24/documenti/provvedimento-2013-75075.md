@@ -15,6 +15,8 @@ generato: true
 ###### Prot. n. 2013/ 75075 **Approvazione delle modifiche ai modelli di versamento “F24”, “F24 Accise e “F24** **Semplificato”, per l’esecuzione dei versamenti unitari di cui all’articolo 17 del decreto** **legislativo 9 luglio 1997, n. 241, e successive modificazioni – Approvazione delle** **modifiche al modello di quietanza dei versamenti eseguiti con modalità telematiche** **mediante modello F24** **IL DIRETTORE DELL’AGENZIA** In base alle attribuzioni conferitegli dalle norme riportate nel seguito del presente provvedimento **DISPONE** **1. Modifiche ai modelli di versamento F24, F24 Accise, F24 Semplificato e alle relative** **avvertenze** 1.1 Al modello “F24” approvato con provvedimento del Direttore dell’Agenzia delle entrate del 12 aprile 2012, nell’intestazione della “SEZIONE IMU E ALTRI TRIBUTI LOCALI” è inserito il campo “IDENTIFICATIVO OPERAZIONE”. 1.2 A seguito della modifica di cui al punto 1.1 con il presente provvedimento si approva il nuovo modello “F24” unitamente alle “Avvertenze per la compilazione” di cui all’allegato 1, reso disponibile presso le banche, Poste Italiane Spa e agenti della riscossione e in formato elettronico sul sito www.agenziaentrate.gov.it . 1.3 Al modello “F24 Accise” approvato con provvedimento del Direttore dell’Agenzia delle entrate del 12 aprile 2012, nell’intestazione della “SEZIONE IMU E ALTRI TRIBUTI LOCALI” è inserito il campo “IDENTIFICATIVO OPERAZIONE”. 1.4 A seguito della modifica di cui al punto 1.3 con il presente provvedimento si approva il nuovo modello “ F24 Accise” unitamente alle “Avvertenze per la compilazione” di cui all’allegato 2, reperibile esclusivamente in formato elettronico sul sito www.agenziaentrate.gov.it .
 
 
+
+
 2
 ###### 1.5 Sono approvate le specifiche tecniche di trasmissione all’Agenzia delle entrate dei dati relativi ai versamenti unitari effettuati in via telematica utilizzando i nuovi modelli “F24 ” e “F24 Accise ” riportate negli allegati 3 e 4. che fanno parte integrante del presente provvedimento. 1.6 Al modello “F24 Semplificato” approvato con provvedimento del Direttore dell’Agenzia delle entrate del 25 maggio 2012, nell’intestazione della sezione “MOTIVO DEL PAGAMENTO” è inserito il campo “IDENTIFICATIVO OPERAZIONE”. 1.7 A seguito della modifica di cui al punto 1.6 con il presente provvedimento si approva il nuovo modello “ F24 Semplificato” unitamente alle “ Avvertenze per la compilazione ” di cui all’allegato 5, reperibile esclusivamente in formato elettronico sul sito www.agenziaentrate.gov.it . **2. Approvazione della modifica al modello di quietanza dei versamenti eseguiti con** **modalità telematiche mediante modello F24** 2.1 Al modello di quietanza dei versamenti eseguiti con modalità telematiche mediante modello F24, previsto dall’allegato n. 1 al provvedimento del Direttore dell’Agenzia delle entrate del 10 maggio 2012 è inserito il campo “IDENTIFICATIVO OPERAZIONE
 
@@ -24,17 +26,25 @@ TRIBUTI LOCALI”.
 ###### 2.2 A seguito della modifica di cui al punto 2.1 con il presente provvedimento si approva il nuovo modello di quietanza dei versamenti eseguiti con modalità telematiche mediante modello F24 e la relativa legenda, riportato nell’allegato n. 6 che fa parte integrante del presente provvedimento. **3. Decorrenza delle modifiche** 3.1 Le modifiche di cui ai punti precedenti hanno effetto a decorrere dal 1° luglio 2013. 3.2 Il nuovo modello è reso disponibile agli sportelli di banche, Poste Italiane Spa e agenti della riscossione e in formato elettronico sul sito www.agenziaentrate.gov.it. 3.3 I modelli “F24” preesistenti alle modifiche di cui ai punti 1.1, 1.3 e 1.6 possono essere utilizzati fino al 30 aprile 2014 ove per il versamento non sia richiesta la compilazione del nuovo campo “IDENTIFICATIVO OPERAZIONE”. 3.4 Qualora non sia richiesta per il versamento la compilazione del nuovo campo “IDENTIFICATIVO OPERAZIONE”, possono essere inviati i modelli F24 e F24 Accise anche compilati secondo la precedente versione delle specifiche tecniche.
 
 
+
+
 3
 ###### **Motivazioni** Con il presente provvedimento sono modificati i modelli di pagamento “F24”, “F24 Accise” e “F24 Semplificato” unitamente alle relative “Avvertenze per la compilazione”, nonché “il modello di quietanza dei versamenti eseguiti con modalità telematiche mediante modello F24” e la relativa legenda. In particolare, nei modelli “F24”, “F24 Accise” e “F24 Semplificato” è introdotto il campo “IDENTIFICATIVO OPERAZIONE” e nel modello di quietanza è inserito il campo “IDENTIFICATIVO OPERAZIONE TRIBUTI LOCALI” in cui i contribuenti, ove richiesto dal Comune, indicano il codice identificativo dell’operazione cui si riferisce il versamento, comunicato dallo stesso Comune. Al fine di consentire la semplificazione degli adempimenti da parte dei soggetti interessati come previsto dall’articolo 14 del decreto-legge 6 dicembre 2011, n. 201, convertito, con modificazioni, dalla legge 22 dicembre 2011, n. 214 e successive modificazioni, tenuto conto delle esigenze manifestate dai Comuni, le suddette modifiche rispondono anche all’esigenza di correlare i pagamenti dei tributi alle posizioni debitorie dei contribuenti. In un’ottica di economicità, per consentire lo smaltimento delle scorte dei modelli preesistenti, gli intermediari della riscossione possono distribuire presso i propri sportelli, fino al 30 aprile 2014 il modello “F24” cartaceo preesistente alle modifiche di cui al punto 1.1, per l’effettuazione di tutti i pagamenti che non richiedono la compilazione del nuovo campo “IDENTIFICATIVO OPERAZIONE”. **Riferimenti normativi** _Attribuzioni del Direttore dell’Agenzia delle Entrate_ - Decreto legislativo 30 luglio 1999, n. 300 (art. 8, comma 1; art. 57; art. 62; art. 66; art. 67, comma 1; art. 68, comma 1; art. 71, comma 3, lettera a); art. 73, comma 4); - Statuto dell’Agenzia delle Entrate, pubblicato nella Gazzetta Ufficiale n. 42 del 20 febbraio 2001 (art. 5, comma 1; art. 6, comma 1); - Regolamento di amministrazione dell’Agenzia delle Entrate, pubblicato nella Gazzetta Ufficiale n. 36 del 13 febbraio 2001 (art. 2, comma 1); - Decreto del Ministro delle Finanze 28 dicembre 2000, pubblicato nella Gazzetta Ufficiale n. 9 del 12 febbraio 2001. _Disciplina normativa di riferimento_ - Decreto legislativo 30 dicembre 1992, n. 504;
+
+
 
 
 4
 ###### - Decreto legislativo 9 luglio 1997, n. 241: “Norme di semplificazione degli adempimenti dei contribuenti in sede di dichiarazione dei redditi e dell’imposta sul valore aggiunto, nonché di modernizzazione del sistema di gestione delle dichiarazioni”, pubblicato in Gazzetta Ufficiale n. 174 del 28 luglio 1997; - Legge 27 dicembre 1997, n. 449 (art. 24, commi 39 e 40; art. 25, comma 5, recanti norme in materia di riscossione); - Decreto del Presidente della Repubblica 22 luglio 1998, n. 322: “Regolamento recante modalità per la presentazione delle dichiarazioni relative alle imposte sui redditi, all'imposta regionale sulle attività produttive e all'imposta sul valore aggiunto, ai sensi dell'articolo 3, comma 136, della legge 23 dicembre 1996, n. 662”, pubblicato in Gazzetta Ufficiale n. 208 del 7 settembre 1998; - Decreto dirigenziale 31 luglio 1998, e successive modificazioni; - Decreto legge 4 luglio 2006, n. 223 (art. 37 comma 49), convertito con modificazioni dalla legge 4 agosto 2006, n. 248: “Disposizioni urgenti per il rilancio economico e sociale, per il contenimento e la razionalizzazione della spesa pubblica, nonché interventi in materia di entrate e di contrasto all’evasione fiscale”, pubblicato in Gazzetta Ufficiale n. 153 del 4 agosto 2006. - Decreto legge 6 dicembre 2011, n. 201 (art. 14), convertito, con modificazioni, dall'art. 1, comma 1, L. 22 dicembre 2011, n. 214: “Disposizioni urgenti per la crescita, l'equità e il consolidamento dei conti pubblici”, pubblicato nella Gazzetta Ufficiale 6 dicembre 2011, n. 284, supplemento ordinario; - Provvedimento del Direttore dell’Agenzia delle entrate del 10 maggio 2012; - Provvedimento del Direttore dell’Agenzia delle entrate del 25 maggio 2012; - Provvedimento del Direttore dell’Agenzia delle entrate del 12 aprile 2012 La pubblicazione del presente provvedimento sul sito internet dell’Agenzia delle entrate tiene luogo della pubblicazione nella Gazzetta Ufficiale ai sensi dell’articolo 1, comma 361, della legge 24 dicembre 2007, n. 244. Roma, 19 giugno 2013 IL DIRETTORE DELL’AGENZIA Attilio Befera
 
 
+
+
 # ALLEGATO 1
 
 ##### (Modello F24)
+
+
 
 
 #### **`ntrate`**
@@ -412,6 +422,8 @@ importi a debito versati importi a credito compensati
 1 [a] COPIA PER LA BANCA/POSTE/AGENTE DELLA RISCOSSIONE
 
 
+
+
 #### **`ntrate`**
 
 **MODELLO DI PAGAMENTO**
@@ -779,6 +791,8 @@ importi a debito versati importi a credito compensati
 
 
 2 [a] COPIA PER LA BANCA/POSTE/AGENTE DELLA RISCOSSIONE
+
+
 
 
 #### **`ntrate`**
@@ -1150,6 +1164,8 @@ importi a debito versati importi a credito compensati
 COPIA PER IL SOGGETTO CHE EFFETTUA IL VERSAMENTO
 
 
+
+
 **AVVERTENZE PER LA COMPILAZIONE DEL MOD. F24**
 
 QUESTO MODELLO VA USATO:
@@ -1222,6 +1238,8 @@ L’elenco completo di codici e causali è disponibile presso gli agenti della r
 essere prelevato anche dal sito internet “www.agenziaentrate.gov.it”.
 Sono disponibili presso banche, agenti della riscossione e uffici postali modelli nei quali sono prestampati i codici tributo
 relativi ai versamenti più frequenti.
+
+
 
 
 **Rateazione**
@@ -1301,6 +1319,8 @@ essere pagate a parte, utilizzando l’apposito codice.
 Se il contribuente effettua il pagamento in relazione a più atti, deve compilare tanti modelli quanti sono gli atti.
 
 
+
+
 **Attenzione** : l’utilizzazione di uno dei codici istituiti per il versamento delle somme oggetto di questo paragrafo comporta
 l’obbligo di riempire anche i campi relativi al codice ufficio ed al codice atto.
 
@@ -1349,9 +1369,13 @@ barrato lo spazio “Ravv.”, indicare l’anno in cui l’imposta avrebbe dovu
 Nello spazio “Importi a debito versati”, indicare l’importo a debito dovuto.
 
 
+
+
 # ALLEGATO 2
 
 ##### (Modello F24 Accise)
+
+
 
 
 #### **`ntrate`**
@@ -1695,6 +1719,8 @@ anno di riferimento
 1 [a] COPIA PER LA BANCA/POSTE/AGENTE DELLA RISCOSSIONE
 
 
+
+
 #### **`ntrate`**
 
 **MODELLO DI PAGAMENTO**
@@ -2034,6 +2060,8 @@ anno di riferimento
 
 
 2 [a] COPIA PER LA BANCA/POSTE/AGENTE DELLA RISCOSSIONE
+
+
 
 
 #### **`ntrate`**
@@ -2377,6 +2405,8 @@ anno di riferimento
 COPIA PER IL SOGGETTO CHE EFFETTUA IL VERSAMENTO
 
 
+
+
 **AVVERTENZE PER LA COMPILAZIONE DEL MOD. F24 ACCISE**
 
 QUESTO MODELLO VA USATO:
@@ -2450,6 +2480,8 @@ tributi locali”, indicare 0101; in caso di pagamento rateale, è necessario at
 paragrafo rateazioni.
 L’elenco completo di codici e causali è disponibile presso gli agenti della riscossione, le banche e gli uffici postali e può
 essere prelevato anche dal sito internet “www.agenziaentrate.gov.it”.
+
+
 
 
 **Rateazione**
@@ -2530,6 +2562,8 @@ essere pagate a parte, utilizzando l’apposito codice.
 Se il contribuente effettua il pagamento in relazione a più atti, deve compilare tanti modelli quanti sono gli atti.
 
 
+
+
 **Attenzione** : l’utilizzazione di uno dei codici istituiti per il versamento delle somme oggetto di questo paragrafo comporta
 l’obbligo di riempire anche i campi relativi al codice ufficio ed al codice atto.
 
@@ -2603,15 +2637,21 @@ emittente.
 Se il contribuente effettua il pagamento in relazione a più atti, deve compilare tanti modelli quanti sono gli atti.
 
 
+
+
 # ALLEGATO 3
 
 ##### Specifiche tecniche di trasmissione all’Agenzia delle entrate dei dati relativi ai versamenti unitari effettuati in via telematica mediante i modelli F24 ed F24 Accise - Contribuenti
+
+
 
 
 SPECIFICHE TECNICHE PER LA TRASMISSIONE TELEMATICA DEI MODELLI F24 DA
 PARTE DEI CONTRIBUENTI
 
 ### **Specifiche tecniche per la trasmissione telematica** **dei Modelli F24 da parte dei contribuenti**
+
+
 
 
 SPECIFICHE TECNICHE PER LA TRASMISSIONE TELEMATICA DEI MODELLI F24 DA
@@ -2670,6 +2710,8 @@ riepilogativi della fornitura stessa.
 
 
 2
+
+
 
 
 SPECIFICHE TECNICHE PER LA TRASMISSIONE TELEMATICA DEI MODELLI F24 DA
@@ -2739,6 +2781,8 @@ e 9 del Decreto Ministeriale del 23 Dicembre 1976 (G.U. n. 345 del 29 Dicembre 1
 3
 
 
+
+
 SPECIFICHE TECNICHE PER LA TRASMISSIONE TELEMATICA DEI MODELLI F24 DA
 PARTE DEI CONTRIBUENTI
 
@@ -2803,6 +2847,8 @@ intestato al fornitore del flusso.
 4
 
 
+
+
 SPECIFICHE TECNICHE PER LA TRASMISSIONE TELEMATICA DEI MODELLI F24 DA
 PARTE DEI CONTRIBUENTI
 
@@ -2858,6 +2904,8 @@ inviare all’Agenzia delle Entrate.
 5
 
 
+
+
 SPECIFICHE TECNICHE PER LA TRASMISSIONE TELEMATICA DEI MODELLI F24 DA
 PARTE DEI CONTRIBUENTI
 
@@ -2898,6 +2946,8 @@ PARTE DEI CONTRIBUENTI
 
 
 6
+
+
 
 
 SPECIFICHE TECNICHE PER LA TRASMISSIONE TELEMATICA DEI MODELLI F24 DA
@@ -2959,6 +3009,8 @@ PARTE DEI CONTRIBUENTI
 7
 
 
+
+
 SPECIFICHE TECNICHE PER LA TRASMISSIONE TELEMATICA DEI MODELLI F24 DA
 PARTE DEI CONTRIBUENTI
 
@@ -3007,6 +3059,8 @@ PARTE DEI CONTRIBUENTI
 
 
 8
+
+
 
 
 SPECIFICHE TECNICHE PER LA TRASMISSIONE TELEMATICA DEI MODELLI F24 DA
@@ -3069,6 +3123,8 @@ PARTE DEI CONTRIBUENTI
 9
 
 
+
+
 SPECIFICHE TECNICHE PER LA TRASMISSIONE TELEMATICA DEI MODELLI F24 DA
 PARTE DEI CONTRIBUENTI
 
@@ -3103,6 +3159,8 @@ PARTE DEI CONTRIBUENTI
 10
 
 
+
+
 SPECIFICHE TECNICHE PER LA TRASMISSIONE TELEMATICA DEI MODELLI F24 DA
 PARTE DEI CONTRIBUENTI
 
@@ -3131,6 +3189,8 @@ PARTE DEI CONTRIBUENTI
 
 
 11
+
+
 
 
 SPECIFICHE TECNICHE PER LA TRASMISSIONE TELEMATICA DEI MODELLI F24 DA
@@ -3185,6 +3245,8 @@ PARTE DEI CONTRIBUENTI
 12
 
 
+
+
 SPECIFICHE TECNICHE PER LA TRASMISSIONE TELEMATICA DEI MODELLI F24 DA
 PARTE DEI CONTRIBUENTI
 
@@ -3222,6 +3284,8 @@ PARTE DEI CONTRIBUENTI
 
 
 13
+
+
 
 
 SPECIFICHE TECNICHE PER LA TRASMISSIONE TELEMATICA DEI MODELLI F24 DA
@@ -3265,6 +3329,8 @@ PARTE DEI CONTRIBUENTI
 14
 
 
+
+
 SPECIFICHE TECNICHE PER LA TRASMISSIONE TELEMATICA DEI MODELLI F24 DA
 PARTE DEI CONTRIBUENTI
 
@@ -3305,6 +3371,8 @@ PARTE DEI CONTRIBUENTI
 
 
 15
+
+
 
 
 SPECIFICHE TECNICHE PER LA TRASMISSIONE TELEMATICA DEI MODELLI F24 DA
@@ -3356,6 +3424,8 @@ PARTE DEI CONTRIBUENTI
 16
 
 
+
+
 SPECIFICHE TECNICHE PER LA TRASMISSIONE TELEMATICA DEI MODELLI F24 DA
 PARTE DEI CONTRIBUENTI
 
@@ -3401,6 +3471,8 @@ PARTE DEI CONTRIBUENTI
 17
 
 
+
+
 SPECIFICHE TECNICHE PER LA TRASMISSIONE TELEMATICA DEI MODELLI F24 DA
 PARTE DEI CONTRIBUENTI
 
@@ -3432,6 +3504,8 @@ PARTE DEI CONTRIBUENTI
 
 
 18
+
+
 
 
 SPECIFICHE TECNICHE PER LA TRASMISSIONE TELEMATICA DEI MODELLI F24 DA
@@ -3471,6 +3545,8 @@ PARTE DEI CONTRIBUENTI
 19
 
 
+
+
 SPECIFICHE TECNICHE PER LA TRASMISSIONE TELEMATICA DEI MODELLI F24 DA
 PARTE DEI CONTRIBUENTI
 
@@ -3499,6 +3575,8 @@ PARTE DEI CONTRIBUENTI
 
 
 20
+
+
 
 
 SPECIFICHE TECNICHE PER LA TRASMISSIONE TELEMATICA DEI MODELLI F24 DA
@@ -3553,6 +3631,8 @@ PARTE DEI CONTRIBUENTI
 21
 
 
+
+
 SPECIFICHE TECNICHE PER LA TRASMISSIONE TELEMATICA DEI MODELLI F24 DA
 PARTE DEI CONTRIBUENTI
 
@@ -3589,6 +3669,8 @@ PARTE DEI CONTRIBUENTI
 
 
 22
+
+
 
 
 SPECIFICHE TECNICHE PER LA TRASMISSIONE TELEMATICA DEI MODELLI F24 DA
@@ -3632,6 +3714,8 @@ PARTE DEI CONTRIBUENTI
 23
 
 
+
+
 SPECIFICHE TECNICHE PER LA TRASMISSIONE TELEMATICA DEI MODELLI F24 DA
 PARTE DEI CONTRIBUENTI
 
@@ -3673,6 +3757,8 @@ PARTE DEI CONTRIBUENTI
 
 
 24
+
+
 
 
 SPECIFICHE TECNICHE PER LA TRASMISSIONE TELEMATICA DEI MODELLI F24 DA
@@ -3723,6 +3809,8 @@ PARTE DEI CONTRIBUENTI
 25
 
 
+
+
 SPECIFICHE TECNICHE PER LA TRASMISSIONE TELEMATICA DEI MODELLI F24 DA
 PARTE DEI CONTRIBUENTI
 
@@ -3754,6 +3842,8 @@ PARTE DEI CONTRIBUENTI
 
 
 26
+
+
 
 
 SPECIFICHE TECNICHE PER LA TRASMISSIONE TELEMATICA DEI MODELLI F24 DA
@@ -3790,6 +3880,8 @@ PARTE DEI CONTRIBUENTI
 
 
 27
+
+
 
 
 SPECIFICHE TECNICHE PER LA TRASMISSIONE TELEMATICA DEI MODELLI F24 DA
@@ -3845,6 +3937,8 @@ PARTE DEI CONTRIBUENTI
 28
 
 
+
+
 SPECIFICHE TECNICHE PER LA TRASMISSIONE TELEMATICA DEI MODELLI F24 DA
 PARTE DEI CONTRIBUENTI
 
@@ -3859,6 +3953,8 @@ PARTE DEI CONTRIBUENTI
 
 
 29
+
+
 
 
 SPECIFICHE TECNICHE PER LA TRASMISSIONE TELEMATICA DEI MODELLI F24 DA
@@ -3902,6 +3998,8 @@ PARTE DEI CONTRIBUENTI
 
 
 30
+
+
 
 
 SPECIFICHE TECNICHE PER LA TRASMISSIONE TELEMATICA DEI MODELLI F24 DA
@@ -3964,6 +4062,8 @@ PARTE DEI CONTRIBUENTI
 31
 
 
+
+
 SPECIFICHE TECNICHE PER LA TRASMISSIONE TELEMATICA DEI MODELLI F24 DA
 PARTE DEI CONTRIBUENTI
 
@@ -4022,6 +4122,8 @@ PARTE DEI CONTRIBUENTI
 
 
 32
+
+
 
 
 SPECIFICHE TECNICHE PER LA TRASMISSIONE TELEMATICA DEI MODELLI F24 DA
@@ -4084,6 +4186,8 @@ PARTE DEI CONTRIBUENTI
 33
 
 
+
+
 SPECIFICHE TECNICHE PER LA TRASMISSIONE TELEMATICA DEI MODELLI F24 DA
 PARTE DEI CONTRIBUENTI
 
@@ -4127,6 +4231,8 @@ PARTE DEI CONTRIBUENTI
 34
 
 
+
+
 SPECIFICHE TECNICHE PER LA TRASMISSIONE TELEMATICA DEI MODELLI F24 DA
 PARTE DEI CONTRIBUENTI
 
@@ -4153,6 +4259,8 @@ PARTE DEI CONTRIBUENTI
 
 
 
+
+
 SPECIFICHE TECNICHE PER LA TRASMISSIONE TELEMATICA DEI MODELLI F24 DA
 PARTE DEI CONTRIBUENTI
 
@@ -4168,15 +4276,21 @@ PARTE DEI CONTRIBUENTI
 36
 
 
+
+
 # ALLEGATO 4
 
 ##### Specifiche tecniche di trasmissione all’Agenzia delle entrate dei dati relativi ai versamenti unitari effettuati in via telematica mediante i modelli F24 ed F24 Accise - Intermediari
+
+
 
 
 SPECIFICHE TECNICHE PER LA TRASMISSIONE TELEMATICA DEI MODELLI F24 DA
 PARTE DEGLI INTERMEDIARI
 
 ### **Specifiche tecniche per la trasmissione telematica dei Modelli** **F24 da parte degli intermediari**
+
+
 
 
 SPECIFICHE TECNICHE PER LA TRASMISSIONE TELEMATICA DEI MODELLI F24 DA
@@ -4246,6 +4360,8 @@ riepilogativi della fornitura stessa.
 2
 
 
+
+
 SPECIFICHE TECNICHE PER LA TRASMISSIONE TELEMATICA DEI MODELLI F24 DA
 PARTE DEGLI INTERMEDIARI
 
@@ -4312,6 +4428,8 @@ Gli importi devono essere espressi in centesimo di euro.
 
 
 3
+
+
 
 
 SPECIFICHE TECNICHE PER LA TRASMISSIONE TELEMATICA DEI MODELLI F24 DA
@@ -4388,6 +4506,8 @@ non fisica”, mentre nell’altro caso avverrà sul conto corrente intestato al
 4
 
 
+
+
 SPECIFICHE TECNICHE PER LA TRASMISSIONE TELEMATICA DEI MODELLI F24 DA
 PARTE DEGLI INTERMEDIARI
 
@@ -4451,6 +4571,8 @@ inviare all’Agenzia delle Entrate.
 
 
 5
+
+
 
 
 SPECIFICHE TECNICHE PER LA TRASMISSIONE TELEMATICA DEI MODELLI F24 DA
@@ -4531,6 +4653,8 @@ PARTE DEGLI INTERMEDIARI
 6
 
 
+
+
 SPECIFICHE TECNICHE PER LA TRASMISSIONE TELEMATICA DEI MODELLI F24 DA
 PARTE DEGLI INTERMEDIARI
 
@@ -4569,6 +4693,8 @@ PARTE DEGLI INTERMEDIARI
 
 
 7
+
+
 
 
 SPECIFICHE TECNICHE PER LA TRASMISSIONE TELEMATICA DEI MODELLI F24 DA
@@ -4619,6 +4745,8 @@ PARTE DEGLI INTERMEDIARI
 
 
 8
+
+
 
 
 SPECIFICHE TECNICHE PER LA TRASMISSIONE TELEMATICA DEI MODELLI F24 DA
@@ -4681,6 +4809,8 @@ PARTE DEGLI INTERMEDIARI
 9
 
 
+
+
 SPECIFICHE TECNICHE PER LA TRASMISSIONE TELEMATICA DEI MODELLI F24 DA
 PARTE DEGLI INTERMEDIARI
 
@@ -4711,6 +4841,8 @@ PARTE DEGLI INTERMEDIARI
 10
 
 
+
+
 SPECIFICHE TECNICHE PER LA TRASMISSIONE TELEMATICA DEI MODELLI F24 DA
 PARTE DEGLI INTERMEDIARI
 
@@ -4726,6 +4858,8 @@ PARTE DEGLI INTERMEDIARI
 
 
 11
+
+
 
 
 SPECIFICHE TECNICHE PER LA TRASMISSIONE TELEMATICA DEI MODELLI F24 DA
@@ -4756,6 +4890,8 @@ PARTE DEGLI INTERMEDIARI
 
 
 12
+
+
 
 
 SPECIFICHE TECNICHE PER LA TRASMISSIONE TELEMATICA DEI MODELLI F24 DA
@@ -4810,6 +4946,8 @@ PARTE DEGLI INTERMEDIARI
 13
 
 
+
+
 SPECIFICHE TECNICHE PER LA TRASMISSIONE TELEMATICA DEI MODELLI F24 DA
 PARTE DEGLI INTERMEDIARI
 
@@ -4847,6 +4985,8 @@ PARTE DEGLI INTERMEDIARI
 
 
 14
+
+
 
 
 SPECIFICHE TECNICHE PER LA TRASMISSIONE TELEMATICA DEI MODELLI F24 DA
@@ -4890,6 +5030,8 @@ PARTE DEGLI INTERMEDIARI
 15
 
 
+
+
 SPECIFICHE TECNICHE PER LA TRASMISSIONE TELEMATICA DEI MODELLI F24 DA
 PARTE DEGLI INTERMEDIARI
 
@@ -4930,6 +5072,8 @@ PARTE DEGLI INTERMEDIARI
 
 
 16
+
+
 
 
 SPECIFICHE TECNICHE PER LA TRASMISSIONE TELEMATICA DEI MODELLI F24 DA
@@ -4981,6 +5125,8 @@ PARTE DEGLI INTERMEDIARI
 17
 
 
+
+
 SPECIFICHE TECNICHE PER LA TRASMISSIONE TELEMATICA DEI MODELLI F24 DA
 PARTE DEGLI INTERMEDIARI
 
@@ -5026,6 +5172,8 @@ PARTE DEGLI INTERMEDIARI
 18
 
 
+
+
 SPECIFICHE TECNICHE PER LA TRASMISSIONE TELEMATICA DEI MODELLI F24 DA
 PARTE DEGLI INTERMEDIARI
 
@@ -5057,6 +5205,8 @@ PARTE DEGLI INTERMEDIARI
 
 
 19
+
+
 
 
 SPECIFICHE TECNICHE PER LA TRASMISSIONE TELEMATICA DEI MODELLI F24 DA
@@ -5096,6 +5246,8 @@ PARTE DEGLI INTERMEDIARI
 20
 
 
+
+
 SPECIFICHE TECNICHE PER LA TRASMISSIONE TELEMATICA DEI MODELLI F24 DA
 PARTE DEGLI INTERMEDIARI
 
@@ -5124,6 +5276,8 @@ PARTE DEGLI INTERMEDIARI
 
 
 21
+
+
 
 
 SPECIFICHE TECNICHE PER LA TRASMISSIONE TELEMATICA DEI MODELLI F24 DA
@@ -5178,6 +5332,8 @@ PARTE DEGLI INTERMEDIARI
 22
 
 
+
+
 SPECIFICHE TECNICHE PER LA TRASMISSIONE TELEMATICA DEI MODELLI F24 DA
 PARTE DEGLI INTERMEDIARI
 
@@ -5214,6 +5370,8 @@ PARTE DEGLI INTERMEDIARI
 
 
 23
+
+
 
 
 SPECIFICHE TECNICHE PER LA TRASMISSIONE TELEMATICA DEI MODELLI F24 DA
@@ -5257,6 +5415,8 @@ PARTE DEGLI INTERMEDIARI
 24
 
 
+
+
 SPECIFICHE TECNICHE PER LA TRASMISSIONE TELEMATICA DEI MODELLI F24 DA
 PARTE DEGLI INTERMEDIARI
 
@@ -5298,6 +5458,8 @@ PARTE DEGLI INTERMEDIARI
 
 
 25
+
+
 
 
 SPECIFICHE TECNICHE PER LA TRASMISSIONE TELEMATICA DEI MODELLI F24 DA
@@ -5348,6 +5510,8 @@ PARTE DEGLI INTERMEDIARI
 26
 
 
+
+
 SPECIFICHE TECNICHE PER LA TRASMISSIONE TELEMATICA DEI MODELLI F24 DA
 PARTE DEGLI INTERMEDIARI
 
@@ -5379,6 +5543,8 @@ PARTE DEGLI INTERMEDIARI
 
 
 27
+
+
 
 
 SPECIFICHE TECNICHE PER LA TRASMISSIONE TELEMATICA DEI MODELLI F24 DA
@@ -5415,6 +5581,8 @@ PARTE DEGLI INTERMEDIARI
 
 
 28
+
+
 
 
 SPECIFICHE TECNICHE PER LA TRASMISSIONE TELEMATICA DEI MODELLI F24 DA
@@ -5470,6 +5638,8 @@ PARTE DEGLI INTERMEDIARI
 29
 
 
+
+
 SPECIFICHE TECNICHE PER LA TRASMISSIONE TELEMATICA DEI MODELLI F24 DA
 PARTE DEGLI INTERMEDIARI
 
@@ -5484,6 +5654,8 @@ PARTE DEGLI INTERMEDIARI
 
 
 30
+
+
 
 
 SPECIFICHE TECNICHE PER LA TRASMISSIONE TELEMATICA DEI MODELLI F24 DA
@@ -5528,6 +5700,8 @@ PARTE DEGLI INTERMEDIARI
 
 
 31
+
+
 
 
 SPECIFICHE TECNICHE PER LA TRASMISSIONE TELEMATICA DEI MODELLI F24 DA
@@ -5591,6 +5765,8 @@ PARTE DEGLI INTERMEDIARI
 32
 
 
+
+
 SPECIFICHE TECNICHE PER LA TRASMISSIONE TELEMATICA DEI MODELLI F24 DA
 PARTE DEGLI INTERMEDIARI
 
@@ -5650,6 +5826,8 @@ PARTE DEGLI INTERMEDIARI
 
 
 33
+
+
 
 
 SPECIFICHE TECNICHE PER LA TRASMISSIONE TELEMATICA DEI MODELLI F24 DA
@@ -5713,6 +5891,8 @@ PARTE DEGLI INTERMEDIARI
 34
 
 
+
+
 SPECIFICHE TECNICHE PER LA TRASMISSIONE TELEMATICA DEI MODELLI F24 DA
 PARTE DEGLI INTERMEDIARI
 
@@ -5752,6 +5932,8 @@ PARTE DEGLI INTERMEDIARI
 35
 
 
+
+
 SPECIFICHE TECNICHE PER LA TRASMISSIONE TELEMATICA DEI MODELLI F24 DA
 PARTE DEGLI INTERMEDIARI
 
@@ -5778,6 +5960,8 @@ PARTE DEGLI INTERMEDIARI
 
 
 
+
+
 SPECIFICHE TECNICHE PER LA TRASMISSIONE TELEMATICA DEI MODELLI F24 DA
 PARTE DEGLI INTERMEDIARI
 
@@ -5793,11 +5977,15 @@ PARTE DEGLI INTERMEDIARI
 37
 
 
+
+
 ## [
 
 # ALLEGATO 5
 
 ##### (Modello F24 SEMPLIFICATO)
+
+
 
 
 #### ntrate DELEGA IRREVOCABILE A:
@@ -6027,6 +6215,8 @@ mese rif.
 ||DATA<br>giorno<br>mese<br>anno<br>|mese|anno||
 
 
+
+
 **AVVERTENZE PER LA COMPILAZIONE DEL MODELLO F24** _**Semplificato**_
 
 Il modello F24 _Semplificato_ è un modello di pagamento unificato, ideato per agevolare i contribuenti che devono pagare e
@@ -6103,6 +6293,8 @@ presentazione della dichiarazione di variazione;
 - nello spazio “acc.”, barrare se il pagamento si riferisce all’acconto;
 
 
+
+
 - nello spazio “saldo”, barrare se il pagamento si riferisce al saldo. Se il pagamento è effettuato in unica soluzione per
 acconto e saldo, barrare entrambe le caselle;
 
@@ -6138,12 +6330,34 @@ due rate e si procede al versamento della prima rata, indicare “0102”. Se il
 indicare 0101.
 
 
+
+
 # ALLEGATO 6
 
 ##### (Modello di quietanza di versamento)
 
 
+
+
+```
+  genzia
 #### **`ntrate`**
+
+```
+
+**ESTREMI DEL VERSAMENTO**
+
+
+~~**P**~~ **ROTOCOLLO TELEMATICO**
+
+
+**DATA DEL VERSAMENTO**
+
+
+**CONTRIBUENTE**
+
+
+**CODICE FISCALE**
 
 
 
@@ -6153,24 +6367,49 @@ Documento redatto in applicazione del provvedimento
 del Direttore dell’Agenzia delle Entrate 2013/75075
 
 
+Saldo delega
 
 
 
+~~,~~
 
 
 
+giorno mese anno
 
 
 
+ABI
 
 
 
+CAB
 
 
 
+cognome e nome, denominazione o ragione sociale
+
+**DATI ANAGRAFICI**
+
+
+**CODICE FISCALE** del coobbligato, erede,
+genitore, tutore o curatore fallimentare codice identificativo
+
+
+**DETTAGLIO DEI TRIBUTI**
 
 
 
+CODICE UFFICIO
+
+
+
+CODICE ATTO IDENTIFICATIVO OPERAZIONE TRIBUTI LOCALI
+
+
+
+tributo
+sezione codice causale estremi identificativi periodo di riferimento importo a debito importo a credito
 
 
 
